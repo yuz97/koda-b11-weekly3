@@ -1,18 +1,18 @@
 @font-face {
   font-family: "Baloo2";
-  src: url("../assets/Baloo2-Regular.ttf") format("truetype");
+  src: url("../../assets/Baloo2-Regular.ttf") format("truetype");
   font-weight: 400;
   font-size: medium;
 }
 
 @font-face {
   font-family: "Baloo2-bold";
-  src: url("../assets/Baloo2-Bold.ttf") format("truetype");
+  src: url("../../assets/Baloo2-Bold.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "space";
-  src: url("../assets/SpaceGrotesk-Regular.ttf") format("truetype");
+  src: url("../../assets/SpaceGrotesk-Regular.ttf") format("truetype");
 }
 body {
   margin: 0;
