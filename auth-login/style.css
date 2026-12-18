@@ -404,7 +404,7 @@ footer {
   flex-direction: row;
   padding: 20px 25px;
   color: #ddd7c9;
-  transform: translateX(-9%);
+  transform: translateX(-9.5%);
 }
 
 div > ul.explore,
