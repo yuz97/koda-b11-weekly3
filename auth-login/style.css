@@ -402,8 +402,9 @@ div.footer-text div.navbar-logo {
 
 footer hr {
   width: 90%;
-  opacity: 0.3;
+  opacity: 0.1;
   margin-left: 42px;
+  height: auto;
 }
 .footer-text {
   display: flex;
@@ -415,7 +416,7 @@ footer .copyright {
   padding-top: 10px;
   font-family: "Baloo2";
   font-weight: 100;
-  opacity: 0.1px;
+  opacity: 0.5;
   color: #ddd7c9;
   margin-left: 10px;
 }
