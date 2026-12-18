@@ -75,7 +75,7 @@ section.login {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 600px;
+  height: 630px;
   transform: translateX(23%);
 }
 
@@ -90,6 +90,7 @@ section.login {
   height: 486.23px;
   padding-left: 32px;
   padding-top: 80px;
+  padding-bottom: 40px;
   border-left: 8px solid #a27b5c;
   height: 600px;
   overflow: hidden;
@@ -267,10 +268,14 @@ span.seat-number {
   color: #263332;
 }
 
+.benefits {
+  transform: translateY(30%);
+}
+
 .benefits > div {
   display: flex;
   flex-direction: row;
-  margin: 8px 0;
+  margin: 10px 0;
 }
 
 .benefits > div > img {
@@ -288,7 +293,7 @@ span.seat-number {
   width: 700px;
   overflow: hidden;
   font-family: "space";
-  padding: 10px 0;
+  padding-top: 35px;
   border-top-right-radius: 20px;
   border-bottom-right-radius: 20px;
 }
@@ -323,8 +328,8 @@ span.seat-number {
   font-family: "Baloo2-bold";
   font-weight: bolder;
   font-size: 35px;
-  margin-top: 10px;
   color: #2c3437;
+  margin-top: -5px;
 }
 
 .member-title p {
