@@ -89,6 +89,7 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  position: relative;
 }
 
 .showing-town {
@@ -231,6 +232,87 @@ div.movies-counter {
   margin-top: -10px;
   margin-left: 16px;
   margin-bottom: 11.01px;
+}
+
+div.big-card > div.card {
+  width: 228px;
+  height: 405.89px;
+  border: 1px solid #dcd7c929;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #3f4f4f;
+  margin-right: 20px;
+}
+div.big-card > .big-star {
+  position: absolute;
+  top: 65px;
+  right: 512.62px;
+  z-index: 1;
+}
+
+div.big-card > div.card:nth-child(2) {
+  transform: rotate(-6deg);
+  position: absolute;
+  top: 97.1px;
+  right: 303.19px;
+}
+div.big-card > div.card:nth-child(3) {
+  z-index: 1;
+  position: absolute;
+  top: 78.01px;
+  right: 188.78px;
+}
+div.big-card > div.card:nth-child(4) {
+  transform: rotate(6deg);
+  position: absolute;
+  top: 107.01px;
+  right: 34.3px;
+}
+
+div.big-card .little-star {
+  position: absolute;
+  bottom: 74.17px;
+  right: 42.5px;
+}
+
+div.card > div.movie-title {
+  font-weight: 700;
+  font-size: 15.7px;
+  line-height: 18.03px;
+  margin-left: 12px;
+  margin-top: 11px;
+  margin-bottom: 3.03px;
+  font-family: "Baloo2";
+}
+
+div.card > span {
+  gap: 5px;
+  width: 228px;
+  height: 61.89px;
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  text-align: center;
+  transform: translateY(-30%);
+}
+
+div.card > span > img {
+  margin-left: 12px;
+  margin-bottom: 15.46px;
+}
+
+div.card > span > div.hours {
+  margin-bottom: 12px;
+  font-family: "space";
+  font-size: 11.5px;
+  line-height: 17.66px;
+  font-weight: 500;
+  /* margin-left: 27.94px; */
+}
+
+div.big-card > div.card > img {
+  width: 228px;
+  height: 341.99px;
 }
 
 div.footer-text div.navbar-logo {
