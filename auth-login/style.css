@@ -78,7 +78,6 @@ section.login {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  transform: translateX(2.5%);
 }
 
 .card-body {
