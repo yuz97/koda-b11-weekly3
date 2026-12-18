@@ -32,6 +32,7 @@ nav {
   flex-direction: row;
   line-height: 35px;
   padding: 0 30px;
+  margin-left: 15px;
 }
 
 .navbar .navbar-logo {
@@ -46,23 +47,100 @@ nav {
   font-family: "Baloo2-bold";
 }
 
-.navbar div.back-home {
-  margin-right: 20px;
-  background-color: #3a4446;
-  color: #d7c7b7;
-  padding: 2px 10px;
-  border-radius: 20px;
-  font-family: "space";
-  border: 1px solid #545e5f;
+.back-home {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  flex-direction: row;
 }
 
 div.back-home > a {
   text-decoration: none;
   color: #d7c7b7;
+  margin: auto 10px;
+  display: flex;
+  gap: 5px;
+  font-weight: 500;
+}
+
+div.back-home > a:nth-child(1) {
+  padding: 2px 10px;
+  border: 1px solid #4c4741;
+  border-radius: 28px;
+  background-color: #494941;
+  border: unset;
+}
+
+div.back-home > a:nth-child(4) {
+  padding: 2px 10px;
+  border: 1px solid #a2795b;
+  border-radius: 28px;
+  background-color: #a2795b;
+  border: unset;
+  color: #20282a;
+  width: 70px;
+}
+
+/* header  */
+header {
+  background-color: #2c3638;
+  padding: 64px 42.5px;
+  color: #c1c4bc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.showing-town {
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: 1px solid #6a5c4f;
+  width: 212px;
+  display: flex;
+  text-align: center;
+  gap: 8px;
+  background-color: #3f413e;
+  margin-bottom: 13px;
+}
+
+.big-screen {
+  font-family: "Baloo2-bold";
+  font-size: 69.6px;
+  font-weight: 800;
+  line-height: 70.99px;
+}
+
+.big-screen span:nth-child(1) {
+  color: #ddd8c5;
+}
+.big-screen span:nth-child(2) {
+  color: #dac9b7;
+}
+
+.big-screen span:nth-child(3) {
+  color: #a57956;
+  display: block;
+}
+
+.big-screen-text {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 17.6px;
+  line-height: 27.26px;
+}
+
+button.btn-browse {
+  background-color: #a27b5c;
+  color: black;
+  width: 193.63px;
+  height: 50.44px;
+  border: unset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9.43px;
+  border-radius: 20px;
+  font-family: "space";
 }
 
 div.footer-text div.navbar-logo {
