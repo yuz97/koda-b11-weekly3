@@ -17,14 +17,9 @@
 body {
   margin: 0;
   font-family: "Baloo2";
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
 }
 
 nav {
-  width: 1265px;
   height: 72px;
   background-color: #2c3638;
   border-bottom: 1px solid rgba(215, 199, 183, 0.5);
@@ -65,9 +60,12 @@ nav {
 
 section.login {
   background-color: #2c3638;
-  width: 1265px;
   height: 600px;
-  padding-top: 50px;
+  padding-top: 10px;
+  padding-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .card {
@@ -381,7 +379,6 @@ span.seat-number {
 }
 
 footer {
-  width: 1265px;
   height: 284px;
   background-color: #20282a;
 }
