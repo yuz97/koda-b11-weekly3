@@ -95,12 +95,22 @@ header {
   padding: 5px 10px;
   border-radius: 20px;
   border: 1px solid #6a5c4f;
-  width: 212px;
+  width: 212.13px;
   display: flex;
+  align-items: center;
   text-align: center;
   gap: 8px;
+  height: 28.21px;
   background-color: #3f413e;
   margin-bottom: 13px;
+}
+
+.showing-town > div.text {
+  font-family: "space";
+  font-size: 11.8px;
+  font-weight: bold;
+  letter-spacing: 1.18px;
+  line-height: 14.21px;
 }
 
 .big-screen {
@@ -129,18 +139,98 @@ header {
   line-height: 27.26px;
 }
 
+.button-movies {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transform: translateX(-15%);
+  margin-bottom: 28px;
+  margin-left: -11px;
+}
+
 button.btn-browse {
   background-color: #a27b5c;
-  color: black;
   width: 193.63px;
   height: 50.44px;
+  border: unset;
+  gap: 9.43px;
+  border-radius: 20px;
+  font-family: "space";
+  font-weight: 600;
+  font-size: medium;
+  color: #212a27;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button.btn-works {
+  background-color: #c9c2b3;
+  height: 50.44px;
+  width: 180.03px;
+  border-radius: 20px;
   border: unset;
   display: flex;
   align-items: center;
   justify-content: center;
+  color: #212a27;
   gap: 9.43px;
-  border-radius: 20px;
+  font-weight: 600;
+  font-size: medium;
   font-family: "space";
+}
+
+div.movies-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transform: translateX(-11%);
+}
+
+.movies-counter > div.card {
+  border-radius: 14px;
+  border: 1px solid #4d5758;
+  background-color: #374143;
+  display: flex;
+  flex-direction: column;
+}
+
+.movies-counter div.card:nth-child(1) {
+  width: 158.79px;
+  height: 67.55px;
+}
+
+.movies-counter > div.card:nth-child(2) {
+  width: 146.84px;
+  height: 67.55px;
+}
+
+.movies-counter > div.card:nth-child(3) {
+  width: 104.7px;
+  height: 67.55px;
+}
+
+.movies-counter > div.card > h1 {
+  width: 28.5px;
+  height: 25.2px;
+  margin-top: 11px;
+  margin-left: 16px;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 25.2px;
+  font-family: "Baloo2-bold";
+}
+
+.movies-counter > div.card > p {
+  font-family: "space";
+  font-size: 11.8px;
+  line-height: 18.35px;
+  font-weight: 500;
+  margin-top: -10px;
+  margin-left: 16px;
+  margin-bottom: 11.01px;
 }
 
 div.footer-text div.navbar-logo {
