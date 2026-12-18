@@ -1,0 +1,330 @@
+@font-face {
+  font-family: "Baloo2";
+  src: url("../assets/Baloo2-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-size: medium;
+}
+
+@font-face {
+  font-family: "Baloo2-bold";
+  src: url("../assets/Baloo2-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "space";
+  src: url("../assets/SpaceGrotesk-Regular.ttf") format("truetype");
+}
+body {
+  margin: 0;
+  font-family: "Baloo2";
+}
+
+.card {
+  border: 1px solid;
+  border: unset;
+  margin: 10px;
+  width: 1180px;
+  height: 486.23px;
+  border-radius: 28px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: row;
+}
+
+.card-body-left {
+  background-color: #3f4f4f;
+  color: #d4d4ca;
+  height: 486.23px;
+  padding-left: 32px;
+  padding-top: 80px;
+  border-left: 8px solid #a27b5c;
+}
+.wellcome-back {
+  margin-bottom: 10px;
+  padding: 6px;
+  border: 1px solid #a27b5c;
+  width: 140px;
+  text-align: center;
+  background-color: #505652;
+  border-radius: 20px;
+  font-family: "space";
+  font-size: 12px;
+  letter-spacing: 1px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wellcome-back img {
+  padding: 0 5px;
+}
+
+.title-login {
+  font-family: "Baloo2-bold";
+  font-size: 38px;
+  font-weight: 800;
+}
+
+.description-login {
+  padding-right: 8px;
+  letter-spacing: 0.2px;
+  font-family: "space";
+  font-size: 15px;
+  font-weight: 100;
+  line-height: 23px;
+}
+
+/* bagian ticket  */
+.ticket {
+  display: flex;
+  width: 80%;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* bagian kiri ticket */
+.ticket-left {
+  flex: 1;
+  background-color: #e4ddd0;
+  padding: 20px;
+  height: 80px;
+  border-bottom-left-radius: 16px;
+  overflow: hidden;
+}
+
+h1.title {
+  transform: translateY(-30%);
+}
+
+.pin-lokasi {
+  margin-top: -20px;
+  padding: 5px 0;
+  display: flex;
+  align-items: center;
+}
+
+.pin-lokasi svg {
+  margin-right: 5px;
+}
+
+.pin-lokasi span,
+.pin-lokasi svg {
+  color: #3f4f4f;
+  font-size: 14px;
+}
+
+.brand {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #6b533b;
+  text-transform: uppercase;
+  margin-top: 50px;
+}
+
+.title {
+  font-size: 29px;
+  font-family: "Baloo2-bold";
+  color: #263332;
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.ticket {
+  margin: 20px 0;
+}
+
+/* bagian kanan ticket */
+.ticket-right {
+  width: 80px;
+  background-color: #d6c3ad;
+  border-left: 1.5px dashed #8c7a68;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 16px;
+  line-height: 15px;
+}
+
+div.icon-circle {
+  margin-bottom: 5px;
+}
+
+span.seat-label {
+  font-size: 11px;
+}
+
+span.seat-number {
+  font-size: 12px;
+}
+
+/* Lekukan sobekan tiket atas & bawah */
+.ticket-right::before,
+.ticket-right::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 13px;
+  background-color: #3f4f4f;
+  border-radius: 50%;
+  left: -10px;
+}
+
+.ticket-right::before {
+  top: -4px;
+}
+
+.ticket-right::after {
+  bottom: -5px;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #263332;
+  color: #e4ddd0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.seat-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #544d46;
+  margin-bottom: 4px;
+}
+
+.seat-number {
+  font-size: 16px;
+  font-weight: 800;
+  color: #263332;
+}
+
+.benefits > div {
+  display: flex;
+  flex-direction: row;
+  margin: 8px 0;
+}
+
+.benefits > div > img {
+  margin-right: 10px;
+  width: 14px;
+  height: 14px;
+  border: 1px solid rgba(221, 215, 201, 0.3);
+  padding: 6px;
+  border-radius: 10px;
+  background-color: #4a5a59;
+}
+
+.card-body-right {
+  background-color: #ddd7c9;
+  width: 650px;
+  overflow: hidden;
+  font-family: "space";
+  padding: 10px 0;
+}
+
+.card-body-right > div.member-title {
+  margin-top: 90px;
+  margin-left: 30px;
+}
+
+.card-body div.member-title span.member {
+  font-family: "space";
+  font-size: 12.5px;
+  letter-spacing: 0.8px;
+  font-weight: 600;
+  color: #665440;
+}
+.card-body h1 {
+  margin-top: 5px;
+  margin-bottom: 4px;
+  font-weight: bolder;
+  font-size: 31px;
+}
+.card-body p {
+  color: #6f6e68;
+  letter-spacing: 0.2px;
+}
+
+.member-title h1 {
+  font-family: "Baloo2-bold";
+  font-weight: bolder;
+  font-size: 35px;
+  margin-top: -5px;
+  color: #2c3437;
+}
+
+.member-title p {
+  margin-top: -5px;
+  font-size: 15px;
+}
+
+.input-login {
+  display: flex;
+  flex-direction: column;
+  margin-left: 30px;
+  margin-bottom: 20px;
+}
+
+.input-login .email,
+.input-login .password {
+  font-size: 13px;
+  font-weight: 500;
+  color: #2c3437;
+  margin-bottom: 7px;
+}
+
+.input-login .input-email,
+.input-login .input-password {
+  width: 87%;
+  padding: 15px;
+  border: 1px solid #d0ccc1;
+  border-radius: 10px;
+  background-color: #e9e5dc;
+}
+
+.password-eye {
+  position: relative;
+}
+
+.password-eye img {
+  position: absolute;
+  right: 65px;
+  top: 15px;
+}
+
+.button-login {
+  margin-left: 30px;
+  width: 88%;
+  padding: 15px;
+  border-radius: 20px;
+  border: unset;
+  background-color: #a27b5c;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.create-account {
+  text-align: center;
+  font-size: 14px;
+  color: #6f6e68;
+  margin-top: 20px;
+}
+
+.create-account a {
+  color: #675a47;
+  font-weight: 900;
+}
