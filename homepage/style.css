@@ -450,14 +450,24 @@ section > div.list-card-now-showing {
   height: 678.4px;
   border-radius: 20px;
   padding-bottom: 200px;
+  position: relative;
 }
 
 .list-card-now-showing > div.card > div.card-header img {
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
-  background-color: red;
   width: 400px;
-  /* width: 275.5px; */
+}
+
+.list-card-now-showing .card .card-time {
+  position: absolute;
+  left: 18px;
+  bottom: 33%;
+  color: #ddd7c9;
+  background-color: #1f2427;
+  border-radius: 20px;
+  padding: 5px 8px;
+  height: 24px;
 }
 
 .list-card-now-showing .card-body {
@@ -470,8 +480,64 @@ section > div.list-card-now-showing {
 }
 
 .list-card-now-showing .card-body .category > div {
-  display: inline-block;
-  background-color: bisque;
+  color: #2c353a;
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.5px;
+  line-height: 13.82px;
+  display: inline-flex;
+}
+
+.list-card-now-showing .card-body .category > div:nth-child(1) {
+  background-color: #d2dbd2;
+  width: 66px;
+  height: 24px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid #a4afa9;
+}
+.list-card-now-showing .card-body .category > div:nth-child(2) {
+  background-color: #d8c9b6;
+  width: 66px;
+  height: 24px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid #bfb3a5;
+}
+
+.list-card-now-showing .card-body .category > div:nth-child(3) {
+  background-color: #c9c2b2;
+  width: 34px;
+  height: 24px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #afaba0;
+}
+
+.list-card-now-showing .card-body .category > div:nth-child(4) {
+  background-color: #dadfd9;
+  width: 93px;
+  height: 24.5px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #afb3b2;
+  gap: 3px;
+}
+
+.list-card-now-showing .card-body .category > div:nth-child(5) {
+  background-color: #c9c2b2;
+  width: 34px;
+  height: 24px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #afaba0;
 }
 
 .list-card-now-showing .card-body,
