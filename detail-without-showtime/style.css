@@ -1,0 +1,415 @@
+@font-face {
+  font-family: "Baloo2";
+  src: url("../../assets/Baloo2-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-size: medium;
+}
+
+@font-face {
+  font-family: "Baloo2-bold";
+  src: url("../../assets/Baloo2-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "space";
+  src: url("../../assets/SpaceGrotesk-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "space-bold";
+  src: url("../../assets/SpaceGrotesk-Bold.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+  font-family: "Baloo2";
+}
+
+nav {
+  height: 72px;
+  background-color: #2c3638;
+  border-bottom: 1px solid rgba(215, 199, 183, 0.5);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  line-height: 35px;
+  padding: 0 30px;
+  margin-left: 15px;
+}
+
+.navbar .navbar-logo {
+  display: flex;
+  margin: auto 20px;
+}
+
+.navbar-logo h1 {
+  color: #d7c7b7;
+  font-weight: bolder;
+  margin-left: 10px;
+  font-family: "Baloo2-bold";
+}
+
+.back-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+}
+
+div.back-home > a {
+  text-decoration: none;
+  color: #d7c7b7;
+  margin: auto 10px;
+  display: flex;
+  gap: 5px;
+  font-weight: 500;
+}
+
+div.back-home > a:nth-child(1) {
+  padding: 2px 10px;
+  border: 1px solid #4c4741;
+  border-radius: 28px;
+  background-color: #494941;
+  border: unset;
+}
+
+div.back-home > a:nth-child(4) {
+  padding: 2px 10px;
+  border: 1px solid #a2795b;
+  border-radius: 28px;
+  background-color: #a2795b;
+  border: unset;
+  color: #20282a;
+  width: 70px;
+}
+
+section.movie {
+  background-color: #2c3638;
+  padding: 30px 42.5px;
+  height: 492px;
+}
+
+section.movie div.card {
+  border: 1px solid #576162;
+  border-radius: 20px;
+  padding: 36px;
+  color: #dad7ce;
+  display: flex;
+  gap: 36px;
+}
+
+section.movie div.card > div.card-header img {
+  width: 280px;
+  height: 420px;
+  border-radius: 20px;
+  flex-grow: 2;
+}
+
+section.movie > div.card-body > div.now-showing {
+  flex-grow: 4;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 13.4px;
+  line-height: 20.63px;
+}
+
+section.movie > div.card > div.card-body > div.category {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+section.movie > div.card > div.card-body > div.category > div:nth-child(1) {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+section.movie > div.card > div.card-body > div.category > div:nth-child(2) {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+section.movie > div.card > div.card-body > div.category > div:nth-child(3) {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+
+section.movie > div.card > div.card-body h1 {
+  font-family: "Baloo2-bold";
+  font-size: 57.6px;
+  line-height: 58.75px;
+  margin-top: 12px;
+}
+
+section.movie > div.card > div.card-body > div.rating {
+  display: flex;
+  gap: 10px;
+  margin-top: -30px;
+  align-items: center;
+  text-align: center;
+}
+
+section.movie > div.card > div.card-body > div.rating > div {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+
+section.movie > div.card > div.card-body > p.description {
+  font-family: "space";
+  font-size: 16px;
+  line-height: 25.6px;
+  font-weight: 400;
+  width: 566px;
+  margin-top: 10px;
+}
+
+section.movie > div.card > div.card-body > div.pick-movie {
+  display: flex;
+}
+
+section.movie
+  > div.card
+  > div.card-body
+  > div.pick-movie
+  > button:nth-child(1) {
+  width: 202.58px;
+  height: 50px;
+  border-radius: 20px;
+  background-color: #a27b5c;
+  border: unset;
+  color: #212a29;
+  font-family: "space";
+  font-weight: 600;
+  font-size: 16.3px;
+  line-height: 18px;
+}
+
+section.movie > div.card > div.card-body > div.pick-movie > button > img {
+  width: 17px;
+  height: 17px;
+  transform: translateY(11%);
+}
+
+section.showtime {
+  background-color: #2c3638;
+  padding: 36px 42.5px;
+  color: #ddd7c9;
+}
+
+section.showtime > div.pickdate > div > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 37.6px;
+  line-height: 43.24px;
+  letter-spacing: 0.19px;
+  margin-top: -20px;
+}
+
+section.showtime > div.pickdate > div > div.pick {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 15.2px;
+  line-height: 23.56px;
+  margin-top: -20px;
+}
+
+section.showtime > div.pickdate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+section.showtime > div.pickdate > div:nth-child(2) {
+  font-family: "space";
+  font-weight: 500;
+  font-size: 13.6px;
+  line-height: 21px;
+  transform: translateY(75%);
+}
+
+section.showtime > div.card-pickdate {
+  height: 267.63px;
+  background-color: #dcd7c9;
+  border-radius: 20px;
+  margin-top: 18px;
+}
+
+section.showtime > div.card-pickdate > div.date {
+  width: 87.59px;
+  padding: 10px 0;
+  background-color: #2c3639;
+  margin-left: 22px;
+  transform: translateY(40%);
+  border-radius: 10px;
+  text-align: center;
+  font-family: "space";
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 15.74px;
+}
+
+section.marquee {
+  margin-top: -25px;
+  padding: 0 42.5px 110px;
+  background-color: #2c3638;
+  color: #ddd7c9;
+}
+
+section.marquee h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 37.6px;
+  line-height: 43px;
+  letter-spacing: 0.19px;
+}
+
+section.marquee p {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 23.56px;
+  margin-top: -20px;
+}
+
+section.marquee > div.card-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+section.marquee > div.card-section > div.card {
+  height: 121px;
+  width: 283px;
+  border: 1px solid #4f595a;
+  border-radius: 20px;
+  background-color: #374143;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section.marquee > div.card-section > div.card > div.card-image img {
+  width: 62px;
+  height: 93px;
+  padding: 13px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+section.marquee > div.card-section > div.card > div.card-description {
+  transform: translateY(-10%);
+}
+
+section.marquee > div.card-section > div.card > div.card-description h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 16.6px;
+  line-height: 19px;
+  letter-spacing: 0.08px;
+}
+
+section.marquee > div.card-section > div.card > div.card-description > div {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  margin-top: -8px;
+}
+
+section.marquee
+  > div.card-section
+  > div.card
+  > div.card-description
+  > div.view-film {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  display: flex;
+  gap: 3.26px;
+  margin-top: 10.26px;
+}
+
+section.marquee > div.card-section > div.card {
+  flex: 1;
+  justify-content: flex-start;
+  padding-right: 16px;
+}
+
+div.footer-text div.navbar-logo {
+  display: flex;
+}
+
+div.footer-text p {
+  margin-top: -10px;
+}
+
+footer {
+  height: 284px;
+  background-color: #20282a;
+}
+
+.footer-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: row;
+  padding: 20px 25px;
+  color: #ddd7c9;
+  transform: translateX(-9.5%);
+}
+
+div > ul.explore,
+div > ul.box-office {
+  list-style: none;
+}
+
+div > ul.box-office {
+  transform: translateY(-40%);
+}
+
+footer hr {
+  width: 95%;
+  opacity: 0.1;
+  margin-left: 42px;
+  height: auto;
+  transform: translateX(0.5%);
+}
+.footer-text {
+  display: flex;
+  flex-direction: column;
+}
+
+footer .copyright {
+  transform: translateX(-2%);
+  padding-top: 10px;
+  font-family: "Baloo2";
+  font-weight: 100;
+  opacity: 0.5;
+  color: #ddd7c9;
+  margin-left: 85px;
+}
+
+/* buat layar memenuhi  */
+section.movie div.card {
+  width: 100%;
+  box-sizing: border-box;
+}
