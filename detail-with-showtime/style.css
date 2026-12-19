@@ -1,0 +1,136 @@
+@font-face {
+  font-family: "Baloo2";
+  src: url("../../assets/Baloo2-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-size: medium;
+}
+
+@font-face {
+  font-family: "Baloo2-bold";
+  src: url("../../assets/Baloo2-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "space";
+  src: url("../../assets/SpaceGrotesk-Regular.ttf") format("truetype");
+}
+body {
+  margin: 0;
+  font-family: "Baloo2";
+}
+
+nav {
+  height: 72px;
+  background-color: #2c3638;
+  border-bottom: 1px solid rgba(215, 199, 183, 0.5);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  line-height: 35px;
+  padding: 0 30px;
+  margin-left: 15px;
+}
+
+.navbar .navbar-logo {
+  display: flex;
+  margin: auto 20px;
+}
+
+.navbar-logo h1 {
+  color: #d7c7b7;
+  font-weight: bolder;
+  margin-left: 10px;
+  font-family: "Baloo2-bold";
+}
+
+.back-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+}
+
+div.back-home > a {
+  text-decoration: none;
+  color: #d7c7b7;
+  margin: auto 10px;
+  display: flex;
+  gap: 5px;
+  font-weight: 500;
+}
+
+div.back-home > a:nth-child(1) {
+  padding: 2px 10px;
+  border: 1px solid #4c4741;
+  border-radius: 28px;
+  background-color: #494941;
+  border: unset;
+}
+
+div.back-home > a:nth-child(4) {
+  padding: 2px 10px;
+  border: 1px solid #a2795b;
+  border-radius: 28px;
+  background-color: #a2795b;
+  border: unset;
+  color: #20282a;
+  width: 70px;
+}
+
+div.footer-text div.navbar-logo {
+  display: flex;
+}
+
+div.footer-text p {
+  margin-top: -10px;
+}
+
+footer {
+  height: 284px;
+  background-color: #20282a;
+}
+
+.footer-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: row;
+  padding: 20px 25px;
+  color: #ddd7c9;
+  transform: translateX(-9.5%);
+}
+
+div > ul.explore,
+div > ul.box-office {
+  list-style: none;
+}
+
+div > ul.box-office {
+  transform: translateY(-40%);
+}
+
+footer hr {
+  width: 95%;
+  opacity: 0.1;
+  margin-left: 42px;
+  height: auto;
+  transform: translateX(0.5%);
+}
+.footer-text {
+  display: flex;
+  flex-direction: column;
+}
+
+footer .copyright {
+  transform: translateX(-2%);
+  padding-top: 10px;
+  font-family: "Baloo2";
+  font-weight: 100;
+  opacity: 0.5;
+  color: #ddd7c9;
+  margin-left: 85px;
+}
