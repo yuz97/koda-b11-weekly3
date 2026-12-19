@@ -433,20 +433,23 @@ div.now-showing > div.show-all-movie {
 
 section > div.list-card-now-showing {
   background-color: #2c3638;
-  height: 773.2px;
-  padding-bottom: 200px;
+  /* padding-left: 42.5px;
+  padding-right: 42.5px;
+  padding-bottom: 62px; */
+  padding: 0 42.5px 62px;
 }
 
 .list-card-now-showing {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
+  flex-direction: row;
 }
 
 .list-card-now-showing > div.card {
   height: 678.4px;
   border-radius: 20px;
-  margin: auto 42.5px;
+  padding-bottom: 200px;
 }
 
 .list-card-now-showing > div.card > div.card-header img {
@@ -462,7 +465,8 @@ section > div.list-card-now-showing {
   /* padding-left: 17px;
   padding-right: 17px;
   padding-top: 16px; */
-  padding: 16px 17px 0px 17px;
+  padding: 16px 17px 0 17px;
+  width: 366px;
 }
 
 .list-card-now-showing .card-body .category > div {
