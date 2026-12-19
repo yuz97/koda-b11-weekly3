@@ -258,6 +258,7 @@ section.showtime > div.pickdate {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  box-sizing: border-box;
 }
 
 section.showtime > div.pickdate > div:nth-child(2) {
@@ -354,7 +355,7 @@ section.showtime > div.card-pickdate > div.hours img {
 section.showtime hr {
   margin-top: 16px;
   border: 1px dashed #b6b2a6;
-  width: 95%;
+  width: 97%;
 }
 
 section.showtime p {
@@ -364,6 +365,96 @@ section.showtime p {
   font-weight: 400;
   line-height: 18.85px;
   font-family: "space";
+}
+
+section.marquee {
+  margin-top: -25px;
+  padding: 0 42.5px 110px;
+  background-color: #2c3638;
+  color: #ddd7c9;
+}
+
+section.marquee h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 37.6px;
+  line-height: 43px;
+  letter-spacing: 0.19px;
+}
+
+section.marquee p {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 23.56px;
+  margin-top: -20px;
+}
+
+section.marquee > div.card-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+section.marquee > div.card-section > div.card {
+  height: 121px;
+  width: 283px;
+  border: 1px solid #4f595a;
+  border-radius: 20px;
+  background-color: #374143;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section.marquee > div.card-section > div.card > div.card-image img {
+  width: 62px;
+  height: 93px;
+  padding: 13px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+section.marquee > div.card-section > div.card > div.card-description {
+  transform: translateY(-10%);
+}
+
+section.marquee > div.card-section > div.card > div.card-description h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 16.6px;
+  line-height: 19px;
+  letter-spacing: 0.08px;
+}
+
+section.marquee > div.card-section > div.card > div.card-description > div {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  margin-top: -8px;
+}
+
+section.marquee
+  > div.card-section
+  > div.card
+  > div.card-description
+  > div.view-film {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  display: flex;
+  gap: 3.26px;
+  margin-top: 10.26px;
+}
+
+section.marquee > div.card-section > div.card {
+  flex: 1;
+  justify-content: flex-start;
+  padding-right: 16px;
 }
 
 div.footer-text div.navbar-logo {
