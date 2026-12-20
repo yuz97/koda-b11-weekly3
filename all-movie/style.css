@@ -175,7 +175,7 @@ section.card-movies > div.card:first-child {
   grid-row: span 2;
   display: flex;
   flex-direction: column;
-  height: 1100px;
+  height: 1050px;
   background-color: #ddd7c9;
   padding: 22px;
 }
