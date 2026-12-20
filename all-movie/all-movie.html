@@ -53,37 +53,210 @@
 
       <section class="card-movies">
         <div class="card">
-          <div class="card-header">
-            <img src="../images/spider-man-brand-new-day.jpg" alt="avenger" />
-          </div>
-          <div class="card-time">
-            <img src="../assets/icon-clock.svg" alt="time" /> no showtimes yet
-          </div>
-          <div class="card-body">
-            <div class="category">
-              <div><img src="../assets/cpu.svg" alt="science" /> Sci-Fi</div>
-              <div><img src="../assets/zap.svg" alt="action" />Action</div>
-              <div><img src="../assets/plus.svg" alt="plus" />1</div>
-            </div>
-            <h1>Spider-Man: Brand New Day</h1>
-            <div class="hours">
-              <img src="../assets/black-clock.svg" alt="hours" /> 2h 25m
-            </div>
-            <p>
-              Beloved heroes from three distinct universes are set on a deadly
-              collision course and face an existential threa
-            </p>
-          </div>
-          <div class="card-footer">
-            <hr />
+          <div class="filter">
             <div>
-              <p><span>FROM</span>-</p>
-              <button>
-                Get tickets
-                <img src="../assets/arrow-right.svg" alt="arrow-right" />
-              </button>
+              <svg
+                width="30"
+                height="30"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="30" height="30" rx="9" fill="#A27B5C" />
+                <g clip-path="url(#clip0_12_1907)">
+                  <path
+                    d="M9.66663 22.47V17.8033"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M9.66663 15.1366V10.47"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M15 22.47V16.47"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M15 13.8033V10.47"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M20.3334 22.4699V19.1366"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M20.3334 16.47V10.47"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M7.66663 17.8033H11.6666"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M13 13.8033H17"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                  <path
+                    d="M18.3334 19.1366H22.3334"
+                    stroke-width="1.33333"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke="#20282A"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_12_1907">
+                    <rect
+                      width="16"
+                      height="16"
+                      fill="white"
+                      transform="translate(7 8.46997)"
+                    />
+                  </clipPath>
+                </defs>
+              </svg>
+              Filters
             </div>
+            <button>
+              Collapse
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 13 13"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M9.36 7.80005L6.24 4.68005L3.12 7.80005"
+                  stroke-width="1.04"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke="#2C3639"
+                />
+              </svg>
+            </button>
           </div>
+          <p>All active movies are included. Hidden movies never appear.</p>
+
+          <form>
+            <div>
+              <label for="search">Search movies</label>
+              <input type="text" name="search" id="search" />
+              <div>
+                <img src="../assets/16-search.svg" alt="search" /> Title, genre,
+                or rating
+              </div>
+            </div>
+
+            <div>
+              <label for="rating">Age rating</label>
+              <select name="rating" id="rating">
+                <option value="">All ratings</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="runtime">Runtime</label>
+              <select name="runtime" id="runtime">
+                <option value="">Any runtime</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="available">Availability</label>
+              <select name="available" id="available">
+                <option value="">Any availability</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="price">Max price</label>
+              <select name="price" id="price">
+                <option value="">Any price</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="sort-by">Sort by</label>
+              <select name="sort-by" id="sort-by">
+                <option value="">Featured</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+              </select>
+            </div>
+
+            <div>
+              <fieldset>
+                <!-- <label for="sort-by">Genres</label> -->
+                <legend>Genres</legend>
+                <div class="genres">
+                  <div class="selected">
+                    <img src="../assets/movie.svg" alt="movie" /> All genres
+                  </div>
+                  <div><img src="../assets/zap.svg" alt="movie" /> Action</div>
+                  <div>
+                    <img src="../assets/smile.svg" alt="movie" /> Comedy
+                  </div>
+                  <div><img src="../assets/cpu.svg" alt="movie" /> Sci-Fi</div>
+                  <div>
+                    <img src="../assets/feather.svg" alt="movie" /> Drama
+                  </div>
+                  <div><img src="../assets/moon.svg" alt="movie" /> Horror</div>
+                  <div>
+                    <img src="../assets/star.svg" alt="movie" /> Animation
+                  </div>
+                  <div>
+                    <img src="../assets/compass.svg" alt="movie" /> Adventure
+                  </div>
+                  <div>
+                    <img src="../assets/heart.svg" alt="movie" /> Romance
+                  </div>
+                  <div>
+                    <img src="../assets/activity.svg" alt="movie" /> Thriller
+                  </div>
+                  <div>
+                    <img src="../assets/shield.svg" alt="movie" /> Crime
+                  </div>
+                  <p>
+                    Select one or more genres. Results include movies that match
+                    any selected genre.
+                  </p>
+                </div>
+              </fieldset>
+            </div>
+          </form>
         </div>
 
         <div class="card">
