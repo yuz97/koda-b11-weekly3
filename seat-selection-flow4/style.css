@@ -514,7 +514,10 @@ section.order .promo-input input {
 }
 
 section.order .promo-input input::placeholder {
-  color: #7c8280;
+  color: #2a3538;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 13.4px;
 }
 
 section.order .promo-input button {
@@ -562,7 +565,7 @@ section.order .discount {
   line-height: 19.34px;
   background-color: #d1dbd2;
   border-left: 3px solid #3f5347;
-  padding: 5px 10px;
+  padding: 4.5px;
   border-radius: 15px;
   margin-bottom: 16px;
   gap: 3px;
