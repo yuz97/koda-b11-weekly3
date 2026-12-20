@@ -171,6 +171,13 @@ section.card-movies > div.card {
   position: relative;
 }
 
+section.card-movies > div.card > p {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 12.6px;
+  line-height: 19.59px;
+}
+
 section.card-movies > div.card:first-child {
   grid-row: span 2;
   display: flex;
