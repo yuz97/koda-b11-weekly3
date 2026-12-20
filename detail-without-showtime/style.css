@@ -182,11 +182,8 @@ section.movie > div.card > div.card-body > div.pick-movie {
   display: flex;
 }
 
-section.movie
-  > div.card
-  > div.card-body
-  > div.pick-movie
-  > button:nth-child(1) {
+section.movie > div.card > div.card-body > div.pick-movie > button:nth-child(1),
+div.card-pickdate > div > button {
   width: 202.58px;
   height: 50px;
   border-radius: 20px;
@@ -199,10 +196,11 @@ section.movie
   line-height: 18px;
 }
 
-section.movie > div.card > div.card-body > div.pick-movie > button > img {
+section.movie > div.card > div.card-body > div.pick-movie > button > img,
+div.card-pickdate > div > button > img {
   width: 17px;
   height: 17px;
-  transform: translateY(11%);
+  transform: translateY(13.5%);
 }
 
 section.showtime {
@@ -248,20 +246,27 @@ section.showtime > div.card-pickdate {
   background-color: #dcd7c9;
   border-radius: 20px;
   margin-top: 18px;
+  color: #353a3d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 44px 0;
 }
 
-section.showtime > div.card-pickdate > div.date {
-  width: 87.59px;
-  padding: 10px 0;
-  background-color: #2c3639;
-  margin-left: 22px;
-  transform: translateY(40%);
-  border-radius: 10px;
-  text-align: center;
+section.showtime > div.card-pickdate > div > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+}
+
+section.showtime > div.card-pickdate > div > p {
   font-family: "space";
-  font-weight: 600;
-  font-size: 13px;
-  line-height: 15.74px;
+  font-weight: 400;
+  font-size: 14.7px;
+  line-height: 23px;
 }
 
 section.marquee {
