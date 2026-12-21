@@ -1,0 +1,447 @@
+@font-face {
+  font-family: "Baloo2";
+  src: url("../../assets/Baloo2-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Baloo2-bold";
+  src: url("../../assets/Baloo2-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "space";
+  src: url("../../assets/SpaceGrotesk-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "space-bold";
+  src: url("../../assets/SpaceGrotesk-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "cascadia-bold";
+  src: url("../../assets/CascadiaMono-Bold.ttf") format("truetype");
+}
+
+body {
+  margin: 0;
+  font-family: "Baloo2";
+}
+
+nav {
+  height: 72px;
+  background-color: #2c3638;
+  border-bottom: 1px solid rgba(215, 199, 183, 0.5);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  line-height: 35px;
+  padding: 0 30px;
+  margin-left: 15px;
+}
+
+.navbar .navbar-logo {
+  display: flex;
+  margin: auto 20px;
+}
+
+.navbar-logo h1 {
+  margin-left: 10px;
+  color: #d7c7b7;
+  font-weight: bolder;
+  font-family: "Baloo2-bold";
+}
+
+.back-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-home > a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: auto 10px;
+  padding: 6px 14px;
+  border-radius: 28px;
+  text-decoration: none;
+  color: #d7c7b7;
+  font-family: "space", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.back-home > a:nth-child(1) {
+  padding: 8px 10px;
+  background-color: #4a4a41;
+  color: #ddd7c9;
+}
+
+.back-home > a.user-chip {
+  gap: 10px;
+  padding: 4px 14px 4px 6px;
+  background-color: #2f3b3d;
+  border: 1px solid rgba(215, 199, 183, 0.25);
+  color: #ddd7c9;
+}
+
+.user-chip .avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #a27b5c;
+  color: #20282a;
+  font-family: "space-bold", sans-serif;
+  font-size: 13px;
+}
+
+.user-chip .user-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.user-chip .user-info strong {
+  font-family: "space-bold", sans-serif;
+  font-size: 13px;
+}
+
+.user-chip .user-info small {
+  font-family: "space", sans-serif;
+  font-size: 9.5px;
+  letter-spacing: 0.8px;
+  opacity: 0.75;
+}
+
+.user-chip::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 6px;
+  border-right: 1.5px solid #ddd7c9;
+  border-bottom: 1.5px solid #ddd7c9;
+  transform: rotate(45deg);
+}
+
+section.confirmation {
+  min-height: 100vh;
+  padding-top: 28px;
+  background-color: #2c3638;
+}
+
+section.confirmation > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ddd7c9;
+}
+
+section.confirmation h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 40.48px;
+  letter-spacing: 0.18px;
+}
+
+section.confirmation p {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24.8px;
+  margin-top: -15px;
+}
+
+.ticket-card {
+  background-color: #3f4f4f;
+  /* height: 83.9px; */
+  padding: 5px 22px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.ticket-card > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ticket-card > div > div:first-child > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 21.6px;
+  line-height: 24.84px;
+  letter-spacing: 0.11px;
+}
+
+.ticket-card > div > div:first-child > p {
+  font-family: "space";
+  font-weight: 500;
+  font-size: 11.8px;
+  letter-spacing: 0.95px;
+  line-height: 18.35px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.ticket-card > div > span {
+  font-family: "space";
+  font-weight: 700;
+  font-size: 11.5px;
+  letter-spacing: 0.35px;
+  line-height: 13.82px;
+  background-color: #d3ddd2;
+  padding: 5px 10px;
+  color: #3d5646;
+  border-radius: 10px;
+  display: flex;
+  gap: 3px;
+}
+
+.ticket-card-detail {
+  background-color: #ddd7c9;
+  padding: 16px 22px;
+  color: #39383b;
+  border-top: 2px dashed #9d9f97;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  position: relative;
+}
+
+.ticket-card-detail::before,
+.ticket-card-detail::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #2c3638;
+}
+
+.ticket-card-detail::before {
+  left: -9px;
+}
+
+.ticket-card-detail::after {
+  right: -9px;
+}
+
+.ticket-card-detail > div > div:nth-child(1) > span {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 10.7px;
+  line-height: 16.62px;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  color: #4e5b5b;
+  gap: 3px;
+  text-align: left;
+  display: flex;
+}
+
+.ticket-card-detail > div > div:nth-child(1) > h1 {
+  font-family: "cascadia-bold";
+  font-weight: 700;
+  font-size: 22.4px;
+  line-height: 34.72px;
+  letter-spacing: 0.9px;
+  color: #2c3639;
+  text-transform: uppercase;
+  margin-top: 3.6px;
+  text-align: left;
+}
+
+.ticket-card-detail > div > div:nth-child(2) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  margin-top: -15px;
+}
+
+.ticket-card-detail > div > div:nth-child(2) > div > div > div:nth-child(1) {
+  font-family: "space-bold";
+  font-weight: 600;
+  color: #4e5b5b;
+  font-size: 10.7px;
+  line-height: 16.62px;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  margin-top: 15px;
+}
+
+.ticket-card-detail > div > div:nth-child(2) > div > div > div:nth-child(2) {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 15.7px;
+  line-height: 24.3px;
+}
+
+.ticket-card-detail > div > div:nth-child(2) > div:nth-child(2) {
+  margin-top: -110px;
+  transform: translateX(-100%);
+}
+
+.ticket-card-detail > div > div.ticket-card-order {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 2px dashed #9d9f97;
+  padding: 5px 0;
+}
+
+.ticket-card-detail > div > div.ticket-card-order > div:nth-child(1) {
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 13.8px;
+  line-height: 21.33px;
+  color: #2d3638;
+}
+
+.ticket-card-detail > div > div.ticket-card-order > div:nth-child(1) > span {
+  color: #465b4f;
+  font-family: "space-bold";
+  font-weight: 700;
+  font-size: 13.8px;
+  line-height: 21.33px;
+}
+
+.ticket-card-detail > div > div.ticket-card-order > div:nth-child(2) {
+  font-family: "Baloo2-bold";
+  font-weight: 900;
+  font-size: 19.5px;
+  line-height: 30.26px;
+}
+
+.ticket-card-detail > div > p {
+  color: #4e5b5b;
+  text-align: center;
+  font-family: "space";
+  font-weight: 400;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  margin-top: 5px;
+}
+
+.ticket-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  margin-bottom: 68px;
+}
+
+.ticket-button > button:nth-child(1) {
+  background-color: #a27b5c;
+  border-radius: 20px;
+  padding: 12.23px 15px;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 14.7px;
+  line-height: 16px;
+  border: unset;
+  color: #20282a;
+  display: flex;
+  column-gap: 3px;
+}
+
+.ticket-button > button:nth-child(2) {
+  background-color: #c9c2b2;
+  border-radius: 20px;
+  padding: 12.23px 15px;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 14.7px;
+  line-height: 16px;
+  border: unset;
+  color: #20282a;
+  display: flex;
+  column-gap: 3px;
+}
+
+.ticket-button > button:nth-child(3) {
+  background-color: #2c3638;
+  border-radius: 20px;
+  padding: 12.23px 15px;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 14.7px;
+  line-height: 16px;
+  border: none;
+  color: #dcd7c9;
+  display: flex;
+  column-gap: 3px;
+}
+
+footer {
+  height: 284px;
+  background-color: #20282a;
+}
+
+.footer-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: row;
+  padding: 20px 25px;
+  color: #ddd7c9;
+  transform: translateX(-9.5%);
+}
+
+.footer-text {
+  display: flex;
+  flex-direction: column;
+}
+
+div.footer-text div.navbar-logo {
+  display: flex;
+}
+
+div.footer-text p {
+  margin-top: -10px;
+}
+
+div > ul.explore,
+div > ul.box-office {
+  list-style: none;
+}
+
+div > ul.box-office {
+  transform: translateY(-40%);
+}
+
+ul.explore > li > a,
+ul.box-office > li > a {
+  text-decoration: none;
+  color: #ddd7c9;
+}
+
+footer hr {
+  width: 95%;
+  height: auto;
+  margin-left: 42px;
+  opacity: 0.1;
+  transform: translateX(0.5%);
+}
+
+footer .copyright {
+  margin-left: 85px;
+  padding-top: 10px;
+  transform: translateX(-2%);
+  font-family: "Baloo2";
+  font-weight: 100;
+  color: #ddd7c9;
+  opacity: 0.5;
+}

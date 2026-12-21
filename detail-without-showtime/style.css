@@ -391,6 +391,12 @@ div > ul.box-office {
   transform: translateY(-40%);
 }
 
+ul.explore > li > a,
+ul.box-office > li > a {
+  text-decoration: none;
+  color: #ddd7c9;
+}
+
 footer hr {
   width: 95%;
   opacity: 0.1;

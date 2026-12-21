@@ -82,6 +82,7 @@ section.login {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  justify-content: center;
   height: 630px;
   transform: translateX(23%);
 }
@@ -427,6 +428,12 @@ footer {
 div > ul.explore,
 div > ul.box-office {
   list-style: none;
+}
+
+ul.explore > li > a,
+ul.box-office > li > a {
+  text-decoration: none;
+  color: #ddd7c9;
 }
 
 div > ul.box-office {
