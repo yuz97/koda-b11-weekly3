@@ -334,6 +334,35 @@ section.confirmation p {
   margin-top: 5px;
 }
 
+.ticket-card-detail > div > div:nth-child(2) > div > .seats > div:nth-child(2) {
+  display: flex;
+  gap: 6px;
+}
+
+.ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div
+  > .seats
+  > div
+  > div:nth-child(1),
+.ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div
+  > .seats
+  > div
+  > div:nth-child(2) {
+  background-color: #2c3538;
+  width: 36px;
+  text-align: center;
+  border-radius: 20px;
+  color: #ddd7c9;
+  margin-bottom: 14px;
+  margin-top: 3px;
+  padding: 5px 7px;
+}
+
 .ticket-button {
   display: flex;
   align-items: center;
