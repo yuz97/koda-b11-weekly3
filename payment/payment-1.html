@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment</title>
+    <link rel="stylesheet" href="../components/font.css" />
+    <link rel="stylesheet" href="../components/seat-selection-container.css" />
+    <link rel="stylesheet" href="../components/seat-selection-navbar.css" />
+    <link rel="stylesheet" href="../components/seat-selection-showtime.css" />
+    <link rel="stylesheet" href="../components/payment.css" />
+    <link rel="stylesheet" href="../components/footer.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Navbar -->
+      <nav>
+        <div class="navbar">
+          <div class="navbar-logo">
+            <img src="../assets/logo-header.svg" alt="header" />
+            <h1>CinePop</h1>
+          </div>
+          <div class="back-home">
+            <a href="../detail-with-showtime/detail-with-showtime.html">
+              <img src="../assets/icon-now-showing.svg" alt="arrow-left" /> Now
+              Showing
+            </a>
+            <a href="../all-movie/all-movie.html">
+              <img src="../assets/search.svg" alt="arrow-left" /> Search Movies
+            </a>
+            <a href="../own-ticket/own-ticket.html">
+              <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
+            </a>
+            <a href="../user-profile/user-profile.html" class="user-chip">
+              <span class="avatar">B</span>
+              <span class="user-info">
+                <strong>Bruce</strong>
+                <small>CUSTOMER</small>
+              </span>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <section class="showtime">
+        <div class="card-movie">
+          <img
+            src="../images/48fca449ee42e761441a8a63fc112f08400d5aed.jpg"
+            alt="avenger"
+          />
+          <div>
+            <div class="date-time">
+              <div>
+                <img src="../assets/calendar.svg" alt="calendar" />Tue, 22 Dec
+              </div>
+              <div>
+                <img src="../assets/black-clock.svg" alt="hours" />12:30
+              </div>
+              <div>PG-13</div>
+            </div>
+            <h1>Avengers: Doomsday</h1>
+            <div class="room">
+              <div>
+                <img src="../assets/tv.svg" alt="tv" /> Studio 2 - Velvet Room
+              </div>
+              <div>
+                <img src="../assets/black-clock.svg" alt="clock" /> 2h 32m
+              </div>
+              <div>
+                <img src="../assets/credit-card.svg" alt="card" /> Rp 40.000 /
+                seat
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="arrow-movie">
+          <button>
+            <img src="../assets/black-arrow-left.svg" alt="back" /> Movie
+          </button>
+        </div>
+      </section>
+
+      <section class="payment-method">
+        <h2>Choose a payment method</h2>
+        <p>Select how you want to pay for these seats.</p>
+
+        <div class="card-payment-method">
+          <label class="payment-card">
+            <input type="radio" name="payment" checked />
+            <span class="radio"></span>
+            <span class="payment-icon"
+              ><img src="../assets/black-card.svg" alt=""
+            /></span>
+            <span class="payment-info">
+              <strong>Card</strong>
+              <small>Debit or credit card</small>
+            </span>
+            <span class="payment-check"
+              ><img src="../assets/brown-check.svg" alt="check"
+            /></span>
+          </label>
+
+          <label class="payment-card">
+            <input type="radio" name="payment" />
+            <span class="radio"></span>
+            <span class="payment-icon"
+              ><img src="../assets/black-dollar-sign.svg" alt="transfer"
+            /></span>
+            <span class="payment-info">
+              <strong>Bank transfer</strong>
+              <small>Transfer from your bank app</small>
+            </span>
+          </label>
+
+          <label class="payment-card">
+            <input type="radio" name="payment" />
+            <span class="radio"></span>
+            <span class="payment-icon"
+              ><img src="../assets/black-grid.svg" alt="qris"
+            /></span>
+            <span class="payment-info">
+              <strong>QRIS</strong>
+              <small>Scan with any QRIS-enabled app</small>
+            </span>
+          </label>
+
+          <label class="payment-card">
+            <input type="radio" name="payment" />
+            <span class="radio"></span>
+            <span class="payment-icon"
+              ><img src="../assets/black-smartphone.svg" alt="e-wallet"
+            /></span>
+            <span class="payment-info">
+              <strong>E-wallet</strong>
+              <small>GoPay, OVO, DANA, or ShopeePay</small>
+            </span>
+          </label>
+        </div>
+
+        <div class="payment-secure">
+          <svg
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
+          <span>Payment is secured</span>
+        </div>
+      </section>
+
+      <section class="order">
+        <div>
+          <img src="../assets/black-tag.svg" alt="price" />
+          <h3>Your order</h3>
+        </div>
+        <div class="seats">
+          <div class="seat-numb">D4</div>
+          <div class="seat-numb">D5</div>
+        </div>
+        <div>
+          <div>Seats (2 x Rp 40.000)</div>
+          <div>Rp 80.000</div>
+        </div>
+        <div>
+          <div>Promo discount</div>
+          <div>- Rp 8.000</div>
+        </div>
+        <hr />
+        <div>
+          <div class="total">Total</div>
+          <div class="angka">Rp 72.000</div>
+        </div>
+        <hr />
+
+        <div class="discount">
+          <div>
+            <img src="../assets/black-check-circle.svg" alt="checklist" />
+            <b>POPCORN10</b> applied, saving Rp 8.000
+          </div>
+          <button>&times;</button>
+        </div>
+
+        <button type="button" class="btn-continue">
+          <img src="../assets/black-card.svg" alt="card" /> Confirm payment
+        </button>
+
+        <button type="button" class="btn-back">
+          <img src="../assets/black-arrow-left.svg" alt="card" /> Back to seats
+        </button>
+      </section>
+      <footer>
+        <div class="footer-section">
+          <div class="footer-text">
+            <div class="navbar-logo">
+              <img src="../assets/logo-header.svg" alt="header" />
+              <h1>CinePop</h1>
+            </div>
+            <p>
+              Pick tonight's movie,choose your seat,and walk in <br />with a
+              ticket already in your pocket.
+            </p>
+          </div>
+          <div>
+            <ul class="explore">
+              <li><a href="">EXPLORE</a></li>
+              <li>
+                <a href="../detail-with-showtime/detail-with-showtime.html"
+                  >Now Showing</a
+                >
+              </li>
+              <li>
+                <a href="../all-movie/all-movie.html">Browse all movies</a>
+              </li>
+              <li><a href="../auth-login/auth-login.html">Log in</a></li>
+              <li><a href="../auth-register/register.html">Signup</a></li>
+              <li></li>
+            </ul>
+          </div>
+          <div>
+            <ul class="box-office">
+              <li><a href="">BOX OFFICE</a></li>
+              <li><a href="">Admin panel</a></li>
+              <li><a href="">Schedules</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="copyright">&copy;2026 Cinepop.</div>
+      </footer>
+    </div>
+  </body>
+</html>

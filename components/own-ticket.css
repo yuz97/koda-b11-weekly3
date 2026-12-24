@@ -1,0 +1,275 @@
+section.my-tickets {
+  background-color: #2c3638;
+  padding: 34px 42.5px 72px;
+}
+
+section.my-tickets > div:nth-child(1) {
+  color: #ddd7c9;
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  letter-spacing: 1.18px;
+  line-height: 14.21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #414340;
+  border: 1px solid #685a4d;
+  border-radius: 20px;
+  padding: 6px 13.8px;
+  width: 122.63px;
+  height: 28.21px;
+}
+
+section.my-tickets > div:nth-child(2) {
+  margin-top: -18px;
+  color: #ddd7c9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+section.my-tickets > div:nth-child(2) > div:nth-child(1) > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 43.2px;
+  line-height: 49.68px;
+  letter-spacing: 0.22px;
+}
+
+section.my-tickets > div:nth-child(2) > div:nth-child(1) > p {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 15.2px;
+  line-height: 23.56px;
+  margin-top: -22px;
+}
+
+section.my-tickets > div:nth-child(2) > div:nth-child(2) {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 13px;
+  text-align: center;
+  display: flex;
+}
+
+section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) {
+  background-color: #a27b5c;
+  color: #20282a;
+  border: 1px solid #5a6264;
+  padding: 8px 15px;
+  width: 45.66px;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(2),
+section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) {
+  border: 1px solid #5a6264;
+  padding: 8px 15px;
+  width: 94px;
+}
+
+section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  width: 88px;
+}
+
+section.my-tickets > p {
+  font-family: "space";
+  font-weight: 500;
+  font-size: 13.6px;
+  line-height: 21px;
+  color: #d9d5c9;
+  margin-top: -3px;
+}
+
+section.ticket-card {
+  background-color: #2c3638;
+  padding: 24px 42.5px 72px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: -75px;
+}
+
+section.ticket-card > div > div.card-header {
+  background-color: #3f4f4f;
+  width: 378.66px;
+  padding: 12.5px 16px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+section.ticket-card > div > div.card-header > h1 {
+  font-family: "cascadia-bold";
+  font-weight: 700;
+  font-size: 13.4px;
+  line-height: 20.83px;
+  letter-spacing: 1.08px;
+  color: #dcd7c9;
+}
+
+section.ticket-card > div > div.card-header > div.confirmed {
+  font-family: "space";
+  font-weight: 700;
+  font-size: 11.5px;
+  line-height: 13.82px;
+  letter-spacing: 0.35px;
+  background-color: #d0cbbd;
+  width: 96.48px;
+  height: 22px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+section.ticket-card > div > div.card-body {
+  background-color: #ddd7c9;
+  width: 378.66px;
+  padding: 16px;
+}
+
+section.ticket-card > div > div.card-body > hr {
+  border: 1px dashed #b0ada4;
+}
+
+section.ticket-card > div > div.card-body > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 19.8px;
+  line-height: 22.82px;
+  letter-spacing: 0.1px;
+}
+
+section.ticket-card > div > div.card-body > div {
+  font-family: "space";
+  font-weight: 500;
+  font-size: 13.4px;
+  line-height: 20.83px;
+  color: #4c5b5b;
+  padding: 3px 0;
+}
+
+section.ticket-card > div > div.card-body > div > button {
+  background-color: #2d343a;
+  border: unset;
+  color: #ddd7c9;
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+
+section.ticket-card > div.card-body > div:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+section.ticket-card > div > div.card-body > div:last-child > button {
+  background-color: #2c3638;
+  color: #ddd7c9;
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  border: unset;
+  border-radius: 10px;
+  margin-top: -10px;
+}
+
+section.ticket-card > div > div.card-footer {
+  background-color: #ddd7c9;
+  padding: 13px 16px;
+  width: 378.66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: -25px;
+}
+
+section.ticket-card > div > div.card-footer > div.price > div {
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 10.6px;
+  line-height: 12px;
+  letter-spacing: 0.74px;
+  text-transform: uppercase;
+  color: #2c373a;
+}
+
+section.ticket-card > div > div.card-footer > div.price > h1 {
+  font-family: "Baloo2-bold";
+  font-size: 18px;
+  line-height: 21px;
+  color: #2c3639;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+}
+
+section.ticket-card > div > div.card-footer > div.button-card {
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 14.43px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+section.ticket-card
+  > div
+  > div.card-footer
+  > div.button-card
+  > button:first-child {
+  width: 113px;
+  padding: 5px;
+  background-color: #c8c1b3;
+  border: unset;
+  border: 1px solid #aaa69a;
+  border-radius: 20px;
+  color: #2b3430;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+section.ticket-card
+  > div
+  > div.card-footer
+  > div.button-card
+  > button:last-child {
+  width: 113px;
+  padding: 5px;
+  background-color: #8a4b3c;
+  border: unset;
+  border: 1px solid #aaa69a;
+  border-radius: 20px;
+  color: #ddd7c9;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+section.ticket-card > div > div.card-footer {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+section.ticket-card > div > div.card-header,
+section.ticket-card > div > div.card-body,
+section.ticket-card > div > div.card-footer {
+  width: 100%;
+  box-sizing: border-box;
+}

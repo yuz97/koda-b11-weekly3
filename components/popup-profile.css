@@ -1,0 +1,11 @@
+.floating-card {
+  background-color: #20282a;
+  width: 196px;
+  padding: 5px 17px;
+  color: #ded6c9;
+  position: absolute;
+  top: 65px;
+  right: 30px;
+  border-radius: 20px;
+  border: 1px solid #3f4344;
+}

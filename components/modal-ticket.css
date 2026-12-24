@@ -1,0 +1,355 @@
+section.confirmation {
+  width: 660px;
+  padding-top: 28px;
+  background-color: #d9d3c5;
+  position: absolute;
+  top: 130px;
+  left: 650px;
+  border-radius: 20px;
+}
+
+section.confirmation > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ddd7c9;
+}
+
+section.confirmation > div > div > div.tag-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+section.confirmation > div > div > div.tag-card > div:nth-child(1) {
+  color: #2c3639;
+  font-family: "Baloo2-bold";
+  font-weight: 700px;
+  font-size: 20.5px;
+  line-height: 23.55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+section.confirmation > div > div > div.tag-card > div:nth-child(2) > button {
+  width: 36px;
+  height: 36px;
+  padding: 11px;
+  border-radius: 20px;
+  border: unset;
+  background-color: #c9c1b0;
+  color: #2c3639;
+}
+
+section.confirmation .ticket-card {
+  background-color: #3f4f4f;
+  /* height: 83.9px; */
+  padding: 5px 22px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+section.confirmation .ticket-card > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+section.confirmation .ticket-card > div > div:first-child > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 21.6px;
+  line-height: 24.84px;
+  letter-spacing: 0.11px;
+}
+
+section.confirmation .ticket-card > div > div:first-child > p {
+  font-family: "space";
+  font-weight: 500;
+  font-size: 11.8px;
+  letter-spacing: 0.95px;
+  line-height: 18.35px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+section.confirmation .ticket-card > div > span {
+  font-family: "space";
+  font-weight: 700;
+  font-size: 11.5px;
+  letter-spacing: 0.35px;
+  line-height: 13.82px;
+  background-color: #d3ddd2;
+  padding: 5px 10px;
+  color: #3d5646;
+  border-radius: 10px;
+  display: flex;
+  gap: 3px;
+}
+
+section.confirmation .ticket-card-detail {
+  background-color: #ddd7c9;
+  padding: 16px 22px;
+  color: #39383b;
+  border-top: 2px dashed #9d9f97;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: 5px 5px 5px #b7b5a9;
+}
+
+section.confirmation .ticket-card-detail > div > div:nth-child(1) > span {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 10.7px;
+  line-height: 16.62px;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  color: #4e5b5b;
+  gap: 3px;
+  text-align: left;
+  display: flex;
+}
+
+section.confirmation .ticket-card-detail > div > div:nth-child(1) > h1 {
+  font-family: "cascadia-bold";
+  font-weight: 700;
+  font-size: 22.4px;
+  line-height: 34.72px;
+  letter-spacing: 0.9px;
+  color: #2c3639;
+  text-transform: uppercase;
+  margin-top: 3.6px;
+  text-align: left;
+}
+
+section.confirmation .ticket-card-detail > div > div:nth-child(2) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  margin-top: -15px;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div
+  > div
+  > div:nth-child(1) {
+  font-family: "space-bold";
+  font-weight: 600;
+  color: #4e5b5b;
+  font-size: 10.7px;
+  line-height: 16.62px;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  margin-top: 15px;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div
+  > div
+  > div:nth-child(2) {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 15.7px;
+  line-height: 24.3px;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div:nth-child(2) {
+  margin-top: -110px;
+  transform: translateX(-100%);
+}
+
+section.confirmation .ticket-card-detail > div > div.ticket-card-order {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 2px dashed #9d9f97;
+  padding: 5px 0;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div.ticket-card-order
+  > div:nth-child(1) {
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 13.8px;
+  line-height: 21.33px;
+  color: #2d3638;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div.ticket-card-order
+  > div:nth-child(1)
+  > span {
+  color: #465b4f;
+  font-family: "space-bold";
+  font-weight: 700;
+  font-size: 13.8px;
+  line-height: 21.33px;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div.ticket-card-order
+  > div:nth-child(2) {
+  font-family: "Baloo2-bold";
+  font-weight: 900;
+  font-size: 19.5px;
+  line-height: 30.26px;
+}
+
+section.confirmation .ticket-card-detail > div > p {
+  color: #4e5b5b;
+  text-align: center;
+  font-family: "space";
+  font-weight: 400;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  margin-top: 5px;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div
+  > .seats
+  > div:nth-child(2) {
+  display: flex;
+  gap: 6px;
+}
+
+section.confirmation
+  .ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div
+  > .seats
+  > div
+  > div:nth-child(1),
+.ticket-card-detail
+  > div
+  > div:nth-child(2)
+  > div
+  > .seats
+  > div
+  > div:nth-child(2) {
+  background-color: #2c3538;
+  width: 36px;
+  text-align: center;
+  border-radius: 20px;
+  color: #ddd7c9;
+  margin-bottom: 14px;
+  margin-top: 3px;
+  padding: 5px 7px;
+}
+
+section.confirmation {
+  z-index: 1000;
+}
+
+section.confirmation .ticket-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  margin-bottom: 68px;
+}
+
+section.confirmation .ticket-button > button:nth-child(1) {
+  background-color: #a27b5c;
+  border-radius: 20px;
+  padding: 12.23px 15px;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 14.7px;
+  line-height: 16px;
+  border: unset;
+  color: #20282a;
+  display: flex;
+  column-gap: 3px;
+}
+
+section.confirmation .ticket-button > button:nth-child(2) {
+  background-color: #c9c2b2;
+  border-radius: 20px;
+  padding: 12.23px 15px;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 14.7px;
+  line-height: 16px;
+  border: unset;
+  color: #20282a;
+  display: flex;
+  column-gap: 3px;
+}
+
+section.confirmation .ticket-button > button:nth-child(3) {
+  background-color: #2c3638;
+  border-radius: 20px;
+  padding: 12.23px 15px;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 14.7px;
+  line-height: 16px;
+  border: none;
+  color: #dcd7c9;
+  display: flex;
+  column-gap: 3px;
+}
+
+section.confirmation > div > div > div.card-button {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 10px;
+}
+
+section.confirmation > div > div > div.card-button > div {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 14.7px;
+  line-height: 16px;
+  color: #20282a;
+  padding: 15px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 6px;
+}
+
+section.confirmation > div > div > div.card-button > div > button:first-child {
+  background-color: #c9c2b2;
+  padding: 10px 20px;
+  border: unset;
+  border: 1px solid #ada99d;
+  border-radius: 20px;
+}
+
+section.confirmation > div > div > div.card-button > div > button:last-child {
+  background-color: #9a7558;
+  padding: 10px 20px;
+  border: unset;
+  border: 1px solid #ada99d;
+  border-radius: 20px;
+}
