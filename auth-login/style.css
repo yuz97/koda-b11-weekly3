@@ -66,7 +66,7 @@ div.back-home > a {
 
 section.login {
   background-color: #2c3638;
-  height: 600px;
+  height: 700px;
   padding-top: 10px;
   padding-bottom: 50px;
   display: flex;
@@ -393,6 +393,43 @@ div.footer-text p {
 }
 
 footer {
+  background-color: #20282a;
+}
+
+.footer-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: row;
+  padding: 20px 25px;
+  color: #ddd7c9;
+  /* transform: translateX(-9.5%); */
+}
+
+div > ul.explore,
+div > ul.box-office {
+  list-style: none;
+}
+
+div > ul.box-office {
+  transform: translateY(-40%);
+}
+
+ul.explore > li > a,
+ul.box-office > li > a {
+  text-decoration: none;
+  color: #ddd7c9;
+}
+
+div.footer-text div.navbar-logo {
+  display: flex;
+}
+
+div.footer-text p {
+  margin-top: -10px;
+}
+
+footer {
   height: 284px;
   background-color: #20282a;
 }
@@ -412,14 +449,14 @@ div > ul.box-office {
   list-style: none;
 }
 
-div > ul.box-office {
-  transform: translateY(-40%);
-}
-
 ul.explore > li > a,
 ul.box-office > li > a {
   text-decoration: none;
   color: #ddd7c9;
+}
+
+div > ul.box-office {
+  transform: translateY(-40%);
 }
 
 footer hr {

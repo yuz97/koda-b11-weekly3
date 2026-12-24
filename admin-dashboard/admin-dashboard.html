@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin-Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="navbar">
+          <div class="navbar-logo">
+            <img src="../assets/logo-header.svg" alt="" />
+            <h1>CinePop</h1>
+          </div>
+          <div class="back-home">
+            <a href=""
+              ><img src="../assets/icon-now-showing.svg" alt="" /> Now
+              Showing</a
+            >
+            <a href=""
+              ><img src="../assets/search.svg" alt="" /> Search movies</a
+            >
+            <a href=""><img src="../assets/layout.svg" alt="" /> Admin panel</a>
+            <a href="" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info"
+                ><strong>Administrator</strong><small>ADMIN</small></span
+              >
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <main class="dashboard">
+        <aside>
+          <div class="brand"><small>box office</small><b>CinePop</b></div>
+          <div class="menu">
+            <a href="" class="active"
+              ><span><img src="../assets/dark-layout.svg" alt="layout" /></span
+              >Dashboard</a
+            >
+            <a href="">
+              <span>
+                <img src="../assets/movie.svg" alt="movie" />
+              </span>
+              Movies
+              <small>50</small>
+            </a>
+            <a href=""
+              ><span><img src="../assets/grid.svg" alt="categories" /></span
+              >Categories<small>10</small></a
+            >
+            <a href=""
+              ><span><img src="../assets/light-tv.svg" alt="studio" /></span
+              >Studios<small>2</small></a
+            >
+            <a href=""
+              ><span
+                ><img
+                  src="../assets/light-calendar.svg"
+                  alt="schedules" /></span
+              >Schedules<small>42</small></a
+            >
+            <a href=""
+              ><span><img src="../assets/light-percent.svg" alt="promo" /></span
+              >Promos<small>3</small></a
+            >
+            <a href=""
+              ><span><img src="../assets/light-tag.svg" alt="booking" /></span
+              >Bookings<small>4</small></a
+            >
+            <a href=""
+              ><span><img src="../assets/light-users.svg" alt="users" /></span
+              >Users<small>2</small></a
+            >
+          </div>
+          <p>
+            <img src="../assets/light-shield.svg" alt="shield" /> Signed in as
+            admin
+          </p>
+        </aside>
+
+        <div class="content">
+          <header>
+            <div>
+              <h1>Dashboard</h1>
+              <p>Welcome back, Administrator. Here is how CinePop is doing.</p>
+            </div>
+            <div class="actions">
+              <a href=""><img src="../assets/movie.svg" alt="movie" />Movies</a>
+              <a href="" class="primary">
+                <img src="../assets/calendar.svg" alt="calendar" />
+                Manage schedules
+              </a>
+            </div>
+          </header>
+
+          <section class="stats">
+            <article>
+              <i><img src="../assets/black-dollar-sign.svg" alt="money" /></i
+              ><strong>Rp 362.000</strong>
+              <p>Confirmed revenue</p>
+              <small>4 confirmed bookings</small>
+            </article>
+            <article>
+              <i><img src="../assets/light-tag.svg" alt="tag" /></i
+              ><strong>9</strong>
+              <p>Tickets sold</p>
+              <small>Across 3 movies</small>
+            </article>
+            <article>
+              <i><img src="../assets/calendar.svg" alt="calendar" /></i
+              ><strong>38</strong>
+              <p>Upcoming showtimes</p>
+              <small>3 left today</small>
+            </article>
+            <article>
+              <i><img src="../assets/users.svg" alt="users" /></i
+              ><strong>1</strong>
+              <p>Registered customers</p>
+              <small>1 admin</small>
+            </article>
+          </section>
+
+          <div class="columns">
+            <section class="panel">
+              <div class="head">
+                <div>
+                  <h2>Upcoming showtimes</h2>
+                  <p>The next screenings on the calendar</p>
+                </div>
+                <a href=""
+                  >View all
+                  <img src="../assets/brown-arrow-right.svg" alt="arrow-right"
+                /></a>
+              </div>
+              <table>
+                <tr>
+                  <th>MOVIE</th>
+                  <th>WHEN</th>
+                  <th>OCCUPANCY</th>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="movie">
+                      <img
+                        class="poster"
+                        src="../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                        alt="wild-wood"
+                      />
+                      <div><b>Wildwood</b><small>PG-13 · 2h 12m</small></div>
+                    </div>
+                  </td>
+                  <td><b>Today</b><small>19:00 · Studio 1</small></td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="96"></progress>0/96
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="movie">
+                      <img
+                        class="poster"
+                        src="../images/96d57d49d39c6f89db614dd422f9f6004b1b0581.jpg"
+                        alt="recep"
+                      />
+                      <div>
+                        <b>Recep Ivedik 8 - Part 1: On Tab</b
+                        ><small>R · 1h 28m</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td><b>Today</b><small>19:30 · Studio 2</small></td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/60
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="movie">
+                      <img
+                        class="poster"
+                        src="../images/f2405bc04f87e6d16e16b48d5918d4ba7a3d49b9.jpg"
+                        alt="steps"
+                      />
+                      <div><b>Steps</b><small>PG · 1h 47m</small></div>
+                    </div>
+                  </td>
+                  <td><b>Today</b><small>21:00 · Studio 1</small></td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="96"></progress>0/96
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="movie">
+                      <img
+                        class="poster"
+                        src="../images/41e4774dcae032b5609c1346256965e2f8e18276.jpg"
+                        alt="bad day"
+                      />
+                      <div><b>Bad Day</b><small>PG-13 · 1h 43m</small></div>
+                    </div>
+                  </td>
+                  <td><b>Tomorrow</b><small>11:00 · Studio 1</small></td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="96"></progress>0/96
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="movie">
+                      <img
+                        class="poster"
+                        src="../images/ea3c142fd577928e1bd51146ae70931d28821d2e.jpg"
+                        alt="operation"
+                      />
+                      <div>
+                        <b>Operation Kabul</b><small>NR · 1h 37m</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td><b>Tomorrow</b><small>12:30 · Studio 2</small></td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/60
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="movie">
+                      <img
+                        class="poster"
+                        src="../images/a01c0b6ff02c95e85cc2b6968928767ee0a48432.jpg"
+                        alt="proxies"
+                      />
+                      <div><b>Proxies</b><small>R · 2h 8m</small></div>
+                    </div>
+                  </td>
+                  <td><b>Tomorrow</b><small>14:30 · Studio 1</small></td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="96"></progress>0/96
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </section>
+            <section class="panel">
+              <div class="head">
+                <div>
+                  <h2>Top movies</h2>
+                  <p>Best sellers by tickets sold</p>
+                </div>
+              </div>
+              <ol class="top">
+                <li>
+                  <em>1</em
+                  ><img
+                    class="poster"
+                    src="../images/48fca449ee42e761441a8a63fc112f08400d5aed.jpg"
+                    alt="avenger"
+                  />
+                  <div>
+                    <b>Avengers: Doomsday</b><small>4 tickets sold</small>
+                  </div>
+                  <b>Rp 152.000</b>
+                </li>
+                <li>
+                  <em>2</em
+                  ><img
+                    class="poster"
+                    src="../images/f425e409eb8a451559ec7f4d62410fc0c20fc934.jpg"
+                    alt="dune"
+                  />
+                  <div>
+                    <b>Dune: Part Three</b><small>3 tickets sold</small>
+                  </div>
+                  <b>Rp 120.000</b>
+                </li>
+                <li>
+                  <em>3</em
+                  ><img
+                    class="poster"
+                    src="../images/f05177bd2215e6b96a2047672778d3daa7883968.jpg"
+                    alt="hail mary"
+                  />
+                  <div>
+                    <b>Project Hail Mary</b><small>2 tickets sold</small>
+                  </div>
+                  <b>Rp 90.000</b>
+                </li>
+              </ol>
+            </section>
+          </div>
+
+          <section class="panel">
+            <div class="head">
+              <div>
+                <h2>Recent bookings</h2>
+                <p>Latest ticket purchases across all customers</p>
+              </div>
+              <a href="">View all →</a>
+            </div>
+            <table>
+              <tr>
+                <th>CODE</th>
+                <th>CUSTOMER</th>
+                <th>MOVIE</th>
+                <th>SEATS</th>
+                <th>TOTAL</th>
+                <th>STATUS</th>
+              </tr>
+              <tr>
+                <td><code>CP-ON4M9</code></td>
+                <td><b>Bruce</b><small>bruce@cinepop.net</small></td>
+                <td>Avengers: Doomsday</td>
+                <td><b>2 seats</b><small>D4, D5</small></td>
+                <td><b>Rp 72.000</b></td>
+                <td>
+                  <span class="badge"
+                    ><img src="../assets/black-check-circle.svg" alt="check" />
+                    Confirmed</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td><code>CP-HDZPUK</code></td>
+                <td><b>Bruce</b><small>bruce@cinepop.net</small></td>
+                <td>Avengers: Doomsday</td>
+                <td><b>2 seats</b><small>A5, A6</small></td>
+                <td><b>Rp 80.000</b></td>
+                <td>
+                  <span class="badge"
+                    ><img src="../assets/black-check-circle.svg" alt="check" />
+                    Confirmed</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td><code>CP-69V36P</code></td>
+                <td><b>Bruce</b><small>bruce@cinepop.net</small></td>
+                <td>Dune: Part Three</td>
+                <td><b>3 seats</b><small>B4, B5, C4</small></td>
+                <td><b>Rp 120.000</b></td>
+                <td>
+                  <span class="badge"
+                    ><img src="../assets/black-check-circle.svg" alt="check" />
+                    Confirmed</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td><code>CP-86EWNG</code></td>
+                <td><b>Bruce</b><small>bruce@cinepop.net</small></td>
+                <td>Project Hail Mary</td>
+                <td><b>2 seats</b><small>E7, E8</small></td>
+                <td><b>Rp 90.000</b></td>
+                <td>
+                  <span class="badge"
+                    ><img src="../assets/black-check-circle.svg" alt="check" />
+                    Confirmed</span
+                  >
+                </td>
+              </tr>
+            </table>
+          </section>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-section">
+          <div class="footer-text">
+            <div class="navbar-logo">
+              <img src="../assets/logo-header.svg" alt="" />
+              <h1>CinePop</h1>
+            </div>
+            <p>
+              Pick tonight's movie, choose your seat, and walk in <br />with a
+              ticket already in your pocket.
+            </p>
+          </div>
+          <div>
+            <ul class="explore">
+              <li><a href="">EXPLORE</a></li>
+              <li><a href="">Now Showing</a></li>
+              <li><a href="">Browse all movies</a></li>
+              <li><a href="">Admin dashboard</a></li>
+              <li><a href="">Bookings</a></li>
+              <li><a href="">Profile</a></li>
+            </ul>
+          </div>
+          <div>
+            <ul class="box-office">
+              <li><a href="">BOX OFFICE</a></li>
+              <li><a href="">Admin panel</a></li>
+              <li><a href="">Schedules</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="copyright">&copy;2026 CinePop.</div>
+      </footer>
+    </div>
+  </body>
+</html>

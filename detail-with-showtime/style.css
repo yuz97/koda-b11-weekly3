@@ -191,11 +191,7 @@ section.movie > div.card > div.card-body > div.pick-movie > button {
   gap: 8px;
 }
 
-section.movie
-  > div.card
-  > div.card-body
-  > div.pick-movie
-  > button:nth-child(1) {
+section.movie > div.card > div.card-body > div.pick-movie > a:nth-child(1) {
   width: 202.58px;
   height: 50px;
   border-radius: 20px;
@@ -206,13 +202,14 @@ section.movie
   font-weight: 600;
   font-size: 16.3px;
   line-height: 18px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 
-section.movie
-  > div.card
-  > div.card-body
-  > div.pick-movie
-  > button:nth-child(2) {
+section.movie > div.card > div.card-body > div.pick-movie > a:nth-child(2) {
   width: 202.58px;
   height: 50px;
   border-radius: 20px;
@@ -224,6 +221,11 @@ section.movie
   font-size: 16.3px;
   line-height: 18px;
   border: 1px solid #626c64;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 
 section.movie > div.card > div.card-body > div.pick-movie > button > img {
@@ -296,7 +298,7 @@ section.showtime > div.card-pickdate > div.date > span {
   font-size: 11.2px;
 }
 
-section.showtime > div.card-pickdate > div.hours {
+section.showtime > div.card-pickdate > a.hours {
   background-color: #e9e5dc;
   width: 275px;
   height: 105px;
@@ -305,9 +307,11 @@ section.showtime > div.card-pickdate > div.hours {
   border-radius: 20px;
   border: 1px solid #ccc8bf;
   position: relative;
+  text-decoration: none;
+  display: block;
 }
 
-section.showtime > div.card-pickdate > div.hours > div > h1 {
+section.showtime > div.card-pickdate > a.hours > div > h1 {
   font-family: "Baloo2-bold";
   font-weight: 700;
   font-size: 23.2px;
@@ -317,7 +321,7 @@ section.showtime > div.card-pickdate > div.hours > div > h1 {
   margin-top: 15px;
 }
 
-section.showtime > div.card-pickdate > div.hours > div > span {
+section.showtime > div.card-pickdate > a.hours > div > span {
   font-family: "space";
   font-weight: 400;
   font-size: 12.8px;
@@ -327,7 +331,7 @@ section.showtime > div.card-pickdate > div.hours > div > span {
   margin-top: -10px;
 }
 
-section.showtime > div.card-pickdate > div.hours > div > div {
+section.showtime > div.card-pickdate > a.hours > div > div {
   font-family: "space-bold";
   font-weight: 600;
   font-size: 12px;
@@ -336,7 +340,7 @@ section.showtime > div.card-pickdate > div.hours > div > div {
   color: #2f3d40;
 }
 
-section.showtime > div.card-pickdate > div.hours > div > div > span {
+section.showtime > div.card-pickdate > a.hours > div > div > span {
   color: #3d5646;
   width: 82.33px;
   height: 20px;
@@ -346,7 +350,7 @@ section.showtime > div.card-pickdate > div.hours > div > div > span {
   border-radius: 20px;
 }
 
-section.showtime > div.card-pickdate > div.hours img {
+section.showtime > div.card-pickdate > a.hours img {
   position: absolute;
   top: 17.57px;
   right: 15px;
@@ -435,6 +439,15 @@ section.marquee > div.card-section > div.card > div.card-description > div {
   font-size: 11.8px;
   line-height: 18.35px;
   margin-top: -8px;
+}
+
+section.marquee > div.card-section > div.card > div.card-description a {
+  text-decoration: none;
+  color: #ddd7c9;
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
 }
 
 section.marquee
