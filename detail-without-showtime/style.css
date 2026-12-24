@@ -182,8 +182,22 @@ section.movie > div.card > div.card-body > div.pick-movie {
   display: flex;
 }
 
-section.movie > div.card > div.card-body > div.pick-movie > button:nth-child(1),
-div.card-pickdate > div > button {
+section.movie > div.card > div.card-body > div.pick-movie > a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+div.card-pickdate > div > a {
+  text-decoration: none;
+  gap: 6px;
+  padding: 12px 22px;
+}
+
+section.movie > div.card > div.card-body > div.pick-movie > a,
+div.card-pickdate > div > a {
   width: 202.58px;
   height: 50px;
   border-radius: 20px;
@@ -196,11 +210,10 @@ div.card-pickdate > div > button {
   line-height: 18px;
 }
 
-section.movie > div.card > div.card-body > div.pick-movie > button > img,
+section.movie > div.card > div.card-body > div.pick-movie > a > img,
 div.card-pickdate > div > button > img {
   width: 17px;
   height: 17px;
-  transform: translateY(13.5%);
 }
 
 section.showtime {

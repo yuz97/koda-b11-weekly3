@@ -550,7 +550,7 @@ section.card-movies .card-footer div > p > span {
   display: block;
 }
 
-section.card-movies .card-footer div > button {
+section.card-movies .card-footer div > a {
   background-color: #a27b5c;
   width: 112.6px;
   height: 30.42px;
@@ -563,6 +563,7 @@ section.card-movies .card-footer div > button {
   align-items: center;
   justify-content: center;
   gap: 2px;
+  text-decoration: none;
 }
 
 section.card-movies > div.card > div.card-header img,
