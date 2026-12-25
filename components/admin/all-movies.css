@@ -1,0 +1,267 @@
+.all-movies {
+  background-color: #ddd7c9;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 22px;
+  border-radius: 20px;
+  padding: 22px;
+}
+
+.all-movies > div:first-child > h2 {
+  font: 700 21px/24px "Baloo2";
+  margin-top: -5px;
+  color: #2c3639;
+}
+
+.all-movies > div:first-child > p {
+  font: 400 13.6px/21px "space";
+  color: #4e5b5b;
+  margin-top: -10px;
+}
+
+.table > thead > tr > th {
+  text-transform: uppercase;
+}
+
+.table > tbody > tr > td:nth-child(1) {
+  display: flex;
+  align-items: start;
+  flex-wrap: wrap;
+}
+
+.table > tbody > tr > td > img {
+  width: 40px;
+  height: 60px;
+  border-radius: 10px;
+  transform: translateY(25%);
+}
+
+.table > tbody > tr > td > div {
+  padding: 10px;
+}
+
+.table > tbody > tr > td > div > h6 {
+  font: 600 14px/22px "space-bold";
+  margin-top: 0px;
+}
+
+.table > tbody > tr > td > div > p {
+  font: 400 12.2px/18.85px "space";
+  margin-top: -33px;
+  color: #4e5b5b;
+}
+
+.table > tbody > tr > td > div > button {
+  font: 700 11.5px/13.82px "space-bold";
+  color: #3d5646;
+  text-transform: capitalize;
+  background-color: #d2dbd2;
+  border-radius: 20px;
+  border: unset;
+  margin-top: -10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 4px 10px;
+}
+
+tbody > tr > td .categories {
+  font: 600 11.5px/14px "space";
+  gap: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  width: 193px;
+}
+
+tbody > tr > td .categories .sci {
+  background-color: #d1dbd2;
+  border: 1px solid #b7c1b9;
+  border-radius: 20px;
+  width: 66px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .thriller {
+  background-color: #cfc6b6;
+  border: 1px solid #b0aca0;
+  border-radius: 20px;
+  width: 75px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .plus {
+  background-color: #c9c2b2;
+  border: 1px solid #b0aca0;
+  border-radius: 20px;
+  width: 25px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .adventure {
+  background-color: #d8ddd7;
+  border: 1px solid #b7c1b9;
+  width: 92.38px;
+  padding: 5px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .animation {
+  background-color: #e7d7cf;
+  border: 1px solid #ddcfc8;
+  width: 92.38px;
+  padding: 5px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .horror {
+  background-color: #b9c2bd;
+  border: 1px solid #a1aca6;
+  width: 72.86px;
+  padding: 5px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .action {
+  background-color: #d9c8b6;
+  border: 1px solid #baad9d;
+  border-radius: 20px;
+  width: 66px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .comedy {
+  background-color: #e9e5dc;
+  border: 1px solid #cec9c3;
+  border-radius: 20px;
+  width: 66px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .romance {
+  background-color: #c1a186;
+  border: 1px solid #a4927e;
+  border-radius: 20px;
+  width: 66px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .drama {
+  background-color: #c9c2b2;
+  border: 1px solid #b0aca0;
+  border-radius: 20px;
+  width: 66px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .categories .crime {
+  background-color: #b9c2bc;
+  border: 1px solid #e2e3dd;
+  border-radius: 20px;
+  width: 66px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+tbody > tr > td .no-showtimes,
+tbody > tr > td .upcoming {
+  font: 700 11.5px/14px "space-bold";
+  width: 83px;
+  height: 5px;
+  border-radius: 20px;
+  text-align: center;
+  padding: 3px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+tbody > tr > td .no-showtimes {
+  color: #4e5b5b;
+  background-color: #d6d3cc;
+}
+
+tbody > tr > td .upcoming {
+  background-color: #d9c8b6;
+  color: #6f523a;
+}
+
+tbody > tr > td .actions {
+  display: flex;
+  flex-wrap: wrap;
+  font: 600 13px/14.43px "space-bold";
+  text-transform: capitalize;
+  color: #2c3639;
+  text-align: center;
+  width: 277px;
+  gap: 5px;
+}
+
+tbody > tr > td .actions div:nth-child(1) {
+  width: 111.59px;
+  background-color: #e9e5dc;
+  border: 1px solid #b9b8b3;
+  padding: 8px 11px;
+  border-radius: 20px;
+}
+
+tbody > tr > td .actions div:nth-child(2),
+tbody > tr > td .actions div:nth-child(3) {
+  width: 73px;
+  background-color: #c9c2b2;
+  border: 1px solid #b9b8b3;
+  padding: 8px 11px;
+  border-radius: 20px;
+}
+
+tbody > tr > td .actions div:nth-child(4) {
+  width: 88px;
+  background-color: #894b3c;
+  border: 1px solid #b9b8b3;
+  padding: 8px 11px;
+  border-radius: 20px;
+  color: #e9e5dc;
+}
