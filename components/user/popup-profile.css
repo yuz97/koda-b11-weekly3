@@ -9,3 +9,11 @@
   border-radius: 20px;
   border: 1px solid #3f4344;
 }
+
+.floating-card > div:nth-child(1) {
+  background-color: #3f3c35;
+  border-radius: 10px;
+  margin: 7px 0;
+  padding: 5px;
+  height: 34px;
+}
