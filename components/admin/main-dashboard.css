@@ -80,12 +80,18 @@ main.dashboard > aside > div.menu a.active {
   font-family: "space-bold";
 }
 
+main.dashboard > aside > div.menu a.active small {
+  background-color: #916f54;
+  color: #2c373b;
+}
+
 main.dashboard > aside > div.menu > a > small {
   margin-left: auto;
   padding: 0 7px;
   border-radius: 10px;
   background: #535c5e;
   color: #c0c3bc;
+  font: 600 11.2px/17.36px "space-bold";
 }
 
 main.dashboard > aside p {
@@ -242,6 +248,7 @@ table {
   overflow: hidden;
   font-size: 12px;
   text-align: left;
+  box-sizing: border-box;
 }
 
 th {
