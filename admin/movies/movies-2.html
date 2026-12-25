@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin-Dashboard</title>
+    <link rel="stylesheet" href="../../components/font.css" />
+    <link rel="stylesheet" href="../../components/admin/admin-navbar.css" />
+    <link rel="stylesheet" href="../../components/admin/main-dashboard.css" />
+    <link rel="stylesheet" href="../../components/admin/all-movies.css" />
+    <link rel="stylesheet" href="../../components/admin/pagination.css" />
+    <link rel="stylesheet" href="../../components/footer.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="navbar">
+          <div class="navbar-logo">
+            <img src="../../assets/logo-header.svg" alt="logo" />
+            <h1>CinePop</h1>
+          </div>
+          <div class="back-home">
+            <a href=""
+              ><img src="../../assets/icon-now-showing.svg" alt="showing" /> Now
+              Showing</a
+            >
+            <a href=""
+              ><img src="../../assets/search.svg" alt="search" /> Search
+              movies</a
+            >
+            <a href="" class="active"
+              ><img src="../../assets/layout.svg" alt="admin-panel" /> Admin
+              panel</a
+            >
+            <a href="" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info"
+                ><strong>Administrator</strong><small>ADMIN</small></span
+              >
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <main class="dashboard">
+        <aside>
+          <div class="brand"><small>box office</small><b>CinePop</b></div>
+          <div class="menu">
+            <a href=""
+              ><span
+                ><img src="../../assets/light-layout.svg" alt="layout" /></span
+              >Dashboard</a
+            >
+            <a href="" class="active">
+              <span>
+                <img src="../../assets/dark-film.svg" alt="movie" />
+              </span>
+              Movies
+              <small>50</small>
+            </a>
+            <a href=""
+              ><span><img src="../../assets/grid.svg" alt="categories" /></span
+              >Categories<small>10</small></a
+            >
+            <a href=""
+              ><span><img src="../../assets/light-tv.svg" alt="studio" /></span
+              >Studios<small>2</small></a
+            >
+            <a href=""
+              ><span
+                ><img
+                  src="../../assets/light-calendar.svg"
+                  alt="schedules" /></span
+              >Schedules<small>42</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-percent.svg" alt="promo" /></span
+              >Promos<small>3</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-tag.svg" alt="booking" /></span
+              >Bookings<small>4</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-users.svg" alt="users" /></span
+              >Users<small>2</small></a
+            >
+          </div>
+          <p>
+            <img src="../../assets/light-shield.svg" alt="shield" /> Signed in
+            as admin
+          </p>
+        </aside>
+
+        <div class="content">
+          <header>
+            <div>
+              <h1>Movies</h1>
+              <p>
+                Add films to the marquee, edit their details, or hide them from
+                customers.
+              </p>
+            </div>
+            <div class="actions">
+              <a href="" class="primary">
+                <img src="../../assets/plus.svg" alt="calendar" />
+                Add movie
+              </a>
+            </div>
+          </header>
+
+          <div class="all-movies">
+            <div>
+              <h2>All movies</h2>
+              <p>50 titles in the catalog</p>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>movie</th>
+                  <th>categories</th>
+                  <th>showtimes</th>
+                  <th>actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/fffc0a0da100436374b68c26888ee0446587c467.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Hope</h6>
+                      <p>R · 2h 37m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="sci">
+                        <img src="../../assets/cpu.svg" alt="sci-fi" /> Sci-Fi
+                      </div>
+                      <div class="thriller">
+                        <img src="../../assets/activity.svg" alt="Thriller" />
+                        Thriller
+                      </div>
+                      <div class="plus">
+                        <img src="../../assets/plus.svg" alt="plus" /> 1
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="no-showtimes">No showtimes</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img src="../../images/herry-potter.jpg" alt="movie" />
+                    <div>
+                      <h6>Harry Potter and the Philosopher's Stone</h6>
+                      <p>PG · 2h 32m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="adventure">
+                        <img src="../../assets/compass.svg" alt="adventure" />
+                        Adventure
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img src="../../images/hexed.jpg" alt="movie" />
+                    <div>
+                      <h6>Hexed</h6>
+                      <p>PG · 1h 43m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="animation">
+                        <img src="../../assets/star.svg" alt="animation" />
+                        Animation
+                      </div>
+                      <div class="adventure">
+                        <img src="../../assets/compass.svg" alt="adventure" />
+                        Adventure
+                      </div>
+                      <div class="plus">
+                        <img src="../../assets/plus.svg" alt="plus" /> 1
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img src="../../images/godzilla.jpg" alt="movie" />
+                    <div>
+                      <h6>Godzilla Minus Zero</h6>
+                      <p>R · 2h 15m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="sci">
+                        <img src="../../assets/cpu.svg" alt="sci-fi" /> Sci-Fi
+                      </div>
+                      <div class="horror">
+                        <img src="../../assets/moon.svg" alt="Thriller" />
+                        Horror
+                      </div>
+                      <div class="plus">
+                        <img src="../../assets/plus.svg" alt="plus" /> 1
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img src="../../images/inherit.jpg" alt="movie" />
+                    <div>
+                      <h6>Inherit</h6>
+                      <p>NR · 2h 8m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="horror">
+                        <img src="../../assets/moon.svg" alt="horror" /> Horror
+                      </div>
+                      <div class="thriller">
+                        <img src="../../assets/activity.svg" alt="Thriller" />
+                        Thriller
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/f4ba538b3b1d2c92b9db055125f8cb2db68dbe8a.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Avengers: Endgame</h6>
+                      <p>PG-13 · 3h 1m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="sci">
+                        <img src="../../assets/cpu.svg" alt="sci-fi" /> Sci-Fi
+                      </div>
+                      <div class="adventure">
+                        <img src="../../assets/compass.svg" alt="adventure" />
+                        Adventure
+                      </div>
+                      <div class="plus">
+                        <img src="../../assets/plus.svg" alt="plus" /> 1
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="no-showtimes">No showtimes</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/aa21444316be9c20027a0e104ee0cd4813d50ab1.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>The Fantastic 4: First Steps</h6>
+                      <p>R · 2h 37m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="sci">
+                        <img src="../../assets/cpu.svg" alt="sci-fi" /> Sci-Fi
+                      </div>
+                      <div class="adventure">
+                        <img src="../../assets/activity.svg" alt="adventure" />
+                        Adventure
+                      </div>
+                      <div class="plus">
+                        <img src="../../assets/plus.svg" alt="plus" /> 1
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img src="../../images/ramyana.jpg" alt="movie" />
+                    <div>
+                      <h6>Ramayana: Rise of a Legend</h6>
+                      <p>PG-13 · 3h 15m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="action">
+                        <img src="../../assets/zap.svg" alt="action" /> Action
+                      </div>
+                      <div class="adventure">
+                        <img src="../../assets/compass.svg" alt="adventure" />
+                        Adventure
+                      </div>
+                      <div class="plus">
+                        <img src="../../assets/plus.svg" alt="plus" /> 1
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img src="../../images/sex.jpg" alt="movie" />
+                    <div>
+                      <h6>Sex and the Single Girl</h6>
+                      <p>NR · 1h 50m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="comedy">
+                        <img src="../../assets/smile.svg" alt="comedy" /> Comedy
+                      </div>
+                      <div class="romance">
+                        <img src="../../assets/heart.svg" alt="romance" />
+                        Romance
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <img src="../../images/godfather.jpg" alt="movie" />
+                    <div>
+                      <h6>The Godfather</h6>
+                      <p>R · 2h 55m</p>
+                      <button>
+                        <img src="../../assets/green-eye.svg" alt="visible" />
+                        visible
+                      </button>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="categories">
+                      <div class="drama">
+                        <img src="../../assets/feather.svg" alt="drama" /> Drama
+                      </div>
+                      <div class="crime">
+                        <img src="../../assets/shield.svg" alt="crime" />
+                        Crime
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="upcoming">1 upcoming</div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <div>
+                        <img src="../../assets/external-link.svg" alt="view" />
+                        view page
+                      </div>
+                      <div>
+                        <img src="../../assets/eye-off.svg" alt="hide" /> hide
+                      </div>
+                      <div>
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </div>
+                      <div>
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="paginations">
+              <div><img src="../../assets/left-pagination.svg" alt="" /></div>
+              <div>1</div>
+              <div class="active">2</div>
+              <div>3</div>
+              <div>4</div>
+              <div>5</div>
+              <div>
+                <img src="../../assets/right-pagination.svg" alt="next" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-section">
+          <div class="footer-text">
+            <div class="navbar-logo">
+              <img src="../../assets/logo-header.svg" alt="" />
+              <h1>CinePop</h1>
+            </div>
+            <p>
+              Pick tonight's movie, choose your seat, and walk in <br />with a
+              ticket already in your pocket.
+            </p>
+          </div>
+          <div>
+            <ul class="explore">
+              <li><a href="">EXPLORE</a></li>
+              <li>
+                <a href="../detail-with-showtime/detail-with-showtime.html"
+                  >Now Showing</a
+                >
+              </li>
+              <li>
+                <a href="../../home/all-movies.html">Browse all movies</a>
+              </li>
+              <li>
+                <a href="../../admin/dashboard/dashboard.html"
+                  >Admin dashboard</a
+                >
+              </li>
+              <li><a href="">Bookings</a></li>
+              <li>
+                <a href="../../user-profile/user-profile-1.html">Profile</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <ul class="box-office">
+              <li><a href="">BOX OFFICE</a></li>
+              <li>
+                <a href="">Admin panel</a>
+              </li>
+              <li><a href="">Schedules</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="copyright">&copy;2026 CinePop.</div>
+      </footer>
+    </div>
+  </body>
+</html>

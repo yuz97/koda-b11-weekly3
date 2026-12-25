@@ -48,7 +48,7 @@ div.back-home > a {
   line-height: 20px;
 }
 
-div.back-home > a:nth-child(1) {
+div.back-home > a.active {
   padding: 8px 10px;
   background-color: #4a4a41;
   color: #ddd7c9;
