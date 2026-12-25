@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../components/user/container.css" />
     <link rel="stylesheet" href="../components/user/navbar.css" />
     <link rel="stylesheet" href="../components/user/showtime.css" />
+    <link rel="stylesheet" href="../components/user/order.css" />
     <link rel="stylesheet" href="../components/user/payment.css" />
     <link rel="stylesheet" href="../components/footer.css" />
   </head>
@@ -80,118 +81,122 @@
         </div>
       </section>
 
-      <section class="payment-method">
-        <h2>Choose a payment method</h2>
-        <p>Select how you want to pay for these seats.</p>
+      <form action="payment-2.html" method="get">
+        <section class="payment-method">
+          <h2>Choose a payment method</h2>
+          <p>Select how you want to pay for these seats.</p>
 
-        <div class="card-payment-method">
-          <label class="payment-card">
-            <input type="radio" name="payment" checked />
-            <span class="radio"></span>
-            <span class="payment-icon"
-              ><img src="../assets/black-card.svg" alt=""
-            /></span>
-            <span class="payment-info">
-              <strong>Card</strong>
-              <small>Debit or credit card</small>
-            </span>
-            <span class="payment-check"
-              ><img src="../assets/brown-check.svg" alt="check"
-            /></span>
-          </label>
+          <div class="card-payment-method">
+            <label class="payment-card">
+              <input type="radio" name="payment" checked value="debit/credit" />
+              <span class="radio"></span>
+              <span class="payment-icon"
+                ><img src="../assets/black-card.svg" alt=""
+              /></span>
+              <span class="payment-info">
+                <strong>Card</strong>
+                <small>Debit or credit card</small>
+              </span>
+              <span class="payment-check"
+                ><img src="../assets/brown-check.svg" alt="check"
+              /></span>
+            </label>
 
-          <label class="payment-card">
-            <input type="radio" name="payment" />
-            <span class="radio"></span>
-            <span class="payment-icon"
-              ><img src="../assets/black-dollar-sign.svg" alt="transfer"
-            /></span>
-            <span class="payment-info">
-              <strong>Bank transfer</strong>
-              <small>Transfer from your bank app</small>
-            </span>
-          </label>
+            <label class="payment-card">
+              <input type="radio" name="payment" value="transfer" />
+              <span class="radio"></span>
+              <span class="payment-icon"
+                ><img src="../assets/black-dollar-sign.svg" alt="transfer"
+              /></span>
+              <span class="payment-info">
+                <strong>Bank transfer</strong>
+                <small>Transfer from your bank app</small>
+              </span>
+            </label>
 
-          <label class="payment-card">
-            <input type="radio" name="payment" />
-            <span class="radio"></span>
-            <span class="payment-icon"
-              ><img src="../assets/black-grid.svg" alt="qris"
-            /></span>
-            <span class="payment-info">
-              <strong>QRIS</strong>
-              <small>Scan with any QRIS-enabled app</small>
-            </span>
-          </label>
+            <label class="payment-card">
+              <input type="radio" name="payment" value="qris" />
+              <span class="radio"></span>
+              <span class="payment-icon"
+                ><img src="../assets/black-grid.svg" alt="qris"
+              /></span>
+              <span class="payment-info">
+                <strong>QRIS</strong>
+                <small>Scan with any QRIS-enabled app</small>
+              </span>
+            </label>
 
-          <label class="payment-card">
-            <input type="radio" name="payment" />
-            <span class="radio"></span>
-            <span class="payment-icon"
-              ><img src="../assets/black-smartphone.svg" alt="e-wallet"
-            /></span>
-            <span class="payment-info">
-              <strong>E-wallet</strong>
-              <small>GoPay, OVO, DANA, or ShopeePay</small>
-            </span>
-          </label>
-        </div>
-
-        <div class="payment-secure">
-          <svg
-            width="13"
-            height="13"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-          </svg>
-          <span>Payment is secured</span>
-        </div>
-      </section>
-
-      <section class="order">
-        <div>
-          <img src="../assets/black-tag.svg" alt="price" />
-          <h3>Your order</h3>
-        </div>
-        <div class="seats">
-          <div class="seat-numb">D4</div>
-          <div class="seat-numb">D5</div>
-        </div>
-        <div>
-          <div>Seats (2 x Rp 40.000)</div>
-          <div>Rp 80.000</div>
-        </div>
-        <div>
-          <div>Promo discount</div>
-          <div>- Rp 8.000</div>
-        </div>
-        <hr />
-        <div>
-          <div class="total">Total</div>
-          <div class="angka">Rp 72.000</div>
-        </div>
-        <hr />
-
-        <div class="discount">
-          <div>
-            <img src="../assets/black-check-circle.svg" alt="checklist" />
-            <b>POPCORN10</b> applied, saving Rp 8.000
+            <label class="payment-card">
+              <input type="radio" name="payment" value="e-wallet" />
+              <span class="radio"></span>
+              <span class="payment-icon"
+                ><img src="../assets/black-smartphone.svg" alt="e-wallet"
+              /></span>
+              <span class="payment-info">
+                <strong>E-wallet</strong>
+                <small>GoPay, OVO, DANA, or ShopeePay</small>
+              </span>
+            </label>
           </div>
-          <button>&times;</button>
-        </div>
 
-        <button type="button" class="btn-continue">
-          <img src="../assets/black-card.svg" alt="card" /> Confirm payment
-        </button>
+          <div class="payment-secure">
+            <svg
+              width="13"
+              height="13"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <span>Payment is secured</span>
+          </div>
+        </section>
 
-        <button type="button" class="btn-back">
-          <img src="../assets/black-arrow-left.svg" alt="card" /> Back to seats
-        </button>
-      </section>
+        <section class="order">
+          <div>
+            <img src="../assets/black-tag.svg" alt="price" />
+            <h3>Your order</h3>
+          </div>
+          <div class="seats">
+            <div class="seat-numb">D4</div>
+            <div class="seat-numb">D5</div>
+          </div>
+          <div>
+            <div>Seats (2 x Rp 40.000)</div>
+            <div>Rp 80.000</div>
+          </div>
+          <div>
+            <div>Promo discount</div>
+            <div>- Rp 8.000</div>
+          </div>
+          <hr />
+          <div>
+            <div class="total">Total</div>
+            <div class="angka">Rp 72.000</div>
+          </div>
+          <hr />
+
+          <div class="discount">
+            <div>
+              <img src="../assets/black-check-circle.svg" alt="checklist" />
+              <b>POPCORN10</b> applied, saving Rp 8.000
+            </div>
+            <button>&times;</button>
+          </div>
+
+          <button type="submit" class="btn-continue">
+            <img src="../assets/black-card.svg" alt="card" /> Confirm payment
+          </button>
+
+          <a href="../seat/seat-selection-1.html" class="btn-back">
+            <img src="../assets/black-arrow-left.svg" alt="card" /> Back to
+            seats
+          </a>
+        </section>
+      </form>
+
       <footer>
         <div class="footer-section">
           <div class="footer-text">

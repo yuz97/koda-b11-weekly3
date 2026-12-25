@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Seat</title>
     <link rel="stylesheet" href="../components/font.css" />
-    <link rel="stylesheet" href="../components/seat-selection-container.css" />
-    <link rel="stylesheet" href="../components/seat-selection-navbar.css" />
-    <link rel="stylesheet" href="../components/seat-selection-showtime.css" />
-    <link rel="stylesheet" href="../components/seat-selection-seat.css" />
-    <link rel="stylesheet" href="../components/seat-selection-card-movie.css" />
-    <link rel="stylesheet" href="../components/seat-selection-order.css" />
+    <link rel="stylesheet" href="../components/user/container.css" />
+    <link rel="stylesheet" href="../components/user/navbar.css" />
+    <link rel="stylesheet" href="../components/user/showtime.css" />
+    <link rel="stylesheet" href="../components/user/seat.css" />
+    <link rel="stylesheet" href="../components/user/card-movie.css" />
+    <link rel="stylesheet" href="../components/user/order.css" />
     <link rel="stylesheet" href="../components/footer.css" />
   </head>
   <body>
@@ -22,17 +22,17 @@
             <h1>CinePop</h1>
           </div>
           <div class="back-home">
-            <a href="../detail-with-showtime/detail-with-showtime.html">
+            <a href="../home/detail-with-showtime.html">
               <img src="../assets/icon-now-showing.svg" alt="arrow-left" /> Now
               Showing
             </a>
-            <a href="../all-movie/all-movie.html">
+            <a href="../home/all-movies.html">
               <img src="../assets/search.svg" alt="arrow-left" /> Search Movies
             </a>
-            <a href="../own-ticket/own-ticket.html">
+            <a href="../ticket/own-ticket-1.html">
               <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
             </a>
-            <a href="../user-profile/user-profile.html" class="user-chip">
+            <a href="../user-profile/user-profile-1.html" class="user-chip">
               <span class="avatar">B</span>
               <span class="user-info">
                 <strong>Bruce</strong>
@@ -227,7 +227,7 @@
               <div class="seat">2</div>
               <div class="seat">3</div>
               <div class="seat selected">4</div>
-              <div class="seat">5</div>
+              <div class="seat selected">5</div>
             </div>
             <div class="seat-group">
               <div class="seat">6</div>
@@ -276,33 +276,36 @@
             </div>
           </div>
         </div>
-        <p>1 of 8 seats selected. Prices are per seat.</p>
+        <p>2 of 8 seats selected. Prices are per seat.</p>
       </section>
 
       <section class="order">
-        <form action="">
+        <form action="../payment/payment-1.html">
           <div>
             <img src="../assets/black-tag.svg" alt="price" />
             <h3>Your order</h3>
           </div>
-          <div class="seat-numb">D4</div>
+          <div class="seats">
+            <div class="seat-numb">D4</div>
+            <div class="seat-numb">D5</div>
+          </div>
           <div>
-            <div>Seats (1 x Rp 40.000)</div>
-            <div>Rp 40.000</div>
+            <div>Seats (2 x Rp 40.000)</div>
+            <div>Rp 80.000</div>
           </div>
           <div>
             <div>Promo discount</div>
-            <div>Rp 0</div>
+            <div>- Rp 8.000</div>
           </div>
           <hr />
           <div>
             <div class="total">Total</div>
-            <div class="angka">Rp 40.000</div>
+            <div class="angka">Rp 72.000</div>
           </div>
           <hr />
 
           <div class="promo-input">
-            <input type="text" placeholder="Promo code" />
+            <input type="text" placeholder="POPCORN10" />
             <button type="button">Apply</button>
           </div>
 
@@ -314,7 +317,15 @@
             >
           </div>
 
-          <button type="button" class="btn-continue">
+          <div class="discount">
+            <div>
+              <img src="../assets/black-check-circle.svg" alt="checklist" />
+              <b>POPCORN10</b> applied, saving Rp 8.000
+            </div>
+            <button>&times;</button>
+          </div>
+
+          <button type="submit" class="btn-continue">
             <img src="../assets/black-card.svg" alt="card" /> Continue to
             payment
           </button>
@@ -353,15 +364,13 @@
             <ul class="explore">
               <li><a href="">EXPLORE</a></li>
               <li>
-                <a href="../detail-with-showtime/detail-with-showtime.html"
-                  >Now Showing</a
-                >
+                <a href="../home/detail-with-showtime.html">Now Showing</a>
               </li>
               <li>
-                <a href="../all-movie/all-movie.html">Browse all movies</a>
+                <a href="../home/all-movies.html">Browse all movies</a>
               </li>
-              <li><a href="../auth-login/auth-login.html">Log in</a></li>
-              <li><a href="../auth-register/register.html">Signup</a></li>
+              <li><a href="../auth/login.html">Log in</a></li>
+              <li><a href="../auth/register.html">Signup</a></li>
               <li></li>
             </ul>
           </div>
