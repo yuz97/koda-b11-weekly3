@@ -304,6 +304,7 @@ span.seat-number {
   background-color: #a27b5c;
   font-size: 15px;
   font-weight: 500;
+  cursor: pointer;
 }
 
 .create-account {

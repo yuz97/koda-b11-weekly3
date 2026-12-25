@@ -24,15 +24,16 @@ section.register {
   display: flex;
   flex-direction: row;
 }
+.card .card-body {
+  border-left: 15px solid #a27b5c;
+}
 
 .card-body-left {
-  /* background-color: #3f4f4f; */
   color: #d4d4ca;
   height: 486.23px;
   padding-left: 32px;
   padding-top: 80px;
   padding-bottom: 40px;
-  border-left: 8px solid #a27b5c;
   height: 600px;
   overflow: hidden;
   display: flex;
@@ -278,23 +279,23 @@ span.seat-number {
   font-size: 15px;
 }
 
-.input-login {
+.input-register {
   display: flex;
   flex-direction: column;
   margin-left: 30px;
   margin-bottom: 20px;
 }
 
-.input-login .email,
-.input-login .password {
+.input-register .email,
+.input-register .password {
   font-size: 13px;
   font-weight: 500;
   color: #2c3437;
   margin-bottom: 7px;
 }
 
-.input-login .input-email,
-.input-login .input-password {
+.input-register .input-email,
+.input-register .input-password {
   width: 87%;
   padding: 15px;
   border: 1px solid #d0ccc1;
@@ -312,7 +313,7 @@ span.seat-number {
   top: 15px;
 }
 
-.button-login {
+.button-register {
   margin-left: 30px;
   width: 88%;
   padding: 15px;
@@ -321,6 +322,7 @@ span.seat-number {
   background-color: #a27b5c;
   font-size: 15px;
   font-weight: 500;
+  cursor: pointer;
 }
 
 .create-account {
