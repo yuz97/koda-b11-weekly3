@@ -1,0 +1,301 @@
+.categories .animation {
+  background-color: #454442;
+  border: 1px solid #dcd7c9;
+  width: 92.38px;
+  height: 15px;
+  padding: 5px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  margin-top: 14px;
+}
+
+section.movie {
+  background-color: #2c3638;
+  padding: 30px 42.5px;
+  height: 492px;
+}
+
+section.movie div.card {
+  background-color: #303032;
+  border: 1px solid #576162;
+  border-radius: 20px;
+  padding: 36px;
+  color: #dad7ce;
+  display: flex;
+  gap: 36px;
+}
+
+section.movie div.card > div.card-header img {
+  width: 280px;
+  height: 420px;
+  border-radius: 20px;
+  flex-grow: 2;
+}
+
+section.movie > div.card-body > div.now-showing {
+  flex-grow: 4;
+  font-family: "space-bold";
+  font-weight: 600;
+  font-size: 13.4px;
+  line-height: 20.63px;
+}
+
+section.movie > div.card > div.card-body > div.category {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+section.movie > div.card > div.card-body > div.category > div:nth-child(1) {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+section.movie > div.card > div.card-body > div.category > div:nth-child(2) {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+section.movie > div.card > div.card-body > div.category > div:nth-child(3) {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+
+section.movie > div.card > div.card-body h1 {
+  font-family: "Baloo2-bold";
+  font-size: 57.6px;
+  line-height: 58.75px;
+  margin-top: 12px;
+}
+
+section.movie > div.card > div.card-body > div.rating {
+  display: flex;
+  gap: 10px;
+  margin-top: -30px;
+  align-items: center;
+  text-align: center;
+}
+
+section.movie > div.card > div.card-body > div.rating > div {
+  height: 24px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background-color: #333c3b;
+  border: 1px solid #606664;
+}
+
+section.movie > div.card > div.card-body > p.description {
+  font-family: "space";
+  font-size: 16px;
+  line-height: 25.6px;
+  font-weight: 400;
+  width: 566px;
+  margin-top: 10px;
+}
+
+section.movie > div.card > div.card-body > div.pick-movie {
+  display: flex;
+}
+
+section.movie > div.card > div.card-body > div.pick-movie > a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+div.card-pickdate > div > a {
+  text-decoration: none;
+  gap: 6px;
+  padding: 12px 22px;
+}
+
+section.movie > div.card > div.card-body > div.pick-movie > a,
+div.card-pickdate > div > a {
+  width: 202.58px;
+  height: 50px;
+  border-radius: 20px;
+  background-color: #a27b5c;
+  border: unset;
+  color: #212a29;
+  font-family: "space";
+  font-weight: 600;
+  font-size: 16.3px;
+  line-height: 18px;
+}
+
+section.movie > div.card > div.card-body > div.pick-movie > a > img,
+div.card-pickdate > div > button > img {
+  width: 17px;
+  height: 17px;
+}
+
+section.showtime {
+  background-color: #2c3638;
+  padding: 36px 42.5px;
+  color: #ddd7c9;
+}
+
+section.showtime > div.pickdate > div > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 37.6px;
+  line-height: 43.24px;
+  letter-spacing: 0.19px;
+  margin-top: -20px;
+}
+
+section.showtime > div.pickdate > div > div.pick {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 15.2px;
+  line-height: 23.56px;
+  margin-top: -20px;
+}
+
+section.showtime > div.pickdate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+section.showtime > div.pickdate > div:nth-child(2) {
+  font-family: "space";
+  font-weight: 500;
+  font-size: 13.6px;
+  line-height: 21px;
+  transform: translateY(75%);
+}
+
+section.showtime > div.card-pickdate {
+  height: 267.63px;
+  background-color: #dcd7c9;
+  border-radius: 20px;
+  margin-top: 18px;
+  color: #353a3d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 44px 0;
+}
+
+section.showtime > div.card-pickdate > div > h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+}
+
+section.showtime > div.card-pickdate > div > p {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 14.7px;
+  line-height: 23px;
+}
+
+section.marquee {
+  margin-top: -25px;
+  padding: 0 42.5px 110px;
+  background-color: #2c3638;
+  color: #ddd7c9;
+}
+
+section.marquee h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 37.6px;
+  line-height: 43px;
+  letter-spacing: 0.19px;
+}
+
+section.marquee p {
+  font-family: "space";
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 23.56px;
+  margin-top: -20px;
+}
+
+section.marquee > div.card-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+section.marquee > div.card-section > div.card {
+  height: 121px;
+  width: 283px;
+  border: 1px solid #4f595a;
+  border-radius: 20px;
+  background-color: #374143;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section.marquee > div.card-section > div.card > div.card-image img {
+  width: 62px;
+  height: 93px;
+  padding: 13px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+section.marquee > div.card-section > div.card > div.card-description {
+  transform: translateY(-10%);
+}
+
+section.marquee > div.card-section > div.card > div.card-description h1 {
+  font-family: "Baloo2-bold";
+  font-weight: 700;
+  font-size: 16.6px;
+  line-height: 19px;
+  letter-spacing: 0.08px;
+}
+
+section.marquee > div.card-section > div.card > div.card-description > div {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  margin-top: -8px;
+}
+
+section.marquee
+  > div.card-section
+  > div.card
+  > div.card-description
+  > a.view-film {
+  font-family: "space";
+  font-weight: 600;
+  font-size: 11.8px;
+  line-height: 18.35px;
+  display: flex;
+  gap: 3.26px;
+  margin-top: 10.26px;
+  text-decoration: none;
+  color: #ddd7c9;
+}
+
+section.marquee > div.card-section > div.card {
+  flex: 1;
+  justify-content: flex-start;
+  padding-right: 16px;
+}
