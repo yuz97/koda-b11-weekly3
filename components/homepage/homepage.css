@@ -353,7 +353,7 @@ section > div.list-card-now-showing {
   /* padding-left: 42.5px;
   padding-right: 42.5px;
   padding-bottom: 62px; */
-  padding: 0 42.5px 62px;
+  padding: 0 42.5px 10px;
 }
 
 .list-card-now-showing {
@@ -387,7 +387,7 @@ section > div.list-card-now-showing {
 .list-card-now-showing .card .card-time {
   position: absolute;
   left: 18px;
-  bottom: 33%;
+  bottom: 41%;
   color: #ddd7c9;
   background-color: #1f2427;
   border-radius: 20px;
@@ -470,7 +470,7 @@ section > div.list-card-now-showing {
   background-color: #ddd7c9;
 }
 
-.list-card-now-showing .card-body h1 {
+.list-card-now-showing .card-body h2 {
   font-weight: 700;
   font-size: 19.5px;
   line-height: 22.45px;

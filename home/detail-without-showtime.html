@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>detail - with showtime</title>
-    <link rel="stylesheet" href="../../components/font.css" />
-    <link rel="stylesheet" href="../../components/home-navbar.css" />
-    <link rel="stylesheet" href="../../components/footer.css" />
-    <link rel="stylesheet" href="detail-with-showtime.css" />
+    <title>detail -without showtime</title>
+    <link rel="stylesheet" href="../components/font.css" />
+    <link rel="stylesheet" href="../components/homepage/navbar.css" />
+    <link rel="stylesheet" href="../components/homepage/without-showtime.css" />
+    <link rel="stylesheet" href="../components/footer.css" />
   </head>
   <body>
     <div class="container">
@@ -18,31 +18,29 @@
             <h1>CinePop</h1>
           </div>
           <div class="back-home">
-            <a href="../all-movie/all-movie.html">
+            <a href="detail-with-showtime.html">
               <img src="../../assets/icon-now-showing.svg" alt="arrow-left" />
               Now Showing
             </a>
-            <a href="../homepage/homepage.html">
+            <a href="all-movies.html">
               <img src="../../assets/search.svg" alt="arrow-left" /> Search
               Movies
             </a>
-            <a href="../../auth/login/login.html">
+            <a href="../auth-login/auth-login.html">
               <img src="../../assets/log-in.svg" alt="arrow-left" /> Log in
             </a>
-            <a href="../../auth/register/register.html">
+            <a href="../auth-register/register.html">
               <img src="../../assets/user-plus-black.svg" alt="arrow-left" />
               Sign up
             </a>
           </div>
         </div>
       </nav>
+
       <section class="movie">
         <div class="card">
           <div class="card-header">
-            <img
-              src="../../images/48fca449ee42e761441a8a63fc112f08400d5aed.jpg"
-              alt="avenger"
-            />
+            <img src="../../images/spider-man-brand-new-day.jpg" alt="spider" />
           </div>
           <div class="card-body">
             <div class="now-showing">
@@ -64,7 +62,7 @@
                 <span>Adventure</span>
               </div>
             </div>
-            <h1>Avengers: Doomsday</h1>
+            <h1>Spider-Man: Brand New Day</h1>
 
             <div class="rating">
               <div>
@@ -73,31 +71,26 @@
               </div>
               <div>
                 <img src="../../assets/icon-clock.svg" alt="action" />
-                <span>2h 32m</span>
+                <span>2h 35m</span>
               </div>
               <div>
                 <img src="../../assets/light-calendar.svg" alt="acventure" />
-                <span>1 upcoming showtime</span>
-              </div>
-              <div>
-                <img src="../../assets/light-credit-card.svg" alt="acventure" />
-                <span>From Rp 40.000</span>
+                <span>0 upcoming showtime</span>
               </div>
             </div>
             <p class="description">
-              Beloved heroes from three distinct universes are set on a deadly
-              collision course and face an existential threat unlike anything
-              they've ever encountered.
+              Fighting crime full-time as Spider-Man in a world that doesn't
+              remember him-and the pressure of seeing his old friends move on
+              without him-sparks a change in Peter Parker he may not have the
+              power to control. But that transformation might also be the only
+              thing that can stop a shocking new threat to the city and those he
+              loves - a powerful villain no one can even see.
             </p>
 
             <div class="pick-movie">
-              <a href="../detail-showtime/detail-with-showtime.html">
-                <img src="../../assets/calendar.svg" alt="time" />
-                Pick a showtime
-              </a>
-              <a href="../all-movie/all-movie.html">
-                <img src="../../assets/arrow-left.svg" alt="arrow-left" />
-                All movies
+              <a href="all-movies.html">
+                <img src="../../assets/dark-film.svg" alt="film" />
+                Browse movie
               </a>
             </div>
           </div>
@@ -113,24 +106,53 @@
           <div>1 showtime</div>
         </div>
         <div class="card-pickdate">
-          <div class="date">
-            <div>Tuesday</div>
-            <span>Tue, 22 Dec</span>
+          <div>
+            <svg
+              width="64"
+              height="64"
+              viewBox="0 0 64 64"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect width="64" height="64" rx="32" fill="#A27B5C" />
+              <path
+                d="M23.1334 21.8567H40.8668C42.2659 21.8567 43.4001 22.9909 43.4001 24.39V42.1234C43.4001 43.5225 42.2659 44.6567 40.8668 44.6567H23.1334C21.7343 44.6567 20.6001 43.5225 20.6001 42.1234V24.39C20.6001 22.9909 21.7343 21.8567 23.1334 21.8567Z"
+                stroke-width="2.28"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#20282A"
+              />
+              <path
+                d="M37.0667 19.3234V24.3898"
+                stroke-width="2.28"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#20282A"
+              />
+              <path
+                d="M26.9333 19.3234V24.3898"
+                stroke-width="2.28"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#20282A"
+              />
+              <path
+                d="M20.6001 29.4567H43.4001"
+                stroke-width="2.28"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#20282A"
+              />
+            </svg>
+            <h1>No upcoming showtimes</h1>
+            <p>
+              this movie has no scheduled screenings right now. <br />Check back
+              soon or explore another film.
+            </p>
+            <a href="homepage.html">
+              <img src="../../assets/dark-film.svg" alt="film" /> Browse movie
+            </a>
           </div>
-          <a href="" class="hours">
-            <div>
-              <h1>12:30</h1>
-              <span>Studio 2 - Velvet Room</span>
-              <div>Rp 40.000 <span>58 seats left</span></div>
-            </div>
-            <img src="../../assets/green-arrow-right.svg" alt="arrow-right" />
-          </a>
-          <hr />
-          <p>
-            <img src="../../assets/info.svg" alt="info" />
-            Pick a showtime and you will be asked to log in before choosing
-            seats.
-          </p>
         </div>
       </section>
 
@@ -169,10 +191,7 @@
             <div class="card-description">
               <h1>The Avengers</h1>
               <div>2h 23m · PG-13 · From Rp 50.000</div>
-              <a
-                href="../detail-with-showtime/detail-with-showtime.html"
-                class="view-film"
-              >
+              <a href="detail-with-showtime.html" class="view-film">
                 View film
                 <img
                   src="../../assets/light-arrow-right.svg"
@@ -192,10 +211,7 @@
             <div class="card-description">
               <h1>The Fantastic 4: First Steps</h1>
               <div>1h 55m · PG-13 · From Rp 50.000</div>
-              <a
-                href="../detail-with-showtime/detail-with-showtime.html"
-                class="view-film"
-              >
+              <a href="detail-with-showtime.html" class="view-film">
                 View film
                 <img
                   src="../../assets/light-arrow-right.svg"
@@ -208,17 +224,14 @@
           <div class="card">
             <div class="card-image">
               <img
-                src="../../images/d69e6a1cb02ccc714ca8761cdfbad51967b1d503.jpg"
+                src="../../images/f4ba538b3b1d2c92b9db055125f8cb2db68dbe8a.jpg"
                 alt="avenger"
               />
             </div>
             <div class="card-description">
               <h1>Avengers: Endgame</h1>
               <div>3h 1m · PG-13 · No showtimes</div>
-              <a
-                href="../detail-with-showtime/detail-with-showtime.html"
-                class="view-film"
-              >
+              <a href="detail-with-showtime.html" class="view-film">
                 View film
                 <img
                   src="../../assets/light-arrow-right.svg"
@@ -229,6 +242,7 @@
           </div>
         </div>
       </section>
+
       <footer>
         <div class="footer-section">
           <div class="footer-text">
@@ -245,12 +259,10 @@
             <ul class="explore">
               <li><a href="">EXPLORE</a></li>
               <li>
-                <a href="../detail-showtime/detail-with-showtime.html"
-                  >Now Showing</a
-                >
+                <a href="detail-with-showtime.html">Now Showing</a>
               </li>
               <li>
-                <a href="../allmovies/allmovies.html">Browse all movies</a>
+                <a href="all-movie.html">Browse all movies</a>
               </li>
               <li><a href="../../auth/login/login.html">Log in</a></li>
               <li><a href="../../auth/register/register.html">Signup</a></li>

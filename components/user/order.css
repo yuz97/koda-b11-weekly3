@@ -8,19 +8,19 @@ section.order {
   font-family: "space", sans-serif;
 }
 
-section.order > div:nth-child(1) {
+section.order form > div:nth-child(1) {
   display: flex;
   align-items: center;
   gap: 8px;
   margin-bottom: 14px;
 }
 
-section.order > div:nth-child(1) img {
+section.order form > div:nth-child(1) img {
   width: 16px;
   height: 16px;
 }
 
-section.order > div:nth-child(1) h3 {
+section.order form > div:nth-child(1) h3 {
   margin: 0;
   font-family: "Baloo2-bold", sans-serif;
   font-size: 16px;
@@ -28,7 +28,7 @@ section.order > div:nth-child(1) h3 {
   color: #20282a;
 }
 
-section.order > div.seats {
+section.order form > div.seats {
   display: flex;
   gap: 6px;
 }
@@ -46,8 +46,8 @@ section.order > div.seats {
   letter-spacing: 0.35px;
 }
 
-section.order > div:nth-child(3),
-section.order > div:nth-child(4) {
+section.order form > div:nth-child(3),
+section.order form > div:nth-child(4) {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -61,7 +61,7 @@ section.order > div:nth-child(4) {
   line-height: 22.32px;
 }
 
-section.order > div:nth-child(4) > div:nth-child(2) {
+section.order form > div:nth-child(4) > div:nth-child(2) {
   color: #3e5845;
   font-family: "space-bold";
   font-weight: 700;
@@ -69,7 +69,7 @@ section.order > div:nth-child(4) > div:nth-child(2) {
   line-height: 22.32px;
 }
 
-section.order > div:nth-child(4) {
+section.order form > div:nth-child(4) {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -78,24 +78,24 @@ section.order > div:nth-child(4) {
   line-height: 20px;
 }
 
-section.order > div:nth-child(3) > div:last-child,
-section.order > div:nth-child(4) > div:last-child {
+section.order form > div:nth-child(3) > div:last-child,
+section.order form > div:nth-child(4) > div:last-child {
   font-family: "space-bold", sans-serif;
 }
 
-section.order hr:nth-of-type(1) {
+section.order form hr:nth-of-type(1) {
   margin: 14px 0;
   border: none;
   border-top: 1.5px dashed #b7b2a6;
 }
 
-section.order hr:nth-of-type(2) {
+section.order form hr:nth-of-type(2) {
   margin: 14px 0;
   border: none;
   border-top: 1px solid #c6c0b3;
 }
 
-section.order > div:nth-child(6) {
+section.order form > div:nth-child(6) {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -104,19 +104,19 @@ section.order > div:nth-child(6) {
   color: #20282a;
 }
 
-section.order .total,
-section.order .angka {
+section.order form .total,
+section.order form .angka {
   font-weight: 700;
 }
 
-section.order .promo-input {
+section.order form .promo-input {
   display: flex;
   align-items: center;
   gap: 8px;
   margin-bottom: 14px;
 }
 
-section.order .promo-input input {
+section.order form .promo-input input {
   flex: 1;
   min-width: 0;
   height: 36px;
@@ -130,11 +130,11 @@ section.order .promo-input input {
   outline: none;
 }
 
-section.order .promo-input input::placeholder {
+section.order form .promo-input input::placeholder {
   color: #7c8280;
 }
 
-section.order .promo-input button {
+section.order form .promo-input button {
   height: 36px;
   padding: 0 16px;
   border: none;
@@ -146,7 +146,7 @@ section.order .promo-input button {
   cursor: pointer;
 }
 
-section.order .promo-try {
+section.order form .promo-try {
   display: flex;
   align-items: center;
   justify-content: start;
@@ -157,7 +157,7 @@ section.order .promo-try {
   color: #545d5b;
 }
 
-section.order .btn-continue {
+section.order form .btn-continue {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -175,14 +175,14 @@ section.order .btn-continue {
   font-weight: 600;
 }
 
-section.order .btn-continue:not(:disabled) {
+section.order form .btn-continue:not(:disabled) {
   background-color: #a27b5c;
   color: #20282a;
   cursor: pointer;
   box-shadow: 0 4px 12px rgba(162, 123, 92, 0.35);
 }
 
-section.order .btn-continue img {
+section.order form .btn-continue img {
   width: 16px;
   height: 16px;
 }
@@ -201,7 +201,7 @@ section.order .payment-note svg {
   margin-top: 2px;
 }
 
-section.order .discount {
+section.order form .discount {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -217,7 +217,7 @@ section.order .discount {
   gap: 3px;
 }
 
-section.order .discount > button {
+section.order form .discount > button {
   border: unset;
   background-color: #d1dbd2;
 }

@@ -60,16 +60,3 @@
   grid-row: 2 / span 2;
   margin-top: 28px;
 }
-
-.container {
-  position: relative;
-}
-
-.container::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.65);
-  z-index: 999;
-  pointer-events: none;
-}

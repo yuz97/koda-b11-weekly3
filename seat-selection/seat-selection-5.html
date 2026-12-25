@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Seat</title>
     <link rel="stylesheet" href="../components/font.css" />
-    <link rel="stylesheet" href="../components//seat-selection-container.css" />
+    <link rel="stylesheet" href="../components/seat-selection-container.css" />
     <link rel="stylesheet" href="../components/seat-selection-navbar.css" />
     <link rel="stylesheet" href="../components/seat-selection-showtime.css" />
     <link rel="stylesheet" href="../components/seat-selection-seat.css" />
@@ -280,54 +280,56 @@
       </section>
 
       <section class="order">
-        <div>
-          <img src="../assets/black-tag.svg" alt="price" />
-          <h3>Your order</h3>
-        </div>
-        <div class="seats">
-          <div class="seat-numb">D4</div>
-          <div class="seat-numb">D5</div>
-        </div>
-        <div>
-          <div>Seats (2 x Rp 40.000)</div>
-          <div>Rp 80.000</div>
-        </div>
-        <div>
-          <div>Promo discount</div>
-          <div>- Rp 8.000</div>
-        </div>
-        <hr />
-        <div>
-          <div class="total">Total</div>
-          <div class="angka">Rp 72.000</div>
-        </div>
-        <hr />
-
-        <div class="promo-input">
-          <input type="text" placeholder="POPCORN10" />
-          <button type="button">Apply</button>
-        </div>
-
-        <div class="promo-try">
-          <span>Try:</span>
-          <span class="promo-badge">% POPCORN10</span>
-          <span class="promo-badge"
-            ><img src="../assets/black-tag.svg" alt="price" /> HEMAT15</span
-          >
-        </div>
-
-        <div class="discount">
+        <form action="">
           <div>
-            <img src="../assets/black-check-circle.svg" alt="checklist" />
-            <b>POPCORN10</b> applied, saving Rp 8.000
+            <img src="../assets/black-tag.svg" alt="price" />
+            <h3>Your order</h3>
           </div>
-          <button>&times;</button>
-        </div>
+          <div class="seats">
+            <div class="seat-numb">D4</div>
+            <div class="seat-numb">D5</div>
+          </div>
+          <div>
+            <div>Seats (2 x Rp 40.000)</div>
+            <div>Rp 80.000</div>
+          </div>
+          <div>
+            <div>Promo discount</div>
+            <div>- Rp 8.000</div>
+          </div>
+          <hr />
+          <div>
+            <div class="total">Total</div>
+            <div class="angka">Rp 72.000</div>
+          </div>
+          <hr />
 
-        <button type="button" class="btn-continue">
-          <img src="../assets/black-card.svg" alt="card" /> Continue to payment
-        </button>
+          <div class="promo-input">
+            <input type="text" placeholder="POPCORN10" />
+            <button type="button">Apply</button>
+          </div>
 
+          <div class="promo-try">
+            <span>Try:</span>
+            <span class="promo-badge">% POPCORN10</span>
+            <span class="promo-badge"
+              ><img src="../assets/black-tag.svg" alt="price" /> HEMAT15</span
+            >
+          </div>
+
+          <div class="discount">
+            <div>
+              <img src="../assets/black-check-circle.svg" alt="checklist" />
+              <b>POPCORN10</b> applied, saving Rp 8.000
+            </div>
+            <button>&times;</button>
+          </div>
+
+          <button type="button" class="btn-continue">
+            <img src="../assets/black-card.svg" alt="card" /> Continue to
+            payment
+          </button>
+        </form>
         <div class="payment-note">
           <svg
             width="14"
