@@ -48,7 +48,7 @@ section.user-profile > div > p {
   margin-top: -20px;
 }
 
-section.user-profile > div > button {
+section.user-profile > div > a {
   font-family: "space";
   font-weight: 600;
   font-size: 15px;
@@ -60,8 +60,13 @@ section.user-profile > div > button {
   border-radius: 20px;
   color: #ddd7c9;
   position: absolute;
-  top: -50px;
+  top: -30px;
   right: 10px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
 }
 
 section.personal-info {
