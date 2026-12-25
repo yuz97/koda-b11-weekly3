@@ -91,6 +91,7 @@ div.back-home > a.user-chip {
   font-size: 9.5px;
   letter-spacing: 0.8px;
   opacity: 0.75;
+  color: #ddd7c9;
 }
 
 .user-chip::after {
