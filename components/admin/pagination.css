@@ -1,0 +1,24 @@
+.paginations {
+  font: 600 13px/13px "space-bold";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.paginations div {
+  color: #20282a;
+  width: 36px;
+  height: 36px;
+  border: 1px solid #adafa4;
+  background-color: #d5d2c3;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 28px 0 22px;
+}
+
+.paginations div:nth-child(2) {
+  background-color: #a27b5c;
+}
