@@ -1,425 +1,303 @@
-section.user-profile {
-  color: #ddd7c9;
+.user-profile,
+.personal-info {
   background-color: #2c3638;
-  padding: 34px 42.5px;
-  padding-top: 10px;
 }
 
-section.user-profile > div > div {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 133px;
-  padding: 6px 14px;
-  background-color: #3f413e;
-  border: 1px solid #6b5b4d;
-  border-radius: 20px;
-  text-transform: uppercase;
-  font-family: "space-bold";
-  font-weight: 600;
-  font-size: 12px;
-  line-height: 14.21px;
-  letter-spacing: 1.18px;
-  margin-top: 34px;
+.user-profile {
+  color: #ddd7c9;
+  padding: 10px 42.5px 34px;
 }
 
-section.user-profile > h1 {
-  font-family: "Baloo2-bold";
-  font-weight: 700;
-  font-size: 43px;
-  line-height: 50px;
-  letter-spacing: 0.22px;
-  margin-top: 8px;
-}
-
-section.user-profile > div {
+.user-profile > div {
   display: flex;
   align-items: center;
   justify-content: space-between;
   position: relative;
 }
 
-section.user-profile > div > p {
-  font-family: "space";
-  font-weight: 400;
-  font-size: 15px;
-  line-height: 24px;
-  margin-top: -20px;
+.user-profile > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 133px;
+  margin-top: 34px;
+  padding: 6px 14px;
+  background-color: #3f413e;
+  border: 1px solid #6b5b4d;
+  border-radius: 20px;
+  font: 600 12px/14.21px "space-bold";
+  letter-spacing: 1.18px;
+  text-transform: uppercase;
 }
 
-section.user-profile > div > a {
-  font-family: "space";
-  font-weight: 600;
-  font-size: 15px;
-  line-height: 16px;
+.user-profile > h1 {
+  margin-top: 8px;
+  font: 700 43px/50px "Baloo2-bold";
+  letter-spacing: 0.22px;
+}
+
+.user-profile p {
+  margin-top: -20px;
+  font: 400 15px/24px "space";
+}
+
+.user-profile a {
+  position: absolute;
+  top: -30px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   width: 164px;
   padding: 12px;
   background-color: #394348;
   border: 1px solid #676b6a;
   border-radius: 20px;
   color: #ddd7c9;
-  position: absolute;
-  top: -30px;
-  right: 10px;
+  font: 600 15px/16px "space";
   text-decoration: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
 }
 
-section.personal-info {
-  background-color: #2c3638;
-  height: auto;
-  padding: 42.5px;
+.personal-info {
   margin-top: -50px;
+  padding: 42.5px;
 }
 
-section.personal-info > div {
+.personal-info > div {
   display: flex;
   align-items: flex-start;
-  justify-content: space-between;
   gap: 24px;
-  width: 100%;
-  box-sizing: border-box;
 }
 
-section.personal-info > div > div:nth-child(1) {
-  background-color: #dbd7cc;
-  width: 320px;
-  flex-shrink: 0;
+.personal-info > div > div:first-child {
+  flex: 0 0 320px;
+  box-sizing: border-box;
   padding: 20px;
+  background-color: #dbd7cc;
   border-radius: 20px;
 }
 
-section.personal-info > div > div:nth-child(1) > div:nth-child(1) {
+.personal-info > div > div:first-child > div:nth-child(1) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 21px;
   text-align: center;
+  border-bottom: 2px solid #c0beb2;
+}
+
+.personal-info > div > div:first-child h1 {
+  color: #2c3639;
+  font: 700 23px/26px "Baloo2-bold";
+  letter-spacing: 0.12px;
+}
+
+.personal-info > div > div:first-child p {
+  margin-top: -6px;
+  font: 400 13.4px/21px "space";
+}
+
+.personal-info > div > div:first-child > div:nth-child(1) > div {
+  width: 91px;
+  padding: 4px 9px;
+  background-color: #d9c8b6;
+  border-radius: 20px;
+  font: 700 11.5px/14px "space";
+  letter-spacing: 0.35px;
+  color: #6e5239;
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-direction: column;
-  border-bottom: 2px solid #c0beb2;
-  padding: 21px;
+  gap: 5px;
 }
 
-section.personal-info > div > div:nth-child(1) > div:nth-child(1) > h1 {
-  font-family: "Baloo2-bold";
-  font-weight: 700;
-  font-size: 23px;
-  line-height: 26px;
-  letter-spacing: 0.12px;
-  color: #2c3639;
-}
-
-section.personal-info > div > div:nth-child(1) > div:nth-child(1) > p {
-  font-family: "space";
-  font-weight: 400;
-  font-size: 13.4px;
-  line-height: 21px;
-  margin-top: -6px;
-}
-
-section.personal-info > div > div:nth-child(1) > div:nth-child(1) > div {
-  background-color: #d9c8b6;
-  width: 91px;
-  padding: 4px 9px;
-  border-radius: 20px;
-  font-family: "space";
-  font-weight: 700;
-  font-size: 11.5px;
-  line-height: 14px;
-  letter-spacing: 0.35px;
-}
-
-section.personal-info > div > div:nth-child(1) > div:nth-child(2) {
+.personal-info > div > div:first-child > div:nth-child(2) {
+  padding: 18px 22px;
   color: #6f7b79;
-  font-family: "space-bold";
-  font-size: 11px;
-  line-height: 17.36px;
+  font: 11px/17.36px "space-bold";
   letter-spacing: 0.9px;
   text-transform: uppercase;
 }
 
-section.personal-info > div > div:nth-child(1) > div:nth-child(2),
-section.personal-info > div > div:nth-child(1) > div:nth-child(3) {
-  padding: 18px 22px;
-}
-
-section.personal-info > div > div:nth-child(1) > div:nth-child(3) {
-  font-family: "space-bold";
-  font-weight: 600;
-  font-size: 14.4px;
-  line-height: 22.32px;
-  color: #2c3639;
+.personal-info > div > div:first-child > div:nth-child(3) {
   margin-top: -26px;
+  padding: 18px 22px;
+  color: #2c3639;
+  font: 600 14.4px/22.32px "space-bold";
 }
 
-section.personal-info > div > div:nth-child(2) {
+.personal-info > div > div:last-child {
   flex: 1;
+  min-width: 0;
 }
 
-section.personal-info > div > div:nth-child(2) > div {
+.personal-info > div > div:last-child > * {
+  box-sizing: border-box;
   width: 100%;
+  padding: 24px;
   background-color: #ddd7c9;
   border-radius: 20px;
-  padding: 24px;
-  box-sizing: border-box;
 }
 
-section.personal-info > div > div:nth-child(2) > div > div.profile-photo > div {
-  display: flex;
-  align-items: center;
-  justify-content: start;
-  gap: 9px;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.profile-photo
-  > div
-  > h1 {
-  font-family: "Baloo2-bold";
-  font-weight: 700;
-  font-size: 20.8px;
-  line-height: 24px;
-  letter-spacing: 0.1px;
-  color: #2c3639;
-}
-
-section.personal-info > div > div:nth-child(2) > div > div.profile-photo > p {
-  font-family: "space";
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 21px;
-  color: #4e5b5b;
-  margin-top: -10px;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.profile-photo
-  > div.change-photo {
-  display: flex;
-  align-items: center;
-  background-color: #e9e5dc;
-  padding: 17px;
-  border-radius: 20px;
-  gap: 20px;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.profile-photo
-  > div.change-photo
-  > div
-  > div {
-  font-family: "space";
-  font-weight: 600;
-  color: #2c3639;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.profile-photo
-  > div.change-photo
-  > div
-  > p {
-  font-family: "Space";
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 19px;
-  color: #4e5b5b;
-  margin-top: 6px;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.profile-photo
-  > div.change-photo
-  > div
-  > div:last-child {
-  display: flex;
-  gap: 8px;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.profile-photo
-  > div.change-photo
-  > div
-  > div:last-child
-  > button:nth-child(1) {
-  color: #20282a;
-  font-family: "space";
-  font-weight: 600;
-  line-height: 15px;
-  font-size: 13px;
-  background-color: #a27b5c;
-  padding: 8px;
-  border: unset;
-  border-radius: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 131.59px;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.profile-photo
-  > div.change-photo
-  > div
-  > div:last-child
-  > button:nth-child(2) {
-  color: #20282a;
-  font-family: "space";
-  font-weight: 600;
-  line-height: 15px;
-  font-size: 13px;
-  background-color: #c9c2b3;
-  padding: 8px;
-  border: unset;
-  border-radius: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  width: 131.59px;
-}
-
-section.personal-info > div > div:nth-child(2) > div > div.fullname,
-section.personal-info > div > div:nth-child(2) > div > div.phone {
-  display: flex;
-  align-items: start;
-  flex-direction: column;
-  margin-top: 24px;
-}
-
-section.personal-info > div > div:nth-child(2) > div > div.fullname > label,
-section.personal-info > div > div:nth-child(2) > div > div.phone > label {
-  font-family: "space";
-  font-weight: 600;
-  font-size: 14px;
-  line-height: 21.33px;
-  color: #2c3639;
-  margin-bottom: 6px;
-}
-
-section.personal-info > div > div:nth-child(2) > div > div.fullname > input,
-section.personal-info > div > div:nth-child(2) > div > div.phone > input {
-  width: 100%;
-  box-sizing: border-box;
-  border-radius: 10px;
-  border: 1px solid #e9e5dc;
-  padding: 12px;
-  background-color: #e9e5dc;
-}
-
-section.personal-info > div > div:nth-child(2) > div > div.fullname > span,
-section.personal-info > div > div:nth-child(2) > div > div.phone > span {
-  font-family: "space";
-  font-weight: 400;
-  font-size: 12.3px;
-  line-height: 19px;
-  color: #4e5b5b;
-  margin-top: 7px;
-}
-
-section.personal-info
-  > div
-  > div:nth-child(2)
-  > div
-  > div.phone
-  > label
-  > span {
-  color: #6f7b79;
-  font-family: "space";
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 18.85px;
-}
-
-section.personal-info > div > div:nth-child(2) > div > button {
-  background-color: #a27b5c;
-  padding: 12px;
-  color: #20282a;
-  border-radius: 20px;
-  border: unset;
-  font-family: "space-bold";
-  font-weight: 600;
-  line-height: 16px;
-  font-size: 14.7px;
-  margin-top: 22.59px;
-}
-
-section.personal-info > div > div:nth-child(2) > div:nth-child(2),
-section.personal-info > div > div:nth-child(2) > div:nth-child(3) {
+.personal-info > div > div:last-child > * + * {
   margin-top: 20px;
 }
 
-.email > div {
+.personal-info form,
+.personal-info form > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.personal-info .profile-photo > div,
+.personal-info .email > div {
   display: flex;
   align-items: center;
   gap: 9px;
 }
 
-.email h1 {
+.personal-info .profile-photo > div > h1,
+.personal-info .email h1 {
   margin: 0;
-  font: 700 20.8px/24px "Baloo2-bold";
   color: #2c3639;
+  font: 700 20.8px/24px "Baloo2-bold";
+  letter-spacing: 0.1px;
 }
 
-.email p {
-  margin: 4px 0 0;
-  font:
-    14px/21px "space",
-    sans-serif;
+.personal-info .profile-photo > p,
+.personal-info .email p {
+  margin: 6px 0 0;
   color: #4e5b5b;
+  font:
+    400 14px/21px "space",
+    sans-serif;
 }
 
-.pw {
+.personal-info .profile-photo > p {
+  margin-bottom: 14px;
+}
+
+.personal-info .profile-photo > .change-photo {
+  gap: 20px;
+  padding: 17px;
+  background-color: #e9e5dc;
+  border-radius: 20px;
+}
+
+.change-photo > svg {
+  flex-shrink: 0;
+}
+
+.change-photo > div > div:first-child {
+  color: #2c3639;
+  font-family: "space";
+  font-weight: 600;
+}
+
+.change-photo p {
+  margin-top: 6px;
+  color: #4e5b5b;
+  font: 400 12px/19px "space";
+}
+
+.change-photo > div > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.personal-info .fullname,
+.personal-info .phone {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 24px;
+}
+
+.personal-info label {
+  margin-bottom: 6px;
+  color: #2c3639;
+  font: 600 14px/21.33px "space";
+}
+
+.personal-info label > span {
+  color: #6f7b79;
+  font: 500 12px/18.85px "space";
+}
+
+.personal-info input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  background-color: #e9e5dc;
+  border: 1px solid #c9c2b3;
+  border-radius: 10px;
+}
+
+.personal-info #current-email {
+  background-color: #c9c2b3;
+}
+
+.personal-info .fullname > span,
+.personal-info .phone > span {
+  margin-top: 7px;
+  color: #4e5b5b;
+  font: 400 12.3px/19px "space";
+}
+
+.personal-info .pw {
   position: relative;
   width: 100%;
 }
 
-section.personal-info .pw input,
-#current-password {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 12px 40px 12px 12px;
-  border: 1px solid #c9c2b3;
-  border-radius: 10px;
-  background-color: #e9e5dc;
+.personal-info .pw input {
+  padding-right: 40px;
 }
 
-section.personal-info #current-email {
-  background-color: #c9c2b3;
-  border-color: #c9c2b3;
-}
-
-.eye {
+.personal-info .eye {
   position: absolute;
-  right: 10px;
   top: 50%;
+  right: 10px;
   transform: translateY(-50%);
   border: 0;
   background: none;
   color: #6f7b79;
   cursor: pointer;
+}
+
+.personal-info form > button,
+.personal-info form > div > button {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22.59px;
+  padding: 12px 18px;
+  background-color: #a27b5c;
+  border: 0;
+  border-radius: 20px;
+  color: #20282a;
+  font: 600 14.7px/16px "space-bold";
+  cursor: pointer;
+}
+
+.change-photo button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 131.59px;
+  padding: 8px;
+  background-color: #a27b5c;
+  border: 0;
+  border-radius: 20px;
+  color: #20282a;
+  font: 600 13px/15px "space";
+  cursor: pointer;
+}
+
+.change-photo button:nth-child(2) {
+  background-color: #c9c2b3;
 }
