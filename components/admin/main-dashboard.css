@@ -152,7 +152,8 @@ header p {
   padding: 18px;
 }
 
-.panel table tr td code:first-of-type {
+.panel table tr td code:first-of-type,
+table tr td code:first-of-type {
   font-family: "cascadia-bold";
   font-weight: 700;
   font-size: 14px;

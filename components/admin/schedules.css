@@ -6,7 +6,9 @@
 .all-movies .movie,
 .all-movies .studio,
 .all-movies .period,
-.all-movies .exact-date {
+.all-movies .status,
+.all-movies .exact-date,
+.all-movies .search {
   border: 0;
   margin: 0;
 }
@@ -14,6 +16,10 @@
 .input-schedules select,
 .input-schedules input {
   margin-left: -15px;
+}
+
+.input-schedules input::placeholder {
+  font: 400 14px/100% "space";
 }
 
 .all-movies select,
@@ -32,6 +38,7 @@
   background-color: #ddd7c9;
   border: unset;
   border: 1px solid #b2afa6;
+  cursor: pointer;
 }
 
 .all-movies .input-schedules form {
@@ -42,4 +49,9 @@
 
 .all-movies button.clear {
   margin-top: 15px;
+}
+
+.all-movies p {
+  font: 500 14px/21px "space-bold";
+  color: #4e5b5b;
 }
