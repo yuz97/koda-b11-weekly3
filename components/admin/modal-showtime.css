@@ -106,6 +106,9 @@
   display: inline-block;
   margin-block: 10px;
 }
+.modal-body p {
+  font: 400 16px/25px "space";
+}
 
 .modal-footer {
   padding: 10px 22px;
@@ -119,7 +122,8 @@
 }
 
 .modal-footer .cancel,
-.modal-footer .submit {
+.modal-footer .submit,
+.modal-footer .delete-showtime {
   font: 600 15px/16px "space-bold";
   padding: 10px;
   border-radius: 20px;
@@ -134,6 +138,13 @@
 .modal-footer .submit {
   background-color: #c6b09b;
   border: unset;
+}
+
+.modal-footer .delete-showtime {
+  background-color: #8a4b3c;
+  border: unset;
+  color: #e9e5dc;
+  cursor: pointer;
 }
 
 .modal-footer .submit:disabled {
