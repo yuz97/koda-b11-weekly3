@@ -1,0 +1,145 @@
+.add-showtime {
+  background-color: #ddd7c9;
+  z-index: 1000;
+  width: 560px;
+  border-radius: 20px;
+  position: absolute;
+  top: 20%;
+  left: 34%;
+}
+
+.add-showtime > div .modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 22px;
+}
+
+.add-showtime > div .modal-head > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font: 600 20.5px/24px "Baloo2-bold";
+}
+
+.add-showtime > div .modal-head > button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: unset;
+  background-color: #c9c2b0;
+  cursor: pointer;
+}
+
+.add-showtime hr {
+  border: 1px solid #c0bcb1;
+  margin-top: -5px;
+}
+
+.alert-overlaps {
+  padding: 23px 22px;
+}
+
+.add-showtime .alert-overlaps > div {
+  background-color: #e7d7cf;
+  color: #8a4b3c;
+  font: 600 13px/20.34px "space-bold";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-left: 5px solid #8a4b3c;
+  border-radius: 12px;
+  gap: 9px;
+}
+
+.alert-overlaps img {
+  transform: translateY(-80%);
+}
+
+.modal-body {
+  margin-top: -30px;
+  padding: 23px 22px;
+}
+
+.modal-body div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.modal-body .movie,
+.modal-body .studio {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.modal-body legend {
+  font: 600 14px/21px "space-bold";
+  margin-bottom: 6px;
+}
+
+.modal-body select {
+  border-radius: 10px;
+  height: 43.5px;
+  background-color: #e9e5dc;
+  border: 1px solid #bebfb9;
+  width: 250px;
+  padding: 12px 14px;
+}
+
+.modal-body input {
+  border-radius: 10px;
+  height: 40px;
+  background-color: #e9e5dc;
+  border: 1px solid #bebfb9;
+  width: 220px;
+  padding: 0 14px;
+}
+
+.modal-body span {
+  font: 400 12.3px/19.3px "space";
+  color: #4e5b5b;
+  margin-top: 16px;
+  display: inline-block;
+  margin-block: 10px;
+}
+
+.modal-footer {
+  padding: 10px 22px;
+}
+
+.modal-footer div {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 10px;
+}
+
+.modal-footer .cancel,
+.modal-footer .submit {
+  font: 600 15px/16px "space-bold";
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.modal-footer .cancel {
+  background-color: #c9c2b2;
+  border: 1px solid #ada99d;
+  cursor: pointer;
+}
+
+.modal-footer .submit {
+  background-color: #c6b09b;
+  border: unset;
+}
+
+.modal-footer .submit:disabled {
+  cursor: not-allowed;
+}
+
+.modal-footer .submit img {
+  opacity: 0.4;
+}

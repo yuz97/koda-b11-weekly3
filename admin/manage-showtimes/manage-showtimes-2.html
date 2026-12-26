@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="../../components/admin/all-movies.css" />
     <link rel="stylesheet" href="../../components/admin/schedules.css" />
     <link rel="stylesheet" href="../../components/admin/pagination.css" />
+    <link rel="stylesheet" href="../../components/admin/modal-showtime.css  " />
     <link rel="stylesheet" href="../../components/footer.css" />
   </head>
   <body>
@@ -495,6 +496,83 @@
           </div>
         </div>
       </main>
+
+      <section class="add-showtime">
+        <div>
+          <div class="modal-head">
+            <div>
+              <img src="../../assets/big-tag.svg" alt="calendar" /> Add showtime
+            </div>
+            <button>&times;</button>
+          </div>
+          <hr />
+          <div class="alert-overlaps">
+            <div>
+              <img src="../../assets/alert-triangle.svg" alt="alert" /> Overlaps
+              with Clayface at 18:00 (Fri, 18 Dec) in this studio. Pick another
+              time or studio.
+            </div>
+          </div>
+
+          <form action="" method="post">
+            <div class="modal-body">
+              <div>
+                <fieldset class="movie">
+                  <legend>Movie</legend>
+                  <select name="movie" id="movie">
+                    <option value="">Avenger:Doomsday</option>
+                    <option value="">Avenger:Doomsday</option>
+                  </select>
+                </fieldset>
+
+                <fieldset class="studio">
+                  <legend>Studio</legend>
+                  <select name="studio" id="studio">
+                    <option value="Studio 1 - Popcorn Hall (8×12)">
+                      Studio 1 - Popcorn Hall (8×12)
+                    </option>
+                  </select>
+                </fieldset>
+              </div>
+              <div>
+                <fieldset class="movie">
+                  <legend>Date</legend>
+                  <input type="date" name="date" />
+                </fieldset>
+
+                <fieldset class="studio">
+                  <legend>Start time</legend>
+                  <input type="time" value="time" name="time" />
+                </fieldset>
+              </div>
+              <div>
+                <fieldset class="movie">
+                  <legend>Ticket price (Rp)</legend>
+                  <input type="number" value="price" name="price" />
+                </fieldset>
+              </div>
+              <span
+                >A showtime blocks its studio for the movie’s full duration.
+                Slots may run back-to-back, but they may not overlap.</span
+              >
+            </div>
+
+            <div class="modal-footer">
+              <div>
+                <button class="cancel" type="reset">Cancel</button>
+                <button class="submit" type="submit" disabled>
+                  <img
+                    src="../../assets/save.svg"
+                    alt="save"
+                    aria-disabled="true"
+                  />
+                  Add showtime
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
 
       <footer>
         <div class="footer-section">
