@@ -240,30 +240,39 @@ tbody > tr > td .actions {
   gap: 5px;
 }
 
-tbody > tr > td .actions div:nth-child(1) {
+tbody > tr > td .actions button:nth-child(1) {
   width: 111.59px;
   background-color: #e9e5dc;
   border: 1px solid #b9b8b3;
   padding: 8px 11px;
   border-radius: 20px;
+  display: flex;
+  margin: 2px;
+  cursor: pointer;
 }
 
-tbody > tr > td .actions div:nth-child(2),
-tbody > tr > td .actions div:nth-child(3) {
+tbody > tr > td .actions button:nth-child(2),
+tbody > tr > td .actions button:nth-child(3) {
   width: 73px;
   background-color: #c9c2b2;
   border: 1px solid #b9b8b3;
   padding: 8px 11px;
   border-radius: 20px;
+  display: flex;
+  margin: 2px;
+  cursor: pointer;
 }
 
-tbody > tr > td .actions div:nth-child(4) {
+tbody > tr > td .actions button:nth-child(4) {
   width: 88px;
   background-color: #894b3c;
   border: 1px solid #b9b8b3;
   padding: 8px 11px;
   border-radius: 20px;
   color: #e9e5dc;
+  display: block;
+  margin: 2px;
+  cursor: pointer;
 }
 
 .table > tbody > tr > td:nth-child(1) {
@@ -296,7 +305,7 @@ tbody > tr > td .categories > div[class] {
   padding: 5px 9px;
 }
 
-tbody > tr > td .actions div:nth-child(n) {
+tbody > tr > td .actions button:nth-child(n) {
   width: auto;
   white-space: nowrap;
 }
@@ -365,5 +374,19 @@ tbody > tr > td .upcoming {
   tbody > tr > td .actions {
     max-width: 100%;
     padding: 0;
+  }
+
+  tbody > tr > td .no-showtimes,
+  tbody > tr > td .upcoming {
+    font: 700 11.5px/14px "space-bold";
+    width: 83px;
+    height: 5px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 3px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
   }
 }
