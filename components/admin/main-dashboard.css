@@ -357,6 +357,32 @@ progress::-moz-progress-value {
   width: fit-content;
 }
 
+.badge-admin {
+  padding: 4px 9px;
+  border-radius: 12px;
+  background-color: #40504f;
+  color: #ddd7c9;
+  font-size: 10px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  width: fit-content;
+}
+
+.badge-user {
+  padding: 4px 9px;
+  border-radius: 12px;
+  background-color: #d9c8b6;
+  color: #7b5f48;
+  font-size: 10px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  width: fit-content;
+}
+
 .top {
   list-style: none;
   margin: 0;

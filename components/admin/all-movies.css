@@ -322,6 +322,15 @@ tbody > tr > td .upcoming {
   overflow-x: auto;
 }
 
+.all-movies h3 {
+  font: 700 20px/24px "Baloo2-bold";
+  margin-top: -5px;
+}
+
+.all-movies p {
+  margin-top: -12px;
+}
+
 /* tablet */
 @media (max-width: 900px) {
   main.dashboard {
