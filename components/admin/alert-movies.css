@@ -1,0 +1,15 @@
+.alert {
+  width: 380px;
+  background-color: #ddd7c9;
+  border-left: 3px solid #3a5543;
+  border-radius: 14px;
+  padding: 12px;
+  margin-left: 20px;
+  font: 500 14px/22px "space";
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  position: absolute;
+  bottom: 11px;
+  right: 20px;
+}

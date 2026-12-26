@@ -8,6 +8,7 @@ div.footer-text p {
 
 footer {
   background-color: #20282a;
+  position: relative;
 }
 
 .footer-section {

@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin-Schedule</title>
+    <link rel="stylesheet" href="../../components/font.css" />
+    <link rel="stylesheet" href="../../components/admin/admin-navbar.css" />
+    <link rel="stylesheet" href="../../components/container-opacity.css" />
+    <link rel="stylesheet" href="../../components/admin/main-dashboard.css" />
+    <link rel="stylesheet" href="../../components/admin/all-movies.css" />
+    <link rel="stylesheet" href="../../components/admin/schedules.css" />
+    <link rel="stylesheet" href="../../components/admin/pagination.css" />
+    <link rel="stylesheet" href="../../components/footer.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="navbar">
+          <div class="navbar-logo">
+            <img src="../../assets/logo-header.svg" alt="" />
+            <h1>CinePop</h1>
+          </div>
+          <div class="back-home">
+            <a href=""
+              ><img src="../../assets/icon-now-showing.svg" alt="" /> Now
+              Showing</a
+            >
+            <a href=""
+              ><img src="../../assets/search.svg" alt="" /> Search movies</a
+            >
+            <a href="" class="active"
+              ><img src="../../assets/layout.svg" alt="" /> Admin panel</a
+            >
+            <a href="" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info"
+                ><strong>Administrator</strong><small>ADMIN</small></span
+              >
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <main class="dashboard">
+        <aside>
+          <div class="brand"><small>box office</small><b>CinePop</b></div>
+          <div class="menu">
+            <a href=""
+              ><span
+                ><img src="../../assets/light-layout.svg" alt="layout" /></span
+              >Dashboard</a
+            >
+            <a href="">
+              <span>
+                <img src="../../assets/movie.svg" alt="movie" />
+              </span>
+              Movies
+              <small>50</small>
+            </a>
+            <a href=""
+              ><span><img src="../../assets/grid.svg" alt="categories" /></span
+              >Categories<small>10</small></a
+            >
+            <a href=""
+              ><span><img src="../../assets/light-tv.svg" alt="studio" /></span
+              >Studios<small>2</small></a
+            >
+            <a href="" class="active"
+              ><span
+                ><img src="../../assets/calendar.svg" alt="schedules" /></span
+              >Schedules<small>42</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-percent.svg" alt="promo" /></span
+              >Promos<small>3</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-tag.svg" alt="booking" /></span
+              >Bookings<small>4</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-users.svg" alt="users" /></span
+              >Users<small>2</small></a
+            >
+          </div>
+          <p>
+            <img src="../../assets/light-shield.svg" alt="shield" /> Signed in
+            as admin
+          </p>
+        </aside>
+
+        <div class="content">
+          <header>
+            <div>
+              <h1>Movies</h1>
+              <p>
+                Plan showtimes across studios. Overlapping slots in the same
+                studio are blocked automatically.
+              </p>
+            </div>
+            <div class="actions">
+              <a href="" class="primary">
+                <img src="../../assets/plus.svg" alt="calendar" />
+                Add schedules
+              </a>
+            </div>
+          </header>
+
+          <div class="all-movies">
+            <div class="input-schedules">
+              <form action="" method="post">
+                <fieldset class="movie">
+                  <legend>Movie</legend>
+                  <select name="movie">
+                    <option value="All movies">All Movies</option>
+                  </select>
+                </fieldset>
+                <fieldset class="studio">
+                  <legend>Studio</legend>
+                  <select name="studio">
+                    <option value="All studios">All studios</option>
+                  </select>
+                </fieldset>
+                <fieldset class="period">
+                  <legend>Period</legend>
+                  <select name="period">
+                    <option value="Upcoming only">Upcoming only</option>
+                  </select>
+                </fieldset>
+                <fieldset class="exact-date">
+                  <legend>Exact date</legend>
+                  <input type="date" />
+                </fieldset>
+                <button class="clear" type="reset">
+                  <img src="../../assets/black-rotate.svg" alt="clear" /> Clear
+                </button>
+              </form>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>movie</th>
+                  <th>when</th>
+                  <th>occupancy</th>
+                  <th>actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <img
+                      src="../../images/8bdc6813ed5b4c424e2c36b207f9a0d9afd14d06.jpg"
+                      alt="movie"
+                    />
+                    <div>
+                      <h6>Wildwood</h6>
+                      <p>Studio 1 - Popcorn Hall · 2h 12m</p>
+                    </div>
+                  </td>
+                  <td>
+                    <b>Today · 18:00</b
+                    ><small>Thu, 17 Dec 2026 · Rp 55.000</small>
+                  </td>
+                  <td>
+                    <div class="occ">
+                      <progress value="0" max="60"></progress>0/96
+                      <small>96 seats left</small>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="paginations">
+              <div><img src="../../assets/left-pagination.svg" alt="" /></div>
+              <div class="active">1</div>
+              <div>2</div>
+              <div>3</div>
+              <div>4</div>
+              <div>
+                <img src="../../assets/right-pagination.svg" alt="next" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-section">
+          <div class="footer-text">
+            <div class="navbar-logo">
+              <img src="../../assets/logo-header.svg" alt="" />
+              <h1>CinePop</h1>
+            </div>
+            <p>
+              Pick tonight's movie, choose your seat, and walk in <br />with a
+              ticket already in your pocket.
+            </p>
+          </div>
+          <div>
+            <ul class="explore">
+              <li><a href="">EXPLORE</a></li>
+              <li>
+                <a href="../detail-with-showtime/detail-with-showtime.html"
+                  >Now Showing</a
+                >
+              </li>
+              <li>
+                <a href="../all-movie/all-movie.html">Browse all movies</a>
+              </li>
+              <li>
+                <a href="../admin-dashboard/admin-dashboard.html"
+                  >Admin dashboard</a
+                >
+              </li>
+              <li><a href="">Bookings</a></li>
+              <li><a href="../user-profile/user-profile.html">Profile</a></li>
+            </ul>
+          </div>
+          <div>
+            <ul class="box-office">
+              <li><a href="">BOX OFFICE</a></li>
+              <li>
+                <a href="">Admin panel</a>
+              </li>
+              <li><a href="">Schedules</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="copyright">&copy;2026 CinePop.</div>
+      </footer>
+    </div>
+  </body>
+</html>

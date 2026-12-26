@@ -1,0 +1,45 @@
+.all-movies legend {
+  font: 600 14px/21px "space-bold";
+  color: #2c3639;
+}
+
+.all-movies .movie,
+.all-movies .studio,
+.all-movies .period,
+.all-movies .exact-date {
+  border: 0;
+  margin: 0;
+}
+.input-schedules legend,
+.input-schedules select,
+.input-schedules input {
+  margin-left: -15px;
+}
+
+.all-movies select,
+.all-movies input {
+  width: 300px;
+  background-color: #e9e5dc;
+  padding: 9px 13px;
+  border-radius: 10px;
+  border: unset;
+}
+
+.all-movies .clear {
+  width: 80px;
+  height: 30.42px;
+  border-radius: 20px;
+  background-color: #ddd7c9;
+  border: unset;
+  border: 1px solid #b2afa6;
+}
+
+.all-movies .input-schedules form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.all-movies button.clear {
+  margin-top: 15px;
+}

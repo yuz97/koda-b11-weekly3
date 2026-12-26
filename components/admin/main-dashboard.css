@@ -309,12 +309,28 @@ small {
 progress {
   width: 73.67px;
   height: 10px;
-  background-color: #ddd7c9;
-  border-radius: 20px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
 }
 
 progress::-webkit-progress-bar {
   background-color: #ddd7c9;
+  border-radius: 20px;
+}
+
+progress::-webkit-progress-value {
+  background-color: #3d5646;
+  border-radius: 20px;
+}
+
+progress::-moz-progress-bar {
+  background-color: #ddd7c9;
+  border-radius: 20px;
+}
+
+progress::-moz-progress-value {
+  background-color: #3d5646;
   border-radius: 20px;
 }
 
