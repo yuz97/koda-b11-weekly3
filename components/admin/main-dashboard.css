@@ -294,11 +294,16 @@ small {
 }
 
 .occ {
+  flex-wrap: wrap;
   color: #4e5b5b;
   font-family: "space";
   font-weight: 600;
   font-size: 11.2px;
   line-height: 17.36px;
+}
+
+.occ small {
+  width: 100%;
 }
 
 progress {

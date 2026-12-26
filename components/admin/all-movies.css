@@ -240,7 +240,7 @@ tbody > tr > td .actions {
   gap: 5px;
 }
 
-tbody > tr > td .actions button:nth-child(1) {
+tbody > tr > td .actions button.view {
   width: 111.59px;
   background-color: #e9e5dc;
   border: 1px solid #b9b8b3;
@@ -251,8 +251,8 @@ tbody > tr > td .actions button:nth-child(1) {
   cursor: pointer;
 }
 
-tbody > tr > td .actions button:nth-child(2),
-tbody > tr > td .actions button:nth-child(3) {
+tbody > tr > td .actions button.hide,
+tbody > tr > td .actions button.edit {
   width: 73px;
   background-color: #c9c2b2;
   border: 1px solid #b9b8b3;
@@ -263,7 +263,7 @@ tbody > tr > td .actions button:nth-child(3) {
   cursor: pointer;
 }
 
-tbody > tr > td .actions button:nth-child(4) {
+tbody > tr > td .actions button.delete {
   width: 88px;
   background-color: #894b3c;
   border: 1px solid #b9b8b3;
