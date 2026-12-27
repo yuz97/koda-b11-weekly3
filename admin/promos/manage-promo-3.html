@@ -243,31 +243,7 @@
           <form action="" method="post">
             <div class="modal-body">
               <div>
-                <fieldset class="promo-code">
-                  <legend>Promo code</legend>
-                  <input
-                    type="text"
-                    name="promo-code"
-                    placeholder="e.g. POPCORN10"
-                  />
-                </fieldset>
-
-                <fieldset class="discount-type">
-                  <legend>Discount Type</legend>
-                  <select name="discount-type" id="discount-type">
-                    <option value="Percentage (%)">Percentage (%)</option>
-                  </select>
-                </fieldset>
-              </div>
-              <small class="promo-code-desc"
-                >3-20 characters: letters, numbers, dashes, underscores.</small
-              >
-
-              <div>
                 <fieldset class="description">
-                  <legend>
-                    Description <small>optional, shown on promo chips</small>
-                  </legend>
                   <input
                     type="text"
                     name="description"
@@ -275,7 +251,6 @@
                   />
                 </fieldset>
               </div>
-
               <div>
                 <fieldset class="discount">
                   <legend>Discount(%)</legend>
@@ -303,7 +278,28 @@
                   <input type="text" placeholder="Unlimited" name="limit" />
                 </fieldset>
               </div>
-              <span>0 = no minimum.</span>
+
+              <div>
+                <fieldset class="valid-from">
+                  <legend>Valid from <small>optional</small></legend>
+                  <input type="date" name="valid-from" />
+                </fieldset>
+
+                <fieldset class="valid-until">
+                  <legend>Valid until <small>optional</small></legend>
+                  <input type="date" name="valid-until" />
+                </fieldset>
+              </div>
+            </div>
+
+            <div class="alert-overlaps">
+              <div class="promo">
+                <img src="../../assets/info.svg" alt="alert" />
+                <span>
+                  Example: a <b>Rp 100.000</b> order saves <b>Rp 10.000</b>,so
+                  the customer pays <b>Rp 90.000</b>.</span
+                >
+              </div>
             </div>
 
             <div class="modal-footer">

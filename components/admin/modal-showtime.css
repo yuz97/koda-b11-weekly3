@@ -40,7 +40,7 @@
   padding: 23px 22px;
 }
 
-.add-showtime .alert-overlaps > div {
+.add-showtime .alert-overlaps .schedules {
   background-color: #e7d7cf;
   color: #8a4b3c;
   font: 600 13px/20.34px "space-bold";
@@ -51,6 +51,27 @@
   border-left: 5px solid #8a4b3c;
   border-radius: 12px;
   gap: 9px;
+}
+
+.add-showtime .alert-overlaps .promo {
+  background-color: #d2dbd2;
+  color: #3d5646;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-left: 5px solid #3d5646;
+  border-radius: 12px;
+  gap: 9px;
+}
+
+.add-showtime .alert-overlaps .promo span {
+  font: 400 13px/20.34px "space";
+}
+
+.add-showtime .alert-overlaps .promo span b {
+  font-family: "space-bold", sans-serif;
+  font-weight: 900;
 }
 
 .alert-overlaps img {
@@ -77,7 +98,9 @@
 .modal-body .discount,
 .modal-body .max-discount,
 .modal-body .minimum,
-.modal-body .limit {
+.modal-body .limit,
+.modal-body .valid-from,
+.modal-body .valid-until {
   margin: 0;
   padding: 0;
   border: none;
@@ -175,7 +198,7 @@
 }
 
 .modal-footer .create-promo {
-  background-color: #8a4b3c;
+  background-color: #a27b5c;
   border: unset;
   color: #222827;
   cursor: pointer;
