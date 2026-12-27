@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - categories</title>
+    <link rel="stylesheet" href="../../components/font.css" />
+    <link rel="stylesheet" href="../../components/admin/admin-navbar.css" />
+    <link rel="stylesheet" href="../../components/admin/main-dashboard.css" />
+    <link rel="stylesheet" href="../../components/admin/all-movies.css" />
+    <link rel="stylesheet" href="../../components/footer.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="navbar">
+          <div class="navbar-logo">
+            <img src="../../assets/logo-header.svg" alt="" />
+            <h1>CinePop</h1>
+          </div>
+          <div class="back-home">
+            <a href=""
+              ><img src="../../assets/icon-now-showing.svg" alt="" /> Now
+              Showing</a
+            >
+            <a href=""
+              ><img src="../../assets/search.svg" alt="" /> Search movies</a
+            >
+            <a href="" class="active"
+              ><img src="../../assets/layout.svg" alt="" /> Admin panel</a
+            >
+            <a href="" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info"
+                ><strong>Administrator</strong><small>ADMIN</small></span
+              >
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <main class="dashboard">
+        <aside>
+          <div class="brand"><small>box office</small><b>CinePop</b></div>
+          <div class="menu">
+            <a href=""
+              ><span
+                ><img src="../../assets/light-layout.svg" alt="layout" /></span
+              >Dashboard</a
+            >
+            <a href="">
+              <span>
+                <img src="../../assets/movie.svg" alt="movie" />
+              </span>
+              Movies
+              <small>50</small>
+            </a>
+            <a href="" class="active"
+              ><span
+                ><img
+                  src="../../assets/black-grid.svg"
+                  alt="categories" /></span
+              >Categories<small>10</small></a
+            >
+            <a href=""
+              ><span><img src="../../assets/light-tv.svg" alt="studio" /></span
+              >Studios<small>2</small></a
+            >
+            <a href=""
+              ><span
+                ><img
+                  src="../../assets/light-calendar.svg"
+                  alt="schedules" /></span
+              >Schedules<small>42</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-percent.svg" alt="promo" /></span
+              >Promos<small>3</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-tag.svg" alt="booking" /></span
+              >Bookings<small>4</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-users.svg" alt="users" /></span
+              >Users<small>2</small></a
+            >
+          </div>
+          <p>
+            <img src="../../assets/light-shield.svg" alt="shield" /> Signed in
+            as admin
+          </p>
+        </aside>
+
+        <div class="content">
+          <header>
+            <div>
+              <h1>Categories</h1>
+              <p>
+                Genres and collections customers can filter by on the home page.
+              </p>
+            </div>
+            <div class="actions">
+              <a href="" class="primary">
+                <img src="../../assets/plus.svg" alt="calendar" />
+                Add category
+              </a>
+            </div>
+          </header>
+
+          <div class="all-movies">
+            <div>
+              <h2>All categories</h2>
+              <p>10 categories</p>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>category</th>
+                  <th>used by</th>
+                  <th>actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="action">
+                        <img src="../../assets/zap.svg" alt="action" />
+                        Action
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="adventure">
+                        <img src="../../assets/compass.svg" alt="adventure" />
+                        Adventure
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="animation">
+                        <img src="../../assets/star.svg" alt="animation" />
+                        Animation
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="comedy">
+                        <img src="../../assets/smile.svg" alt="comedy" />
+                        Comedy
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="crime">
+                        <img src="../../assets/shield.svg" alt="crime" />
+                        Crime
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="drama">
+                        <img src="../../assets/feather.svg" alt="drama" />
+                        Drama
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="horror">
+                        <img src="../../assets/moon.svg" alt="horror" />
+                        Horror
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="romance">
+                        <img src="../../assets/heart.svg" alt="romance" />
+                        Romance
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="sci">
+                        <img src="../../assets/cpu.svg" alt="sci" />
+                        Sci-Fi
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="thriller">
+                        <img src="../../assets/activity.svg" alt="thriller" />
+                        Thriller
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footer-section">
+          <div class="footer-text">
+            <div class="navbar-logo">
+              <img src="../../assets/logo-header.svg" alt="" />
+              <h1>CinePop</h1>
+            </div>
+            <p>
+              Pick tonight's movie, choose your seat, and walk in <br />with a
+              ticket already in your pocket.
+            </p>
+          </div>
+          <div>
+            <ul class="explore">
+              <li><a href="">EXPLORE</a></li>
+              <li>
+                <a href="../detail-with-showtime/detail-with-showtime.html"
+                  >Now Showing</a
+                >
+              </li>
+              <li>
+                <a href="../all-movie/all-movie.html">Browse all movies</a>
+              </li>
+              <li>
+                <a href="../admin-dashboard/admin-dashboard.html"
+                  >Admin dashboard</a
+                >
+              </li>
+              <li><a href="">Bookings</a></li>
+              <li><a href="../user-profile/user-profile.html">Profile</a></li>
+            </ul>
+          </div>
+          <div>
+            <ul class="box-office">
+              <li><a href="">BOX OFFICE</a></li>
+              <li>
+                <a href="">Admin panel</a>
+              </li>
+              <li><a href="">Schedules</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="copyright">&copy;2026 CinePop.</div>
+      </footer>
+    </div>
+  </body>
+</html>

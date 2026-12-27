@@ -1,0 +1,132 @@
+form .poster-icon {
+  border: 0;
+  padding: 0;
+  margin-top: 30px;
+  font: 600 14px/21px "space-bold";
+}
+
+.poster-icon .icon-list {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  background: #e9e5dc;
+  border: 1px solid #cfc8ba;
+  border-radius: 14px;
+}
+
+.poster-icon .icon-list label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  /* width: 38px; */
+  width: 45px;
+  height: 38px;
+  border-radius: 10px;
+  background: #c9c2b3;
+  color: #2c3639;
+  cursor: pointer;
+}
+
+.poster-icon .icon-list input {
+  position: absolute;
+  opacity: 0;
+  margin: 0;
+  pointer-events: none;
+}
+
+.poster-icon .icon-list label:has(input:checked) {
+  background: #2c3639;
+  color: #e9e5dc;
+}
+
+.poster-icon .icon-list label:has(input:focus-visible) {
+  outline: 2px solid #6f523a;
+  outline-offset: 1px;
+}
+
+.poster-icon .icon-list svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.color {
+  margin: 0;
+  border: 0;
+  margin-top: 16px;
+}
+
+.color .color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 4px;
+}
+
+.color input {
+  appearance: none;
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 2px rgb(44 54 57 / 20%);
+  background: var(--colors);
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  cursor: pointer;
+}
+
+.color input:checked {
+  outline-color: #2c3639;
+}
+
+.color input:focus-visible:not(:checked) {
+  outline-color: #6f523a;
+}
+
+.color input[value="peach"] {
+  --colors: #d9c8b7;
+}
+
+.color input[value="ice-blue"] {
+  --colors: #e9e5dc;
+}
+
+.color input[value="baby-blue"] {
+  --colors: #d1dbd2;
+}
+
+.color input[value="mocha"] {
+  --colors: #c9c2b2;
+}
+
+.color input[value="ocean"] {
+  --colors: #b9c2bd;
+}
+
+.color input[value="pink-nude"] {
+  --colors: #e8d7cf;
+}
+
+.color input[value="pastel-blue"] {
+  --colors: #d8ddd7;
+}
+
+.color input[value="choco"] {
+  --colors: #c5a085;
+}
+
+.color input[value="beige"] {
+  --colors: #cfc6b5;
+}
+.color input[value="choco"] {
+  --colors: #ddd7c9;
+}

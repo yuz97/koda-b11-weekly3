@@ -211,7 +211,8 @@ tbody > tr > td .categories .crime {
 }
 
 tbody > tr > td .no-showtimes,
-tbody > tr > td .upcoming {
+tbody > tr > td .upcoming,
+tbody > tr > td .used-by {
   font: 700 11.5px/14px "space-bold";
   width: 83px;
   height: 5px;
@@ -228,7 +229,8 @@ tbody > tr > td .no-showtimes {
   background-color: #d6d3cc;
 }
 
-tbody > tr > td .upcoming {
+tbody > tr > td .upcoming,
+tbody > tr > td .used-by {
   background-color: #d9c8b6;
   color: #6f523a;
 }
@@ -406,19 +408,5 @@ tbody > tr > td .upcoming {
   tbody > tr > td .actions {
     max-width: 100%;
     padding: 0;
-  }
-
-  tbody > tr > td .no-showtimes,
-  tbody > tr > td .upcoming {
-    font: 700 11.5px/14px "space-bold";
-    width: 83px;
-    height: 5px;
-    border-radius: 20px;
-    text-align: center;
-    padding: 3px 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-left: 10px;
   }
 }

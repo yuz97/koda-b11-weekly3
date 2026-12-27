@@ -504,6 +504,7 @@ form .poster-icon {
 .poster-gradient input:checked {
   outline-color: #2c3639;
 }
+
 .poster-gradient input:focus-visible:not(:checked) {
   outline-color: #6f523a;
 }

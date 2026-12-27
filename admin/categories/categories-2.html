@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - categories</title>
+    <link rel="stylesheet" href="../../components/font.css" />
+    <link rel="stylesheet" href="../../components/container-opacity.css" />
+    <link rel="stylesheet" href="../../components/admin/admin-navbar.css" />
+    <link rel="stylesheet" href="../../components/admin/main-dashboard.css" />
+    <link rel="stylesheet" href="../../components/admin/all-movies.css" />
+    <link rel="stylesheet" href="../../components/admin/modal-showtime.css" />
+    <link rel="stylesheet" href="../../components/admin/categories.css" />
+    <link rel="stylesheet" href="../../components/footer.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="navbar">
+          <div class="navbar-logo">
+            <img src="../../assets/logo-header.svg" alt="" />
+            <h1>CinePop</h1>
+          </div>
+          <div class="back-home">
+            <a href=""
+              ><img src="../../assets/icon-now-showing.svg" alt="" /> Now
+              Showing</a
+            >
+            <a href=""
+              ><img src="../../assets/search.svg" alt="" /> Search movies</a
+            >
+            <a href="" class="active"
+              ><img src="../../assets/layout.svg" alt="" /> Admin panel</a
+            >
+            <a href="" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info"
+                ><strong>Administrator</strong><small>ADMIN</small></span
+              >
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <main class="dashboard">
+        <aside>
+          <div class="brand"><small>box office</small><b>CinePop</b></div>
+          <div class="menu">
+            <a href=""
+              ><span
+                ><img src="../../assets/light-layout.svg" alt="layout" /></span
+              >Dashboard</a
+            >
+            <a href="">
+              <span>
+                <img src="../../assets/movie.svg" alt="movie" />
+              </span>
+              Movies
+              <small>50</small>
+            </a>
+            <a href="" class="active"
+              ><span
+                ><img
+                  src="../../assets/black-grid.svg"
+                  alt="categories" /></span
+              >Categories<small>10</small></a
+            >
+            <a href=""
+              ><span><img src="../../assets/light-tv.svg" alt="studio" /></span
+              >Studios<small>2</small></a
+            >
+            <a href=""
+              ><span
+                ><img
+                  src="../../assets/light-calendar.svg"
+                  alt="schedules" /></span
+              >Schedules<small>42</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-percent.svg" alt="promo" /></span
+              >Promos<small>3</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-tag.svg" alt="booking" /></span
+              >Bookings<small>4</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-users.svg" alt="users" /></span
+              >Users<small>2</small></a
+            >
+          </div>
+          <p>
+            <img src="../../assets/light-shield.svg" alt="shield" /> Signed in
+            as admin
+          </p>
+        </aside>
+
+        <div class="content">
+          <header>
+            <div>
+              <h1>Categories</h1>
+              <p>
+                Genres and collections customers can filter by on the home page.
+              </p>
+            </div>
+            <div class="actions">
+              <a href="" class="primary">
+                <img src="../../assets/plus.svg" alt="calendar" />
+                Add category
+              </a>
+            </div>
+          </header>
+
+          <div class="all-movies">
+            <div>
+              <h2>All categories</h2>
+              <p>10 categories</p>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>category</th>
+                  <th>used by</th>
+                  <th>actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="action">
+                        <img src="../../assets/zap.svg" alt="action" />
+                        Action
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="adventure">
+                        <img src="../../assets/compass.svg" alt="adventure" />
+                        Adventure
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="animation">
+                        <img src="../../assets/star.svg" alt="animation" />
+                        Animation
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="comedy">
+                        <img src="../../assets/smile.svg" alt="comedy" />
+                        Comedy
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="crime">
+                        <img src="../../assets/shield.svg" alt="crime" />
+                        Crime
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="drama">
+                        <img src="../../assets/feather.svg" alt="drama" />
+                        Drama
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="horror">
+                        <img src="../../assets/moon.svg" alt="horror" />
+                        Horror
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="romance">
+                        <img src="../../assets/heart.svg" alt="romance" />
+                        Romance
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="sci">
+                        <img src="../../assets/cpu.svg" alt="sci" />
+                        Sci-Fi
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="categories">
+                      <div class="thriller">
+                        <img src="../../assets/activity.svg" alt="thriller" />
+                        Thriller
+                      </div>
+                    </div>
+                  </td>
+                  <td><div class="used-by">21 movies</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+
+      <section class="add-showtime">
+        <div>
+          <div class="modal-head">
+            <div>
+              <img src="../../assets/big-grid.svg" alt="percent" /> Add category
+            </div>
+            <button>&times;</button>
+          </div>
+          <hr />
+          <form action="" method="post">
+            <div class="modal-body">
+              <div>
+                <div class="name">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    name="name"
+                    id="name"
+                    placeholder="e.g. Documentary"
+                  />
+                </div>
+              </div>
+
+              <div class="preview">
+                <div>Preview</div>
+                <div class="preview-desc">
+                  <span
+                    ><img src="../../assets/tag.svg" alt="preview" />Category
+                    name</span
+                  >
+                  <small
+                    >How this category looks on movie cards and filters.</small
+                  >
+                </div>
+              </div>
+              <fieldset class="poster-icon">
+                <legend>Icon</legend>
+                <div class="icon-list">
+                  <label title="film">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="film"
+                      aria-label="film"
+                      checked
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <rect
+                        x="2"
+                        y="2"
+                        width="20"
+                        height="20"
+                        rx="2.18"
+                        ry="2.18"
+                      ></rect>
+                      <line x1="7" y1="2" x2="7" y2="22"></line>
+                      <line x1="17" y1="2" x2="17" y2="22"></line>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <line x1="2" y1="7" x2="7" y2="7"></line>
+                      <line x1="2" y1="17" x2="7" y2="17"></line>
+                      <line x1="17" y1="17" x2="22" y2="17"></line>
+                      <line x1="17" y1="7" x2="22" y2="7"></line>
+                    </svg>
+                  </label>
+                  <label title="zap">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="zap"
+                      aria-label="zap"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <polygon
+                        points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+                      ></polygon>
+                    </svg>
+                  </label>
+                  <label title="smile">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="smile"
+                      aria-label="smile"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                      <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                      <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                    </svg>
+                  </label>
+                  <label title="heart">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="heart"
+                      aria-label="heart"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      ></path>
+                    </svg>
+                  </label>
+                  <label title="compass">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="compass"
+                      aria-label="compass"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon
+                        points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"
+                      ></polygon>
+                    </svg>
+                  </label>
+                  <label title="moon">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="moon"
+                      aria-label="moon"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+                      ></path>
+                    </svg>
+                  </label>
+                  <label title="star">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="star"
+                      aria-label="star"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                      ></polygon>
+                    </svg>
+                  </label>
+                  <label title="eye">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="eye"
+                      aria-label="eye"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                      ></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </label>
+                  <label title="map">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="map"
+                      aria-label="map"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <polygon
+                        points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"
+                      ></polygon>
+                      <line x1="8" y1="2" x2="8" y2="18"></line>
+                      <line x1="16" y1="6" x2="16" y2="22"></line>
+                    </svg>
+                  </label>
+                  <label title="home">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="home"
+                      aria-label="home"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                      ></path>
+                      <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                  </label>
+                  <label title="cloud">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="cloud"
+                      aria-label="cloud"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"
+                      ></path>
+                    </svg>
+                  </label>
+                  <label title="music">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="music"
+                      aria-label="music"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M9 18V5l12-2v13"></path>
+                      <circle cx="6" cy="18" r="3"></circle>
+                      <circle cx="18" cy="16" r="3"></circle>
+                    </svg>
+                  </label>
+                  <label title="book-open">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="book-open"
+                      aria-label="book-open"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                      <path
+                        d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"
+                      ></path>
+                    </svg>
+                  </label>
+                  <label title="search">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="search"
+                      aria-label="search"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                  </label>
+                  <label title="award">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="award"
+                      aria-label="award"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="8" r="7"></circle>
+                      <polyline
+                        points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"
+                      ></polyline>
+                    </svg>
+                  </label>
+                  <label title="feather">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="feather"
+                      aria-label="feather"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"
+                      ></path>
+                      <line x1="16" y1="8" x2="2" y2="22"></line>
+                      <line x1="17.5" y1="15" x2="9" y2="15"></line>
+                    </svg>
+                  </label>
+                  <label title="cpu">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="cpu"
+                      aria-label="cpu"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <rect
+                        x="4"
+                        y="4"
+                        width="16"
+                        height="16"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <rect x="9" y="9" width="6" height="6"></rect>
+                      <line x1="9" y1="1" x2="9" y2="4"></line>
+                      <line x1="15" y1="1" x2="15" y2="4"></line>
+                      <line x1="9" y1="20" x2="9" y2="23"></line>
+                      <line x1="15" y1="20" x2="15" y2="23"></line>
+                      <line x1="20" y1="9" x2="23" y2="9"></line>
+                      <line x1="20" y1="14" x2="23" y2="14"></line>
+                      <line x1="1" y1="9" x2="4" y2="9"></line>
+                      <line x1="1" y1="14" x2="4" y2="14"></line>
+                    </svg>
+                  </label>
+                  <label title="camera">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="camera"
+                      aria-label="camera"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"
+                      ></path>
+                      <circle cx="12" cy="13" r="4"></circle>
+                    </svg>
+                  </label>
+                  <label title="clock">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="clock"
+                      aria-label="clock"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </label>
+                  <label title="headphones">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="headphones"
+                      aria-label="headphones"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                      <path
+                        d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"
+                      ></path>
+                    </svg>
+                  </label>
+                  <label title="activity">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="activity"
+                      aria-label="activity"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <polyline
+                        points="22 12 18 12 15 21 9 3 6 12 2 12"
+                      ></polyline>
+                    </svg>
+                  </label>
+                  <label title="anchor">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="anchor"
+                      aria-label="anchor"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="5" r="3"></circle>
+                      <line x1="12" y1="22" x2="12" y2="8"></line>
+                      <path d="M5 12H2a10 10 0 0 0 20 0h-3"></path>
+                    </svg>
+                  </label>
+                  <label title="sun">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="sun"
+                      aria-label="sun"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="5"></circle>
+                      <line x1="12" y1="1" x2="12" y2="3"></line>
+                      <line x1="12" y1="21" x2="12" y2="23"></line>
+                      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                      <line x1="1" y1="12" x2="3" y2="12"></line>
+                      <line x1="21" y1="12" x2="23" y2="12"></line>
+                      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                  </label>
+                  <label title="target">
+                    <input
+                      type="radio"
+                      name="poster_icon"
+                      value="target"
+                      aria-label="target"
+                    />
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <circle cx="12" cy="12" r="6"></circle>
+                      <circle cx="12" cy="12" r="2"></circle>
+                    </svg>
+                  </label>
+                </div>
+              </fieldset>
+              <fieldset class="color">
+                <legend>Color</legend>
+                <div class="list-color">
+                  <input
+                    type="radio"
+                    name="color"
+                    value="peach"
+                    aria-label="Peach"
+                    checked
+                  />
+                  <input
+                    type="radio"
+                    name="color"
+                    value="ice-blue"
+                    aria-label="ice-blue"
+                  />
+                  <input
+                    type="radio"
+                    name="color"
+                    value="baby-blue"
+                    aria-label="baby-blue"
+                  />
+                  <input
+                    type="radio"
+                    name="color"
+                    value="mocha"
+                    aria-label="Mocha"
+                  />
+
+                  <input
+                    type="radio"
+                    name="color"
+                    value="ocean"
+                    aria-label="Ocean"
+                  />
+
+                  <input
+                    type="radio"
+                    name="color"
+                    value="pink-nude"
+                    aria-label="pink-nude"
+                  />
+
+                  <input
+                    type="radio"
+                    name="color"
+                    value="pastel-blue"
+                    aria-label="pastel-blue"
+                  />
+
+                  <input
+                    type="radio"
+                    name="color"
+                    value="choco"
+                    aria-label="Choco"
+                  />
+
+                  <input
+                    type="radio"
+                    name="color"
+                    value="beige"
+                    aria-label="beige"
+                  />
+
+                  <input
+                    type="radio"
+                    name="color"
+                    value="nude"
+                    aria-label="Nude"
+                  />
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="modal-footer">
+              <div>
+                <button class="cancel" type="reset">Cancel</button>
+                <button class="create-promo" type="submit">
+                  <img src="../../assets/save.svg" alt="save" />
+                  Add category
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-section">
+          <div class="footer-text">
+            <div class="navbar-logo">
+              <img src="../../assets/logo-header.svg" alt="" />
+              <h1>CinePop</h1>
+            </div>
+            <p>
+              Pick tonight's movie, choose your seat, and walk in <br />with a
+              ticket already in your pocket.
+            </p>
+          </div>
+          <div>
+            <ul class="explore">
+              <li><a href="">EXPLORE</a></li>
+              <li>
+                <a href="../detail-with-showtime/detail-with-showtime.html"
+                  >Now Showing</a
+                >
+              </li>
+              <li>
+                <a href="../all-movie/all-movie.html">Browse all movies</a>
+              </li>
+              <li>
+                <a href="../admin-dashboard/admin-dashboard.html"
+                  >Admin dashboard</a
+                >
+              </li>
+              <li><a href="">Bookings</a></li>
+              <li><a href="../user-profile/user-profile.html">Profile</a></li>
+            </ul>
+          </div>
+          <div>
+            <ul class="box-office">
+              <li><a href="">BOX OFFICE</a></li>
+              <li>
+                <a href="">Admin panel</a>
+              </li>
+              <li><a href="">Schedules</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="copyright">&copy;2026 CinePop.</div>
+      </footer>
+    </div>
+  </body>
+</html>
