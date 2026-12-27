@@ -70,10 +70,22 @@
 }
 
 .modal-body .movie,
-.modal-body .studio {
+.modal-body .studio,
+.modal-body .promo-code,
+.modal-body .discount-type,
+.modal-body .description,
+.modal-body .discount,
+.modal-body .max-discount,
+.modal-body .minimum,
+.modal-body .limit {
   margin: 0;
   padding: 0;
   border: none;
+}
+
+.modal-body .promo-code-desc {
+  width: 249px;
+  display: inline-block;
 }
 
 .modal-body legend {
@@ -96,6 +108,20 @@
   background-color: #e9e5dc;
   border: 1px solid #bebfb9;
   width: 220px;
+  padding: 0 14px;
+}
+
+.modal-body .discount-type option {
+  color: #2c3639;
+  font: 400 14.7px/19.5px "space";
+}
+
+.modal-body .description input {
+  border-radius: 10px;
+  height: 40px;
+  background-color: #e9e5dc;
+  border: 1px solid #bebfb9;
+  width: 485px;
   padding: 0 14px;
 }
 
@@ -123,7 +149,8 @@
 
 .modal-footer .cancel,
 .modal-footer .submit,
-.modal-footer .delete-showtime {
+.modal-footer .delete-showtime,
+.modal-footer .create-promo {
   font: 600 15px/16px "space-bold";
   padding: 10px;
   border-radius: 20px;
@@ -144,6 +171,13 @@
   background-color: #8a4b3c;
   border: unset;
   color: #e9e5dc;
+  cursor: pointer;
+}
+
+.modal-footer .create-promo {
+  background-color: #8a4b3c;
+  border: unset;
+  color: #222827;
   cursor: pointer;
 }
 
