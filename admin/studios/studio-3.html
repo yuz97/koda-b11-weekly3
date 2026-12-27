@@ -1,0 +1,1455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - studios</title>
+    <link rel="stylesheet" href="../../components/font.css" />
+    <link rel="stylesheet" href="../../components/admin/admin-navbar.css" />
+    <link rel="stylesheet" href="../../components/container-opacity.css" />
+    <link rel="stylesheet" href="../../components/admin/main-dashboard.css" />
+    <link rel="stylesheet" href="../../components/admin/all-movies.css" />
+    <link rel="stylesheet" href="../../components/admin/modal-showtime.css" />
+    <link rel="stylesheet" href="../../components/admin/studio-seat.css" />
+    <link rel="stylesheet" href="../../components/footer.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="navbar">
+          <div class="navbar-logo">
+            <img src="../../assets/logo-header.svg" alt="" />
+            <h1>CinePop</h1>
+          </div>
+          <div class="back-home">
+            <a href=""
+              ><img src="../../assets/icon-now-showing.svg" alt="" /> Now
+              Showing</a
+            >
+            <a href=""
+              ><img src="../../assets/search.svg" alt="" /> Search movies</a
+            >
+            <a href="" class="active"
+              ><img src="../../assets/layout.svg" alt="" /> Admin panel</a
+            >
+            <a href="" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info"
+                ><strong>Administrator</strong><small>ADMIN</small></span
+              >
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <main class="dashboard">
+        <aside>
+          <div class="brand"><small>box office</small><b>CinePop</b></div>
+          <div class="menu">
+            <a href=""
+              ><span
+                ><img src="../../assets/light-layout.svg" alt="layout" /></span
+              >Dashboard</a
+            >
+            <a href="">
+              <span>
+                <img src="../../assets/movie.svg" alt="movie" />
+              </span>
+              Movies
+              <small>50</small>
+            </a>
+            <a href=""
+              ><span><img src="../../assets/grid.svg" alt="categories" /></span
+              >Categories<small>10</small></a
+            >
+            <a href="" class="active"
+              ><span><img src="../../assets/dark-tv.svg" alt="studio" /></span
+              >Studios<small>2</small></a
+            >
+            <a href=""
+              ><span
+                ><img
+                  src="../../assets/light-calendar.svg"
+                  alt="schedules" /></span
+              >Schedules<small>42</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-percent.svg" alt="promo" /></span
+              >Promos<small>3</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-tag.svg" alt="booking" /></span
+              >Bookings<small>4</small></a
+            >
+            <a href=""
+              ><span
+                ><img src="../../assets/light-users.svg" alt="users" /></span
+              >Users<small>2</small></a
+            >
+          </div>
+          <p>
+            <img src="../../assets/light-shield.svg" alt="shield" /> Signed in
+            as admin
+          </p>
+        </aside>
+
+        <div class="content">
+          <header>
+            <div>
+              <h1>Studios</h1>
+              <p>
+                Set up screens and their seat layouts. Customers pick seats from
+                these maps.
+              </p>
+            </div>
+            <div class="actions">
+              <a href="" class="primary">
+                <img src="../../assets/plus.svg" alt="calendar" />
+                Add studio
+              </a>
+            </div>
+          </header>
+
+          <div class="all-movies">
+            <div>
+              <h2>All studios</h2>
+              <p>2 screens configured</p>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>studio</th>
+                  <th>capacity</th>
+                  <th>showtimes</th>
+                  <th>actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <b>Studio 1 - Popcorn Hall</b
+                    ><small>8 rows × 12 seats · aisle after seat 6</small>
+                  </td>
+                  <td><div class="capacity">96 seats</div></td>
+                  <td><div class="upcoming">22 upcoming</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <b>Studio 2 - Velvet Room</b
+                    ><small>6 rows × 10 seats · aisle after seat 5</small>
+                  </td>
+                  <td><div class="capacity">60 seats</div></td>
+                  <td><div class="upcoming">16 upcoming</div></td>
+                  <td>
+                    <div class="actions">
+                      <button class="edit">
+                        <img src="../../assets/edit-3.svg" alt="edit" /> edit
+                      </button>
+                      <button class="delete">
+                        <img src="../../assets/trash-2.svg" alt="delete" />
+                        delete
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+
+      <section class="add-showtime">
+        <div>
+          <div class="modal-head">
+            <div>
+              <img src="../../assets/big-tv.svg" alt="percent" /> Edit Studio
+            </div>
+            <button>&times;</button>
+          </div>
+          <hr />
+          <form action="" method="post">
+            <div class="modal-body">
+              <div>
+                <div class="studio-name">
+                  <label for="studio-name">Studio name</label>
+                  <input
+                    type="text"
+                    name="studio-name"
+                    id="studio-name"
+                    placeholder="Studio 2 - Velvet Room"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <fieldset class="rows">
+                  <legend>Rows</legend>
+                  <input type="number" placeholder="6" name="rows" />
+                </fieldset>
+
+                <fieldset class="seat-row">
+                  <legend>Seats per row</legend>
+                  <input type="number" placeholder="10" name="seats-row" />
+                </fieldset>
+
+                <fieldset class="aisle">
+                  <legend>Aisle after seat#</legend>
+                  <input type="number" placeholder="5" name="aisle" />
+                </fieldset>
+              </div>
+              <small class="no-aisle">0 = no aisle</small>
+
+              <div class="seat-layout-preview">Seat layout preview</div>
+              <div>
+                <svg
+                  width="501"
+                  height="257"
+                  viewBox="0 0 501 257"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                >
+                  <rect width="501" height="257" rx="14" fill="#C9C2B3" />
+                  <rect
+                    x="0.5"
+                    y="0.5"
+                    width="500"
+                    height="256"
+                    rx="13.5"
+                    stroke="#2C3639"
+                    stroke-opacity="0.28"
+                    stroke-dasharray="3 2"
+                  />
+                  <path
+                    d="M107.352 31.3301L109.502 23.4901H111.843L113.993 31.3301H112.605L112.134 29.5381H109.211L108.741 31.3301H107.352ZM109.525 28.3061H111.821L110.768 24.3301H110.577L109.525 28.3061Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke0_12_24647" fill="#A27B5C" />
+                  <mask id="stroke1_12_24647" fill="white">
+                    <use xlink:href="#stroke0_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 39H143.5C145.709 39 147.5 37.2091 147.5 35V22C147.5 18.134 144.366 15 140.5 15H130.5C126.634 15 123.5 18.134 123.5 22V35C123.5 37.2091 125.291 39 127.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke1_12_24647)"
+                  />
+                  <use xlink:href="#stroke2_12_24647" fill="#A27B5C" />
+                  <mask id="stroke3_12_24647" fill="white">
+                    <use xlink:href="#stroke2_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 39H171.5C173.709 39 175.5 37.2091 175.5 35V22C175.5 18.134 172.366 15 168.5 15H158.5C154.634 15 151.5 18.134 151.5 22V35C151.5 37.2091 153.291 39 155.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke3_12_24647)"
+                  />
+                  <use xlink:href="#stroke4_12_24647" fill="#A27B5C" />
+                  <mask id="stroke5_12_24647" fill="white">
+                    <use xlink:href="#stroke4_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 39H199.5C201.709 39 203.5 37.2091 203.5 35V22C203.5 18.134 200.366 15 196.5 15H186.5C182.634 15 179.5 18.134 179.5 22V35C179.5 37.2091 181.291 39 183.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke5_12_24647)"
+                  />
+                  <use xlink:href="#stroke6_12_24647" fill="#A27B5C" />
+                  <mask id="stroke7_12_24647" fill="white">
+                    <use xlink:href="#stroke6_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 39H227.5C229.709 39 231.5 37.2091 231.5 35V22C231.5 18.134 228.366 15 224.5 15H214.5C210.634 15 207.5 18.134 207.5 22V35C207.5 37.2091 209.291 39 211.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke7_12_24647)"
+                  />
+                  <use xlink:href="#stroke8_12_24647" fill="#A27B5C" />
+                  <mask id="stroke9_12_24647" fill="white">
+                    <use xlink:href="#stroke8_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 39H255.5C257.709 39 259.5 37.2091 259.5 35V22C259.5 18.134 256.366 15 252.5 15H242.5C238.634 15 235.5 18.134 235.5 22V35C235.5 37.2091 237.291 39 239.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke9_12_24647)"
+                  />
+                  <use xlink:href="#stroke10_12_24647" fill="#A27B5C" />
+                  <mask id="stroke11_12_24647" fill="white">
+                    <use xlink:href="#stroke10_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 39H283.5C285.709 39 287.5 37.2091 287.5 35V22C287.5 18.134 284.366 15 280.5 15H270.5C266.634 15 263.5 18.134 263.5 22V35C263.5 37.2091 265.291 39 267.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke11_12_24647)"
+                  />
+                  <use xlink:href="#stroke12_12_24647" fill="#A27B5C" />
+                  <mask id="stroke13_12_24647" fill="white">
+                    <use xlink:href="#stroke12_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 39H311.5C313.709 39 315.5 37.2091 315.5 35V22C315.5 18.134 312.366 15 308.5 15H298.5C294.634 15 291.5 18.134 291.5 22V35C291.5 37.2091 293.291 39 295.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke13_12_24647)"
+                  />
+                  <use xlink:href="#stroke14_12_24647" fill="#A27B5C" />
+                  <mask id="stroke15_12_24647" fill="white">
+                    <use xlink:href="#stroke14_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 39H339.5C341.709 39 343.5 37.2091 343.5 35V22C343.5 18.134 340.366 15 336.5 15H326.5C322.634 15 319.5 18.134 319.5 22V35C319.5 37.2091 321.291 39 323.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke15_12_24647)"
+                  />
+                  <use xlink:href="#stroke16_12_24647" fill="#A27B5C" />
+                  <mask id="stroke17_12_24647" fill="white">
+                    <use xlink:href="#stroke16_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 39H367.5C369.709 39 371.5 37.2091 371.5 35V22C371.5 18.134 368.366 15 364.5 15H354.5C350.634 15 347.5 18.134 347.5 22V35C347.5 37.2091 349.291 39 351.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke17_12_24647)"
+                  />
+                  <use xlink:href="#stroke18_12_24647" fill="#A27B5C" />
+                  <mask id="stroke19_12_24647" fill="white">
+                    <use xlink:href="#stroke18_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 39H395.5C397.709 39 399.5 37.2091 399.5 35V22C399.5 18.134 396.366 15 392.5 15H382.5C378.634 15 375.5 18.134 375.5 22V35C375.5 37.2091 377.291 39 379.5 39Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke19_12_24647)"
+                  />
+                  <path
+                    d="M107.479 60.3301V59.1429H108.532V53.6773H107.479V52.4901H111.489C111.959 52.4901 112.37 52.5722 112.721 52.7365C113.079 52.8933 113.355 53.121 113.55 53.4197C113.751 53.7109 113.852 54.0618 113.852 54.4725V54.5733C113.852 54.9317 113.785 55.2266 113.65 55.4581C113.516 55.6895 113.355 55.8687 113.169 55.9957C112.982 56.1226 112.803 56.2122 112.631 56.2645V56.4549C112.803 56.4997 112.986 56.5855 113.18 56.7125C113.382 56.8319 113.55 57.0111 113.684 57.2501C113.826 57.4815 113.897 57.7839 113.897 58.1573V58.2693C113.897 58.6949 113.792 59.0645 113.583 59.3781C113.382 59.6842 113.102 59.9194 112.743 60.0837C112.392 60.2479 111.985 60.3301 111.522 60.3301H107.479ZM109.876 59.1093H111.366C111.724 59.1093 112.008 59.0234 112.217 58.8517C112.433 58.6725 112.542 58.4223 112.542 58.1013V58.0005C112.542 57.6794 112.437 57.433 112.228 57.2613C112.019 57.0821 111.731 56.9925 111.366 56.9925H109.876V59.1093ZM109.876 55.7717H111.354C111.698 55.7717 111.974 55.6858 112.183 55.5141C112.4 55.3423 112.508 55.1034 112.508 54.7973V54.6853C112.508 54.3791 112.4 54.1402 112.183 53.9685C111.974 53.7967 111.698 53.7109 111.354 53.7109H109.876V55.7717Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke20_12_24647" fill="#A27B5C" />
+                  <mask id="stroke21_12_24647" fill="white">
+                    <use xlink:href="#stroke20_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 68H143.5C145.709 68 147.5 66.2091 147.5 64V51C147.5 47.134 144.366 44 140.5 44H130.5C126.634 44 123.5 47.134 123.5 51V64C123.5 66.2091 125.291 68 127.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke21_12_24647)"
+                  />
+                  <use xlink:href="#stroke22_12_24647" fill="#A27B5C" />
+                  <mask id="stroke23_12_24647" fill="white">
+                    <use xlink:href="#stroke22_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 68H171.5C173.709 68 175.5 66.2091 175.5 64V51C175.5 47.134 172.366 44 168.5 44H158.5C154.634 44 151.5 47.134 151.5 51V64C151.5 66.2091 153.291 68 155.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke23_12_24647)"
+                  />
+                  <use xlink:href="#stroke24_12_24647" fill="#A27B5C" />
+                  <mask id="stroke25_12_24647" fill="white">
+                    <use xlink:href="#stroke24_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 68H199.5C201.709 68 203.5 66.2091 203.5 64V51C203.5 47.134 200.366 44 196.5 44H186.5C182.634 44 179.5 47.134 179.5 51V64C179.5 66.2091 181.291 68 183.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke25_12_24647)"
+                  />
+                  <use xlink:href="#stroke26_12_24647" fill="#A27B5C" />
+                  <mask id="stroke27_12_24647" fill="white">
+                    <use xlink:href="#stroke26_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 68H227.5C229.709 68 231.5 66.2091 231.5 64V51C231.5 47.134 228.366 44 224.5 44H214.5C210.634 44 207.5 47.134 207.5 51V64C207.5 66.2091 209.291 68 211.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke27_12_24647)"
+                  />
+                  <use xlink:href="#stroke28_12_24647" fill="#A27B5C" />
+                  <mask id="stroke29_12_24647" fill="white">
+                    <use xlink:href="#stroke28_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 68H255.5C257.709 68 259.5 66.2091 259.5 64V51C259.5 47.134 256.366 44 252.5 44H242.5C238.634 44 235.5 47.134 235.5 51V64C235.5 66.2091 237.291 68 239.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke29_12_24647)"
+                  />
+                  <use xlink:href="#stroke30_12_24647" fill="#A27B5C" />
+                  <mask id="stroke31_12_24647" fill="white">
+                    <use xlink:href="#stroke30_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 68H283.5C285.709 68 287.5 66.2091 287.5 64V51C287.5 47.134 284.366 44 280.5 44H270.5C266.634 44 263.5 47.134 263.5 51V64C263.5 66.2091 265.291 68 267.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke31_12_24647)"
+                  />
+                  <use xlink:href="#stroke32_12_24647" fill="#A27B5C" />
+                  <mask id="stroke33_12_24647" fill="white">
+                    <use xlink:href="#stroke32_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 68H311.5C313.709 68 315.5 66.2091 315.5 64V51C315.5 47.134 312.366 44 308.5 44H298.5C294.634 44 291.5 47.134 291.5 51V64C291.5 66.2091 293.291 68 295.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke33_12_24647)"
+                  />
+                  <use xlink:href="#stroke34_12_24647" fill="#A27B5C" />
+                  <mask id="stroke35_12_24647" fill="white">
+                    <use xlink:href="#stroke34_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 68H339.5C341.709 68 343.5 66.2091 343.5 64V51C343.5 47.134 340.366 44 336.5 44H326.5C322.634 44 319.5 47.134 319.5 51V64C319.5 66.2091 321.291 68 323.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke35_12_24647)"
+                  />
+                  <use xlink:href="#stroke36_12_24647" fill="#A27B5C" />
+                  <mask id="stroke37_12_24647" fill="white">
+                    <use xlink:href="#stroke36_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 68H367.5C369.709 68 371.5 66.2091 371.5 64V51C371.5 47.134 368.366 44 364.5 44H354.5C350.634 44 347.5 47.134 347.5 51V64C347.5 66.2091 349.291 68 351.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke37_12_24647)"
+                  />
+                  <use xlink:href="#stroke38_12_24647" fill="#A27B5C" />
+                  <mask id="stroke39_12_24647" fill="white">
+                    <use xlink:href="#stroke38_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 68H395.5C397.709 68 399.5 66.2091 399.5 64V51C399.5 47.134 396.366 44 392.5 44H382.5C378.634 44 375.5 47.134 375.5 51V64C375.5 66.2091 377.291 68 379.5 68Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke39_12_24647)"
+                  />
+                  <path
+                    d="M110.794 89.4869C109.839 89.4869 109.077 89.2181 108.51 88.6805C107.942 88.1354 107.658 87.3551 107.658 86.3397V84.4805C107.658 83.465 107.942 82.6885 108.51 82.1509C109.077 81.6058 109.839 81.3333 110.794 81.3333C111.75 81.3333 112.486 81.5946 113.001 82.1173C113.524 82.6399 113.785 83.3567 113.785 84.2677V84.3349H112.463V84.2341C112.463 83.7413 112.325 83.3381 112.049 83.0245C111.78 82.7034 111.362 82.5429 110.794 82.5429C110.242 82.5429 109.805 82.7146 109.484 83.0581C109.17 83.3941 109.014 83.8607 109.014 84.4581V86.3621C109.014 86.9519 109.17 87.4186 109.484 87.7621C109.805 88.1055 110.242 88.2773 110.794 88.2773C111.362 88.2773 111.78 88.1205 112.049 87.8069C112.325 87.4858 112.463 87.0789 112.463 86.5861V86.3957H113.785V86.5525C113.785 87.4634 113.524 88.1802 113.001 88.7029C112.486 89.2255 111.75 89.4869 110.794 89.4869Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke40_12_24647" fill="#A27B5C" />
+                  <mask id="stroke41_12_24647" fill="white">
+                    <use xlink:href="#stroke40_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 97H143.5C145.709 97 147.5 95.2091 147.5 93V80C147.5 76.134 144.366 73 140.5 73H130.5C126.634 73 123.5 76.134 123.5 80V93C123.5 95.2091 125.291 97 127.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke41_12_24647)"
+                  />
+                  <use xlink:href="#stroke42_12_24647" fill="#A27B5C" />
+                  <mask id="stroke43_12_24647" fill="white">
+                    <use xlink:href="#stroke42_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 97H171.5C173.709 97 175.5 95.2091 175.5 93V80C175.5 76.134 172.366 73 168.5 73H158.5C154.634 73 151.5 76.134 151.5 80V93C151.5 95.2091 153.291 97 155.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke43_12_24647)"
+                  />
+                  <use xlink:href="#stroke44_12_24647" fill="#A27B5C" />
+                  <mask id="stroke45_12_24647" fill="white">
+                    <use xlink:href="#stroke44_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 97H199.5C201.709 97 203.5 95.2091 203.5 93V80C203.5 76.134 200.366 73 196.5 73H186.5C182.634 73 179.5 76.134 179.5 80V93C179.5 95.2091 181.291 97 183.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke45_12_24647)"
+                  />
+                  <use xlink:href="#stroke46_12_24647" fill="#A27B5C" />
+                  <mask id="stroke47_12_24647" fill="white">
+                    <use xlink:href="#stroke46_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 97H227.5C229.709 97 231.5 95.2091 231.5 93V80C231.5 76.134 228.366 73 224.5 73H214.5C210.634 73 207.5 76.134 207.5 80V93C207.5 95.2091 209.291 97 211.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke47_12_24647)"
+                  />
+                  <use xlink:href="#stroke48_12_24647" fill="#A27B5C" />
+                  <mask id="stroke49_12_24647" fill="white">
+                    <use xlink:href="#stroke48_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 97H255.5C257.709 97 259.5 95.2091 259.5 93V80C259.5 76.134 256.366 73 252.5 73H242.5C238.634 73 235.5 76.134 235.5 80V93C235.5 95.2091 237.291 97 239.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke49_12_24647)"
+                  />
+                  <use xlink:href="#stroke50_12_24647" fill="#A27B5C" />
+                  <mask id="stroke51_12_24647" fill="white">
+                    <use xlink:href="#stroke50_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 97H283.5C285.709 97 287.5 95.2091 287.5 93V80C287.5 76.134 284.366 73 280.5 73H270.5C266.634 73 263.5 76.134 263.5 80V93C263.5 95.2091 265.291 97 267.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke51_12_24647)"
+                  />
+                  <use xlink:href="#stroke52_12_24647" fill="#A27B5C" />
+                  <mask id="stroke53_12_24647" fill="white">
+                    <use xlink:href="#stroke52_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 97H311.5C313.709 97 315.5 95.2091 315.5 93V80C315.5 76.134 312.366 73 308.5 73H298.5C294.634 73 291.5 76.134 291.5 80V93C291.5 95.2091 293.291 97 295.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke53_12_24647)"
+                  />
+                  <use xlink:href="#stroke54_12_24647" fill="#A27B5C" />
+                  <mask id="stroke55_12_24647" fill="white">
+                    <use xlink:href="#stroke54_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 97H339.5C341.709 97 343.5 95.2091 343.5 93V80C343.5 76.134 340.366 73 336.5 73H326.5C322.634 73 319.5 76.134 319.5 80V93C319.5 95.2091 321.291 97 323.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke55_12_24647)"
+                  />
+                  <use xlink:href="#stroke56_12_24647" fill="#A27B5C" />
+                  <mask id="stroke57_12_24647" fill="white">
+                    <use xlink:href="#stroke56_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 97H367.5C369.709 97 371.5 95.2091 371.5 93V80C371.5 76.134 368.366 73 364.5 73H354.5C350.634 73 347.5 76.134 347.5 80V93C347.5 95.2091 349.291 97 351.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke57_12_24647)"
+                  />
+                  <use xlink:href="#stroke58_12_24647" fill="#A27B5C" />
+                  <mask id="stroke59_12_24647" fill="white">
+                    <use xlink:href="#stroke58_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 97H395.5C397.709 97 399.5 95.2091 399.5 93V80C399.5 76.134 396.366 73 392.5 73H382.5C378.634 73 375.5 76.134 375.5 80V93C375.5 95.2091 377.291 97 379.5 97Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke59_12_24647)"
+                  />
+                  <path
+                    d="M107.479 118.33V117.143H108.532V111.677H107.479V110.49H110.671C111.716 110.49 112.515 110.755 113.068 111.285C113.62 111.815 113.897 112.611 113.897 113.671V115.149C113.897 116.21 113.62 117.005 113.068 117.535C112.515 118.065 111.716 118.33 110.671 118.33H107.479ZM109.876 117.109H110.682C111.317 117.109 111.787 116.945 112.093 116.616C112.399 116.288 112.553 115.814 112.553 115.194V113.637C112.553 113.003 112.399 112.525 112.093 112.204C111.787 111.875 111.317 111.711 110.682 111.711H109.876V117.109Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke60_12_24647" fill="#A27B5C" />
+                  <mask id="stroke61_12_24647" fill="white">
+                    <use xlink:href="#stroke60_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 126H143.5C145.709 126 147.5 124.209 147.5 122V109C147.5 105.134 144.366 102 140.5 102H130.5C126.634 102 123.5 105.134 123.5 109V122C123.5 124.209 125.291 126 127.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke61_12_24647)"
+                  />
+                  <use xlink:href="#stroke62_12_24647" fill="#A27B5C" />
+                  <mask id="stroke63_12_24647" fill="white">
+                    <use xlink:href="#stroke62_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 126H171.5C173.709 126 175.5 124.209 175.5 122V109C175.5 105.134 172.366 102 168.5 102H158.5C154.634 102 151.5 105.134 151.5 109V122C151.5 124.209 153.291 126 155.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke63_12_24647)"
+                  />
+                  <use xlink:href="#stroke64_12_24647" fill="#A27B5C" />
+                  <mask id="stroke65_12_24647" fill="white">
+                    <use xlink:href="#stroke64_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 126H199.5C201.709 126 203.5 124.209 203.5 122V109C203.5 105.134 200.366 102 196.5 102H186.5C182.634 102 179.5 105.134 179.5 109V122C179.5 124.209 181.291 126 183.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke65_12_24647)"
+                  />
+                  <use xlink:href="#stroke66_12_24647" fill="#A27B5C" />
+                  <mask id="stroke67_12_24647" fill="white">
+                    <use xlink:href="#stroke66_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 126H227.5C229.709 126 231.5 124.209 231.5 122V109C231.5 105.134 228.366 102 224.5 102H214.5C210.634 102 207.5 105.134 207.5 109V122C207.5 124.209 209.291 126 211.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke67_12_24647)"
+                  />
+                  <use xlink:href="#stroke68_12_24647" fill="#A27B5C" />
+                  <mask id="stroke69_12_24647" fill="white">
+                    <use xlink:href="#stroke68_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 126H255.5C257.709 126 259.5 124.209 259.5 122V109C259.5 105.134 256.366 102 252.5 102H242.5C238.634 102 235.5 105.134 235.5 109V122C235.5 124.209 237.291 126 239.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke69_12_24647)"
+                  />
+                  <use xlink:href="#stroke70_12_24647" fill="#A27B5C" />
+                  <mask id="stroke71_12_24647" fill="white">
+                    <use xlink:href="#stroke70_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 126H283.5C285.709 126 287.5 124.209 287.5 122V109C287.5 105.134 284.366 102 280.5 102H270.5C266.634 102 263.5 105.134 263.5 109V122C263.5 124.209 265.291 126 267.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke71_12_24647)"
+                  />
+                  <use xlink:href="#stroke72_12_24647" fill="#A27B5C" />
+                  <mask id="stroke73_12_24647" fill="white">
+                    <use xlink:href="#stroke72_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 126H311.5C313.709 126 315.5 124.209 315.5 122V109C315.5 105.134 312.366 102 308.5 102H298.5C294.634 102 291.5 105.134 291.5 109V122C291.5 124.209 293.291 126 295.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke73_12_24647)"
+                  />
+                  <use xlink:href="#stroke74_12_24647" fill="#A27B5C" />
+                  <mask id="stroke75_12_24647" fill="white">
+                    <use xlink:href="#stroke74_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 126H339.5C341.709 126 343.5 124.209 343.5 122V109C343.5 105.134 340.366 102 336.5 102H326.5C322.634 102 319.5 105.134 319.5 109V122C319.5 124.209 321.291 126 323.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke75_12_24647)"
+                  />
+                  <use xlink:href="#stroke76_12_24647" fill="#A27B5C" />
+                  <mask id="stroke77_12_24647" fill="white">
+                    <use xlink:href="#stroke76_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 126H367.5C369.709 126 371.5 124.209 371.5 122V109C371.5 105.134 368.366 102 364.5 102H354.5C350.634 102 347.5 105.134 347.5 109V122C347.5 124.209 349.291 126 351.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke77_12_24647)"
+                  />
+                  <use xlink:href="#stroke78_12_24647" fill="#A27B5C" />
+                  <mask id="stroke79_12_24647" fill="white">
+                    <use xlink:href="#stroke78_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 126H395.5C397.709 126 399.5 124.209 399.5 122V109C399.5 105.134 396.366 102 392.5 102H382.5C378.634 102 375.5 105.134 375.5 109V122C375.5 124.209 377.291 126 379.5 126Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke79_12_24647)"
+                  />
+                  <path
+                    d="M108.321 147.33V139.49H113.316V140.711H109.676V142.772H113.003V143.992H109.676V146.109H113.372V147.33H108.321Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke80_12_24647" fill="#A27B5C" />
+                  <mask id="stroke81_12_24647" fill="white">
+                    <use xlink:href="#stroke80_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 155H143.5C145.709 155 147.5 153.209 147.5 151V138C147.5 134.134 144.366 131 140.5 131H130.5C126.634 131 123.5 134.134 123.5 138V151C123.5 153.209 125.291 155 127.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke81_12_24647)"
+                  />
+                  <use xlink:href="#stroke82_12_24647" fill="#A27B5C" />
+                  <mask id="stroke83_12_24647" fill="white">
+                    <use xlink:href="#stroke82_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 155H171.5C173.709 155 175.5 153.209 175.5 151V138C175.5 134.134 172.366 131 168.5 131H158.5C154.634 131 151.5 134.134 151.5 138V151C151.5 153.209 153.291 155 155.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke83_12_24647)"
+                  />
+                  <use xlink:href="#stroke84_12_24647" fill="#A27B5C" />
+                  <mask id="stroke85_12_24647" fill="white">
+                    <use xlink:href="#stroke84_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 155H199.5C201.709 155 203.5 153.209 203.5 151V138C203.5 134.134 200.366 131 196.5 131H186.5C182.634 131 179.5 134.134 179.5 138V151C179.5 153.209 181.291 155 183.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke85_12_24647)"
+                  />
+                  <use xlink:href="#stroke86_12_24647" fill="#A27B5C" />
+                  <mask id="stroke87_12_24647" fill="white">
+                    <use xlink:href="#stroke86_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 155H227.5C229.709 155 231.5 153.209 231.5 151V138C231.5 134.134 228.366 131 224.5 131H214.5C210.634 131 207.5 134.134 207.5 138V151C207.5 153.209 209.291 155 211.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke87_12_24647)"
+                  />
+                  <use xlink:href="#stroke88_12_24647" fill="#A27B5C" />
+                  <mask id="stroke89_12_24647" fill="white">
+                    <use xlink:href="#stroke88_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 155H255.5C257.709 155 259.5 153.209 259.5 151V138C259.5 134.134 256.366 131 252.5 131H242.5C238.634 131 235.5 134.134 235.5 138V151C235.5 153.209 237.291 155 239.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke89_12_24647)"
+                  />
+                  <use xlink:href="#stroke90_12_24647" fill="#A27B5C" />
+                  <mask id="stroke91_12_24647" fill="white">
+                    <use xlink:href="#stroke90_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 155H283.5C285.709 155 287.5 153.209 287.5 151V138C287.5 134.134 284.366 131 280.5 131H270.5C266.634 131 263.5 134.134 263.5 138V151C263.5 153.209 265.291 155 267.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke91_12_24647)"
+                  />
+                  <use xlink:href="#stroke92_12_24647" fill="#A27B5C" />
+                  <mask id="stroke93_12_24647" fill="white">
+                    <use xlink:href="#stroke92_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 155H311.5C313.709 155 315.5 153.209 315.5 151V138C315.5 134.134 312.366 131 308.5 131H298.5C294.634 131 291.5 134.134 291.5 138V151C291.5 153.209 293.291 155 295.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke93_12_24647)"
+                  />
+                  <use xlink:href="#stroke94_12_24647" fill="#A27B5C" />
+                  <mask id="stroke95_12_24647" fill="white">
+                    <use xlink:href="#stroke94_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 155H339.5C341.709 155 343.5 153.209 343.5 151V138C343.5 134.134 340.366 131 336.5 131H326.5C322.634 131 319.5 134.134 319.5 138V151C319.5 153.209 321.291 155 323.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke95_12_24647)"
+                  />
+                  <use xlink:href="#stroke96_12_24647" fill="#A27B5C" />
+                  <mask id="stroke97_12_24647" fill="white">
+                    <use xlink:href="#stroke96_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 155H367.5C369.709 155 371.5 153.209 371.5 151V138C371.5 134.134 368.366 131 364.5 131H354.5C350.634 131 347.5 134.134 347.5 138V151C347.5 153.209 349.291 155 351.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke97_12_24647)"
+                  />
+                  <use xlink:href="#stroke98_12_24647" fill="#A27B5C" />
+                  <mask id="stroke99_12_24647" fill="white">
+                    <use xlink:href="#stroke98_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 155H395.5C397.709 155 399.5 153.209 399.5 151V138C399.5 134.134 396.366 131 392.5 131H382.5C378.634 131 375.5 134.134 375.5 138V151C375.5 153.209 377.291 155 379.5 155Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke99_12_24647)"
+                  />
+                  <path
+                    d="M108.429 176.33V168.49H113.312V169.711H109.784V171.783H113.032V173.015H109.784V176.33H108.429Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke100_12_24647" fill="#A27B5C" />
+                  <mask id="stroke101_12_24647" fill="white">
+                    <use xlink:href="#stroke100_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 184H143.5C145.709 184 147.5 182.209 147.5 180V167C147.5 163.134 144.366 160 140.5 160H130.5C126.634 160 123.5 163.134 123.5 167V180C123.5 182.209 125.291 184 127.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke101_12_24647)"
+                  />
+                  <use xlink:href="#stroke102_12_24647" fill="#A27B5C" />
+                  <mask id="stroke103_12_24647" fill="white">
+                    <use xlink:href="#stroke102_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 184H171.5C173.709 184 175.5 182.209 175.5 180V167C175.5 163.134 172.366 160 168.5 160H158.5C154.634 160 151.5 163.134 151.5 167V180C151.5 182.209 153.291 184 155.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke103_12_24647)"
+                  />
+                  <use xlink:href="#stroke104_12_24647" fill="#A27B5C" />
+                  <mask id="stroke105_12_24647" fill="white">
+                    <use xlink:href="#stroke104_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 184H199.5C201.709 184 203.5 182.209 203.5 180V167C203.5 163.134 200.366 160 196.5 160H186.5C182.634 160 179.5 163.134 179.5 167V180C179.5 182.209 181.291 184 183.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke105_12_24647)"
+                  />
+                  <use xlink:href="#stroke106_12_24647" fill="#A27B5C" />
+                  <mask id="stroke107_12_24647" fill="white">
+                    <use xlink:href="#stroke106_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 184H227.5C229.709 184 231.5 182.209 231.5 180V167C231.5 163.134 228.366 160 224.5 160H214.5C210.634 160 207.5 163.134 207.5 167V180C207.5 182.209 209.291 184 211.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke107_12_24647)"
+                  />
+                  <use xlink:href="#stroke108_12_24647" fill="#A27B5C" />
+                  <mask id="stroke109_12_24647" fill="white">
+                    <use xlink:href="#stroke108_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 184H255.5C257.709 184 259.5 182.209 259.5 180V167C259.5 163.134 256.366 160 252.5 160H242.5C238.634 160 235.5 163.134 235.5 167V180C235.5 182.209 237.291 184 239.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke109_12_24647)"
+                  />
+                  <use xlink:href="#stroke110_12_24647" fill="#A27B5C" />
+                  <mask id="stroke111_12_24647" fill="white">
+                    <use xlink:href="#stroke110_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 184H283.5C285.709 184 287.5 182.209 287.5 180V167C287.5 163.134 284.366 160 280.5 160H270.5C266.634 160 263.5 163.134 263.5 167V180C263.5 182.209 265.291 184 267.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke111_12_24647)"
+                  />
+                  <use xlink:href="#stroke112_12_24647" fill="#A27B5C" />
+                  <mask id="stroke113_12_24647" fill="white">
+                    <use xlink:href="#stroke112_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 184H311.5C313.709 184 315.5 182.209 315.5 180V167C315.5 163.134 312.366 160 308.5 160H298.5C294.634 160 291.5 163.134 291.5 167V180C291.5 182.209 293.291 184 295.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke113_12_24647)"
+                  />
+                  <use xlink:href="#stroke114_12_24647" fill="#A27B5C" />
+                  <mask id="stroke115_12_24647" fill="white">
+                    <use xlink:href="#stroke114_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 184H339.5C341.709 184 343.5 182.209 343.5 180V167C343.5 163.134 340.366 160 336.5 160H326.5C322.634 160 319.5 163.134 319.5 167V180C319.5 182.209 321.291 184 323.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke115_12_24647)"
+                  />
+                  <use xlink:href="#stroke116_12_24647" fill="#A27B5C" />
+                  <mask id="stroke117_12_24647" fill="white">
+                    <use xlink:href="#stroke116_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 184H367.5C369.709 184 371.5 182.209 371.5 180V167C371.5 163.134 368.366 160 364.5 160H354.5C350.634 160 347.5 163.134 347.5 167V180C347.5 182.209 349.291 184 351.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke117_12_24647)"
+                  />
+                  <use xlink:href="#stroke118_12_24647" fill="#A27B5C" />
+                  <mask id="stroke119_12_24647" fill="white">
+                    <use xlink:href="#stroke118_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 184H395.5C397.709 184 399.5 182.209 399.5 180V167C399.5 163.134 396.366 160 392.5 160H382.5C378.634 160 375.5 163.134 375.5 167V180C375.5 182.209 377.291 184 379.5 184Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke119_12_24647)"
+                  />
+                  <path
+                    d="M110.472 205.487C109.92 205.487 109.423 205.367 108.983 205.128C108.55 204.882 108.202 204.527 107.941 204.064C107.687 203.594 107.56 203.019 107.56 202.34V200.48C107.56 199.465 107.844 198.688 108.411 198.151C108.979 197.606 109.741 197.333 110.696 197.333C111.652 197.333 112.387 197.591 112.903 198.106C113.418 198.614 113.675 199.301 113.675 200.167V200.212H112.354V200.122C112.354 199.823 112.294 199.555 112.175 199.316C112.055 199.077 111.872 198.89 111.626 198.756C111.379 198.614 111.07 198.543 110.696 198.543C110.144 198.543 109.707 198.715 109.386 199.058C109.072 199.394 108.915 199.861 108.915 200.458V202.362C108.915 202.952 109.072 203.422 109.386 203.773C109.707 204.124 110.151 204.3 110.719 204.3C111.286 204.3 111.701 204.147 111.962 203.84C112.223 203.534 112.354 203.142 112.354 202.664V202.53H110.371V201.388H113.675V205.33H112.443V204.557H112.253C112.193 204.692 112.1 204.834 111.973 204.983C111.846 205.125 111.663 205.244 111.424 205.341C111.193 205.438 110.875 205.487 110.472 205.487Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke120_12_24647" fill="#A27B5C" />
+                  <mask id="stroke121_12_24647" fill="white">
+                    <use xlink:href="#stroke120_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 213H143.5C145.709 213 147.5 211.209 147.5 209V196C147.5 192.134 144.366 189 140.5 189H130.5C126.634 189 123.5 192.134 123.5 196V209C123.5 211.209 125.291 213 127.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke121_12_24647)"
+                  />
+                  <use xlink:href="#stroke122_12_24647" fill="#A27B5C" />
+                  <mask id="stroke123_12_24647" fill="white">
+                    <use xlink:href="#stroke122_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 213H171.5C173.709 213 175.5 211.209 175.5 209V196C175.5 192.134 172.366 189 168.5 189H158.5C154.634 189 151.5 192.134 151.5 196V209C151.5 211.209 153.291 213 155.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke123_12_24647)"
+                  />
+                  <use xlink:href="#stroke124_12_24647" fill="#A27B5C" />
+                  <mask id="stroke125_12_24647" fill="white">
+                    <use xlink:href="#stroke124_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 213H199.5C201.709 213 203.5 211.209 203.5 209V196C203.5 192.134 200.366 189 196.5 189H186.5C182.634 189 179.5 192.134 179.5 196V209C179.5 211.209 181.291 213 183.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke125_12_24647)"
+                  />
+                  <use xlink:href="#stroke126_12_24647" fill="#A27B5C" />
+                  <mask id="stroke127_12_24647" fill="white">
+                    <use xlink:href="#stroke126_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 213H227.5C229.709 213 231.5 211.209 231.5 209V196C231.5 192.134 228.366 189 224.5 189H214.5C210.634 189 207.5 192.134 207.5 196V209C207.5 211.209 209.291 213 211.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke127_12_24647)"
+                  />
+                  <use xlink:href="#stroke128_12_24647" fill="#A27B5C" />
+                  <mask id="stroke129_12_24647" fill="white">
+                    <use xlink:href="#stroke128_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 213H255.5C257.709 213 259.5 211.209 259.5 209V196C259.5 192.134 256.366 189 252.5 189H242.5C238.634 189 235.5 192.134 235.5 196V209C235.5 211.209 237.291 213 239.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke129_12_24647)"
+                  />
+                  <use xlink:href="#stroke130_12_24647" fill="#A27B5C" />
+                  <mask id="stroke131_12_24647" fill="white">
+                    <use xlink:href="#stroke130_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 213H283.5C285.709 213 287.5 211.209 287.5 209V196C287.5 192.134 284.366 189 280.5 189H270.5C266.634 189 263.5 192.134 263.5 196V209C263.5 211.209 265.291 213 267.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke131_12_24647)"
+                  />
+                  <use xlink:href="#stroke132_12_24647" fill="#A27B5C" />
+                  <mask id="stroke133_12_24647" fill="white">
+                    <use xlink:href="#stroke132_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 213H311.5C313.709 213 315.5 211.209 315.5 209V196C315.5 192.134 312.366 189 308.5 189H298.5C294.634 189 291.5 192.134 291.5 196V209C291.5 211.209 293.291 213 295.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke133_12_24647)"
+                  />
+                  <use xlink:href="#stroke134_12_24647" fill="#A27B5C" />
+                  <mask id="stroke135_12_24647" fill="white">
+                    <use xlink:href="#stroke134_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 213H339.5C341.709 213 343.5 211.209 343.5 209V196C343.5 192.134 340.366 189 336.5 189H326.5C322.634 189 319.5 192.134 319.5 196V209C319.5 211.209 321.291 213 323.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke135_12_24647)"
+                  />
+                  <use xlink:href="#stroke136_12_24647" fill="#A27B5C" />
+                  <mask id="stroke137_12_24647" fill="white">
+                    <use xlink:href="#stroke136_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 213H367.5C369.709 213 371.5 211.209 371.5 209V196C371.5 192.134 368.366 189 364.5 189H354.5C350.634 189 347.5 192.134 347.5 196V209C347.5 211.209 349.291 213 351.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke137_12_24647)"
+                  />
+                  <use xlink:href="#stroke138_12_24647" fill="#A27B5C" />
+                  <mask id="stroke139_12_24647" fill="white">
+                    <use xlink:href="#stroke138_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 213H395.5C397.709 213 399.5 211.209 399.5 209V196C399.5 192.134 396.366 189 392.5 189H382.5C378.634 189 375.5 192.134 375.5 196V209C375.5 211.209 377.291 213 379.5 213Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke139_12_24647)"
+                  />
+                  <path
+                    d="M107.788 234.33V226.49H109.143V229.783H112.235V226.49H113.59V234.33H112.235V231.015H109.143V234.33H107.788Z"
+                    fill="#4E5B5B"
+                  />
+                  <use xlink:href="#stroke140_12_24647" fill="#A27B5C" />
+                  <mask id="stroke141_12_24647" fill="white">
+                    <use xlink:href="#stroke140_12_24647" />
+                  </mask>
+                  <path
+                    d="M127.5 242H143.5C145.709 242 147.5 240.209 147.5 238V225C147.5 221.134 144.366 218 140.5 218H130.5C126.634 218 123.5 221.134 123.5 225V238C123.5 240.209 125.291 242 127.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke141_12_24647)"
+                  />
+                  <use xlink:href="#stroke142_12_24647" fill="#A27B5C" />
+                  <mask id="stroke143_12_24647" fill="white">
+                    <use xlink:href="#stroke142_12_24647" />
+                  </mask>
+                  <path
+                    d="M155.5 242H171.5C173.709 242 175.5 240.209 175.5 238V225C175.5 221.134 172.366 218 168.5 218H158.5C154.634 218 151.5 221.134 151.5 225V238C151.5 240.209 153.291 242 155.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke143_12_24647)"
+                  />
+                  <use xlink:href="#stroke144_12_24647" fill="#A27B5C" />
+                  <mask id="stroke145_12_24647" fill="white">
+                    <use xlink:href="#stroke144_12_24647" />
+                  </mask>
+                  <path
+                    d="M183.5 242H199.5C201.709 242 203.5 240.209 203.5 238V225C203.5 221.134 200.366 218 196.5 218H186.5C182.634 218 179.5 221.134 179.5 225V238C179.5 240.209 181.291 242 183.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke145_12_24647)"
+                  />
+                  <use xlink:href="#stroke146_12_24647" fill="#A27B5C" />
+                  <mask id="stroke147_12_24647" fill="white">
+                    <use xlink:href="#stroke146_12_24647" />
+                  </mask>
+                  <path
+                    d="M211.5 242H227.5C229.709 242 231.5 240.209 231.5 238V225C231.5 221.134 228.366 218 224.5 218H214.5C210.634 218 207.5 221.134 207.5 225V238C207.5 240.209 209.291 242 211.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke147_12_24647)"
+                  />
+                  <use xlink:href="#stroke148_12_24647" fill="#A27B5C" />
+                  <mask id="stroke149_12_24647" fill="white">
+                    <use xlink:href="#stroke148_12_24647" />
+                  </mask>
+                  <path
+                    d="M239.5 242H255.5C257.709 242 259.5 240.209 259.5 238V225C259.5 221.134 256.366 218 252.5 218H242.5C238.634 218 235.5 221.134 235.5 225V238C235.5 240.209 237.291 242 239.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke149_12_24647)"
+                  />
+                  <use xlink:href="#stroke150_12_24647" fill="#A27B5C" />
+                  <mask id="stroke151_12_24647" fill="white">
+                    <use xlink:href="#stroke150_12_24647" />
+                  </mask>
+                  <path
+                    d="M267.5 242H283.5C285.709 242 287.5 240.209 287.5 238V225C287.5 221.134 284.366 218 280.5 218H270.5C266.634 218 263.5 221.134 263.5 225V238C263.5 240.209 265.291 242 267.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke151_12_24647)"
+                  />
+                  <use xlink:href="#stroke152_12_24647" fill="#A27B5C" />
+                  <mask id="stroke153_12_24647" fill="white">
+                    <use xlink:href="#stroke152_12_24647" />
+                  </mask>
+                  <path
+                    d="M295.5 242H311.5C313.709 242 315.5 240.209 315.5 238V225C315.5 221.134 312.366 218 308.5 218H298.5C294.634 218 291.5 221.134 291.5 225V238C291.5 240.209 293.291 242 295.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke153_12_24647)"
+                  />
+                  <use xlink:href="#stroke154_12_24647" fill="#A27B5C" />
+                  <mask id="stroke155_12_24647" fill="white">
+                    <use xlink:href="#stroke154_12_24647" />
+                  </mask>
+                  <path
+                    d="M323.5 242H339.5C341.709 242 343.5 240.209 343.5 238V225C343.5 221.134 340.366 218 336.5 218H326.5C322.634 218 319.5 221.134 319.5 225V238C319.5 240.209 321.291 242 323.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke155_12_24647)"
+                  />
+                  <use xlink:href="#stroke156_12_24647" fill="#A27B5C" />
+                  <mask id="stroke157_12_24647" fill="white">
+                    <use xlink:href="#stroke156_12_24647" />
+                  </mask>
+                  <path
+                    d="M351.5 242H367.5C369.709 242 371.5 240.209 371.5 238V225C371.5 221.134 368.366 218 364.5 218H354.5C350.634 218 347.5 221.134 347.5 225V238C347.5 240.209 349.291 242 351.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke157_12_24647)"
+                  />
+                  <use xlink:href="#stroke158_12_24647" fill="#A27B5C" />
+                  <mask id="stroke159_12_24647" fill="white">
+                    <use xlink:href="#stroke158_12_24647" />
+                  </mask>
+                  <path
+                    d="M379.5 242H395.5C397.709 242 399.5 240.209 399.5 238V225C399.5 221.134 396.366 218 392.5 218H382.5C378.634 218 375.5 221.134 375.5 225V238C375.5 240.209 377.291 242 379.5 242Z"
+                    stroke-width="2"
+                    stroke="#6F523A"
+                    mask="url(#stroke159_12_24647)"
+                  />
+                  <defs>
+                    <path
+                      id="stroke0_12_24647"
+                      d="M123.5 22C123.5 18.134 126.634 15 130.5 15H140.5C144.366 15 147.5 18.134 147.5 22V35C147.5 37.2091 145.709 39 143.5 39H127.5C125.291 39 123.5 37.2091 123.5 35V22Z"
+                    />
+                    <path
+                      id="stroke2_12_24647"
+                      d="M151.5 22C151.5 18.134 154.634 15 158.5 15H168.5C172.366 15 175.5 18.134 175.5 22V35C175.5 37.2091 173.709 39 171.5 39H155.5C153.291 39 151.5 37.2091 151.5 35V22Z"
+                    />
+                    <path
+                      id="stroke4_12_24647"
+                      d="M179.5 22C179.5 18.134 182.634 15 186.5 15H196.5C200.366 15 203.5 18.134 203.5 22V35C203.5 37.2091 201.709 39 199.5 39H183.5C181.291 39 179.5 37.2091 179.5 35V22Z"
+                    />
+                    <path
+                      id="stroke6_12_24647"
+                      d="M207.5 22C207.5 18.134 210.634 15 214.5 15H224.5C228.366 15 231.5 18.134 231.5 22V35C231.5 37.2091 229.709 39 227.5 39H211.5C209.291 39 207.5 37.2091 207.5 35V22Z"
+                    />
+                    <path
+                      id="stroke8_12_24647"
+                      d="M235.5 22C235.5 18.134 238.634 15 242.5 15H252.5C256.366 15 259.5 18.134 259.5 22V35C259.5 37.2091 257.709 39 255.5 39H239.5C237.291 39 235.5 37.2091 235.5 35V22Z"
+                    />
+                    <path
+                      id="stroke10_12_24647"
+                      d="M263.5 22C263.5 18.134 266.634 15 270.5 15H280.5C284.366 15 287.5 18.134 287.5 22V35C287.5 37.2091 285.709 39 283.5 39H267.5C265.291 39 263.5 37.2091 263.5 35V22Z"
+                    />
+                    <path
+                      id="stroke12_12_24647"
+                      d="M291.5 22C291.5 18.134 294.634 15 298.5 15H308.5C312.366 15 315.5 18.134 315.5 22V35C315.5 37.2091 313.709 39 311.5 39H295.5C293.291 39 291.5 37.2091 291.5 35V22Z"
+                    />
+                    <path
+                      id="stroke14_12_24647"
+                      d="M319.5 22C319.5 18.134 322.634 15 326.5 15H336.5C340.366 15 343.5 18.134 343.5 22V35C343.5 37.2091 341.709 39 339.5 39H323.5C321.291 39 319.5 37.2091 319.5 35V22Z"
+                    />
+                    <path
+                      id="stroke16_12_24647"
+                      d="M347.5 22C347.5 18.134 350.634 15 354.5 15H364.5C368.366 15 371.5 18.134 371.5 22V35C371.5 37.2091 369.709 39 367.5 39H351.5C349.291 39 347.5 37.2091 347.5 35V22Z"
+                    />
+                    <path
+                      id="stroke18_12_24647"
+                      d="M375.5 22C375.5 18.134 378.634 15 382.5 15H392.5C396.366 15 399.5 18.134 399.5 22V35C399.5 37.2091 397.709 39 395.5 39H379.5C377.291 39 375.5 37.2091 375.5 35V22Z"
+                    />
+                    <path
+                      id="stroke20_12_24647"
+                      d="M123.5 51C123.5 47.134 126.634 44 130.5 44H140.5C144.366 44 147.5 47.134 147.5 51V64C147.5 66.2091 145.709 68 143.5 68H127.5C125.291 68 123.5 66.2091 123.5 64V51Z"
+                    />
+                    <path
+                      id="stroke22_12_24647"
+                      d="M151.5 51C151.5 47.134 154.634 44 158.5 44H168.5C172.366 44 175.5 47.134 175.5 51V64C175.5 66.2091 173.709 68 171.5 68H155.5C153.291 68 151.5 66.2091 151.5 64V51Z"
+                    />
+                    <path
+                      id="stroke24_12_24647"
+                      d="M179.5 51C179.5 47.134 182.634 44 186.5 44H196.5C200.366 44 203.5 47.134 203.5 51V64C203.5 66.2091 201.709 68 199.5 68H183.5C181.291 68 179.5 66.2091 179.5 64V51Z"
+                    />
+                    <path
+                      id="stroke26_12_24647"
+                      d="M207.5 51C207.5 47.134 210.634 44 214.5 44H224.5C228.366 44 231.5 47.134 231.5 51V64C231.5 66.2091 229.709 68 227.5 68H211.5C209.291 68 207.5 66.2091 207.5 64V51Z"
+                    />
+                    <path
+                      id="stroke28_12_24647"
+                      d="M235.5 51C235.5 47.134 238.634 44 242.5 44H252.5C256.366 44 259.5 47.134 259.5 51V64C259.5 66.2091 257.709 68 255.5 68H239.5C237.291 68 235.5 66.2091 235.5 64V51Z"
+                    />
+                    <path
+                      id="stroke30_12_24647"
+                      d="M263.5 51C263.5 47.134 266.634 44 270.5 44H280.5C284.366 44 287.5 47.134 287.5 51V64C287.5 66.2091 285.709 68 283.5 68H267.5C265.291 68 263.5 66.2091 263.5 64V51Z"
+                    />
+                    <path
+                      id="stroke32_12_24647"
+                      d="M291.5 51C291.5 47.134 294.634 44 298.5 44H308.5C312.366 44 315.5 47.134 315.5 51V64C315.5 66.2091 313.709 68 311.5 68H295.5C293.291 68 291.5 66.2091 291.5 64V51Z"
+                    />
+                    <path
+                      id="stroke34_12_24647"
+                      d="M319.5 51C319.5 47.134 322.634 44 326.5 44H336.5C340.366 44 343.5 47.134 343.5 51V64C343.5 66.2091 341.709 68 339.5 68H323.5C321.291 68 319.5 66.2091 319.5 64V51Z"
+                    />
+                    <path
+                      id="stroke36_12_24647"
+                      d="M347.5 51C347.5 47.134 350.634 44 354.5 44H364.5C368.366 44 371.5 47.134 371.5 51V64C371.5 66.2091 369.709 68 367.5 68H351.5C349.291 68 347.5 66.2091 347.5 64V51Z"
+                    />
+                    <path
+                      id="stroke38_12_24647"
+                      d="M375.5 51C375.5 47.134 378.634 44 382.5 44H392.5C396.366 44 399.5 47.134 399.5 51V64C399.5 66.2091 397.709 68 395.5 68H379.5C377.291 68 375.5 66.2091 375.5 64V51Z"
+                    />
+                    <path
+                      id="stroke40_12_24647"
+                      d="M123.5 80C123.5 76.134 126.634 73 130.5 73H140.5C144.366 73 147.5 76.134 147.5 80V93C147.5 95.2091 145.709 97 143.5 97H127.5C125.291 97 123.5 95.2091 123.5 93V80Z"
+                    />
+                    <path
+                      id="stroke42_12_24647"
+                      d="M151.5 80C151.5 76.134 154.634 73 158.5 73H168.5C172.366 73 175.5 76.134 175.5 80V93C175.5 95.2091 173.709 97 171.5 97H155.5C153.291 97 151.5 95.2091 151.5 93V80Z"
+                    />
+                    <path
+                      id="stroke44_12_24647"
+                      d="M179.5 80C179.5 76.134 182.634 73 186.5 73H196.5C200.366 73 203.5 76.134 203.5 80V93C203.5 95.2091 201.709 97 199.5 97H183.5C181.291 97 179.5 95.2091 179.5 93V80Z"
+                    />
+                    <path
+                      id="stroke46_12_24647"
+                      d="M207.5 80C207.5 76.134 210.634 73 214.5 73H224.5C228.366 73 231.5 76.134 231.5 80V93C231.5 95.2091 229.709 97 227.5 97H211.5C209.291 97 207.5 95.2091 207.5 93V80Z"
+                    />
+                    <path
+                      id="stroke48_12_24647"
+                      d="M235.5 80C235.5 76.134 238.634 73 242.5 73H252.5C256.366 73 259.5 76.134 259.5 80V93C259.5 95.2091 257.709 97 255.5 97H239.5C237.291 97 235.5 95.2091 235.5 93V80Z"
+                    />
+                    <path
+                      id="stroke50_12_24647"
+                      d="M263.5 80C263.5 76.134 266.634 73 270.5 73H280.5C284.366 73 287.5 76.134 287.5 80V93C287.5 95.2091 285.709 97 283.5 97H267.5C265.291 97 263.5 95.2091 263.5 93V80Z"
+                    />
+                    <path
+                      id="stroke52_12_24647"
+                      d="M291.5 80C291.5 76.134 294.634 73 298.5 73H308.5C312.366 73 315.5 76.134 315.5 80V93C315.5 95.2091 313.709 97 311.5 97H295.5C293.291 97 291.5 95.2091 291.5 93V80Z"
+                    />
+                    <path
+                      id="stroke54_12_24647"
+                      d="M319.5 80C319.5 76.134 322.634 73 326.5 73H336.5C340.366 73 343.5 76.134 343.5 80V93C343.5 95.2091 341.709 97 339.5 97H323.5C321.291 97 319.5 95.2091 319.5 93V80Z"
+                    />
+                    <path
+                      id="stroke56_12_24647"
+                      d="M347.5 80C347.5 76.134 350.634 73 354.5 73H364.5C368.366 73 371.5 76.134 371.5 80V93C371.5 95.2091 369.709 97 367.5 97H351.5C349.291 97 347.5 95.2091 347.5 93V80Z"
+                    />
+                    <path
+                      id="stroke58_12_24647"
+                      d="M375.5 80C375.5 76.134 378.634 73 382.5 73H392.5C396.366 73 399.5 76.134 399.5 80V93C399.5 95.2091 397.709 97 395.5 97H379.5C377.291 97 375.5 95.2091 375.5 93V80Z"
+                    />
+                    <path
+                      id="stroke60_12_24647"
+                      d="M123.5 109C123.5 105.134 126.634 102 130.5 102H140.5C144.366 102 147.5 105.134 147.5 109V122C147.5 124.209 145.709 126 143.5 126H127.5C125.291 126 123.5 124.209 123.5 122V109Z"
+                    />
+                    <path
+                      id="stroke62_12_24647"
+                      d="M151.5 109C151.5 105.134 154.634 102 158.5 102H168.5C172.366 102 175.5 105.134 175.5 109V122C175.5 124.209 173.709 126 171.5 126H155.5C153.291 126 151.5 124.209 151.5 122V109Z"
+                    />
+                    <path
+                      id="stroke64_12_24647"
+                      d="M179.5 109C179.5 105.134 182.634 102 186.5 102H196.5C200.366 102 203.5 105.134 203.5 109V122C203.5 124.209 201.709 126 199.5 126H183.5C181.291 126 179.5 124.209 179.5 122V109Z"
+                    />
+                    <path
+                      id="stroke66_12_24647"
+                      d="M207.5 109C207.5 105.134 210.634 102 214.5 102H224.5C228.366 102 231.5 105.134 231.5 109V122C231.5 124.209 229.709 126 227.5 126H211.5C209.291 126 207.5 124.209 207.5 122V109Z"
+                    />
+                    <path
+                      id="stroke68_12_24647"
+                      d="M235.5 109C235.5 105.134 238.634 102 242.5 102H252.5C256.366 102 259.5 105.134 259.5 109V122C259.5 124.209 257.709 126 255.5 126H239.5C237.291 126 235.5 124.209 235.5 122V109Z"
+                    />
+                    <path
+                      id="stroke70_12_24647"
+                      d="M263.5 109C263.5 105.134 266.634 102 270.5 102H280.5C284.366 102 287.5 105.134 287.5 109V122C287.5 124.209 285.709 126 283.5 126H267.5C265.291 126 263.5 124.209 263.5 122V109Z"
+                    />
+                    <path
+                      id="stroke72_12_24647"
+                      d="M291.5 109C291.5 105.134 294.634 102 298.5 102H308.5C312.366 102 315.5 105.134 315.5 109V122C315.5 124.209 313.709 126 311.5 126H295.5C293.291 126 291.5 124.209 291.5 122V109Z"
+                    />
+                    <path
+                      id="stroke74_12_24647"
+                      d="M319.5 109C319.5 105.134 322.634 102 326.5 102H336.5C340.366 102 343.5 105.134 343.5 109V122C343.5 124.209 341.709 126 339.5 126H323.5C321.291 126 319.5 124.209 319.5 122V109Z"
+                    />
+                    <path
+                      id="stroke76_12_24647"
+                      d="M347.5 109C347.5 105.134 350.634 102 354.5 102H364.5C368.366 102 371.5 105.134 371.5 109V122C371.5 124.209 369.709 126 367.5 126H351.5C349.291 126 347.5 124.209 347.5 122V109Z"
+                    />
+                    <path
+                      id="stroke78_12_24647"
+                      d="M375.5 109C375.5 105.134 378.634 102 382.5 102H392.5C396.366 102 399.5 105.134 399.5 109V122C399.5 124.209 397.709 126 395.5 126H379.5C377.291 126 375.5 124.209 375.5 122V109Z"
+                    />
+                    <path
+                      id="stroke80_12_24647"
+                      d="M123.5 138C123.5 134.134 126.634 131 130.5 131H140.5C144.366 131 147.5 134.134 147.5 138V151C147.5 153.209 145.709 155 143.5 155H127.5C125.291 155 123.5 153.209 123.5 151V138Z"
+                    />
+                    <path
+                      id="stroke82_12_24647"
+                      d="M151.5 138C151.5 134.134 154.634 131 158.5 131H168.5C172.366 131 175.5 134.134 175.5 138V151C175.5 153.209 173.709 155 171.5 155H155.5C153.291 155 151.5 153.209 151.5 151V138Z"
+                    />
+                    <path
+                      id="stroke84_12_24647"
+                      d="M179.5 138C179.5 134.134 182.634 131 186.5 131H196.5C200.366 131 203.5 134.134 203.5 138V151C203.5 153.209 201.709 155 199.5 155H183.5C181.291 155 179.5 153.209 179.5 151V138Z"
+                    />
+                    <path
+                      id="stroke86_12_24647"
+                      d="M207.5 138C207.5 134.134 210.634 131 214.5 131H224.5C228.366 131 231.5 134.134 231.5 138V151C231.5 153.209 229.709 155 227.5 155H211.5C209.291 155 207.5 153.209 207.5 151V138Z"
+                    />
+                    <path
+                      id="stroke88_12_24647"
+                      d="M235.5 138C235.5 134.134 238.634 131 242.5 131H252.5C256.366 131 259.5 134.134 259.5 138V151C259.5 153.209 257.709 155 255.5 155H239.5C237.291 155 235.5 153.209 235.5 151V138Z"
+                    />
+                    <path
+                      id="stroke90_12_24647"
+                      d="M263.5 138C263.5 134.134 266.634 131 270.5 131H280.5C284.366 131 287.5 134.134 287.5 138V151C287.5 153.209 285.709 155 283.5 155H267.5C265.291 155 263.5 153.209 263.5 151V138Z"
+                    />
+                    <path
+                      id="stroke92_12_24647"
+                      d="M291.5 138C291.5 134.134 294.634 131 298.5 131H308.5C312.366 131 315.5 134.134 315.5 138V151C315.5 153.209 313.709 155 311.5 155H295.5C293.291 155 291.5 153.209 291.5 151V138Z"
+                    />
+                    <path
+                      id="stroke94_12_24647"
+                      d="M319.5 138C319.5 134.134 322.634 131 326.5 131H336.5C340.366 131 343.5 134.134 343.5 138V151C343.5 153.209 341.709 155 339.5 155H323.5C321.291 155 319.5 153.209 319.5 151V138Z"
+                    />
+                    <path
+                      id="stroke96_12_24647"
+                      d="M347.5 138C347.5 134.134 350.634 131 354.5 131H364.5C368.366 131 371.5 134.134 371.5 138V151C371.5 153.209 369.709 155 367.5 155H351.5C349.291 155 347.5 153.209 347.5 151V138Z"
+                    />
+                    <path
+                      id="stroke98_12_24647"
+                      d="M375.5 138C375.5 134.134 378.634 131 382.5 131H392.5C396.366 131 399.5 134.134 399.5 138V151C399.5 153.209 397.709 155 395.5 155H379.5C377.291 155 375.5 153.209 375.5 151V138Z"
+                    />
+                    <path
+                      id="stroke100_12_24647"
+                      d="M123.5 167C123.5 163.134 126.634 160 130.5 160H140.5C144.366 160 147.5 163.134 147.5 167V180C147.5 182.209 145.709 184 143.5 184H127.5C125.291 184 123.5 182.209 123.5 180V167Z"
+                    />
+                    <path
+                      id="stroke102_12_24647"
+                      d="M151.5 167C151.5 163.134 154.634 160 158.5 160H168.5C172.366 160 175.5 163.134 175.5 167V180C175.5 182.209 173.709 184 171.5 184H155.5C153.291 184 151.5 182.209 151.5 180V167Z"
+                    />
+                    <path
+                      id="stroke104_12_24647"
+                      d="M179.5 167C179.5 163.134 182.634 160 186.5 160H196.5C200.366 160 203.5 163.134 203.5 167V180C203.5 182.209 201.709 184 199.5 184H183.5C181.291 184 179.5 182.209 179.5 180V167Z"
+                    />
+                    <path
+                      id="stroke106_12_24647"
+                      d="M207.5 167C207.5 163.134 210.634 160 214.5 160H224.5C228.366 160 231.5 163.134 231.5 167V180C231.5 182.209 229.709 184 227.5 184H211.5C209.291 184 207.5 182.209 207.5 180V167Z"
+                    />
+                    <path
+                      id="stroke108_12_24647"
+                      d="M235.5 167C235.5 163.134 238.634 160 242.5 160H252.5C256.366 160 259.5 163.134 259.5 167V180C259.5 182.209 257.709 184 255.5 184H239.5C237.291 184 235.5 182.209 235.5 180V167Z"
+                    />
+                    <path
+                      id="stroke110_12_24647"
+                      d="M263.5 167C263.5 163.134 266.634 160 270.5 160H280.5C284.366 160 287.5 163.134 287.5 167V180C287.5 182.209 285.709 184 283.5 184H267.5C265.291 184 263.5 182.209 263.5 180V167Z"
+                    />
+                    <path
+                      id="stroke112_12_24647"
+                      d="M291.5 167C291.5 163.134 294.634 160 298.5 160H308.5C312.366 160 315.5 163.134 315.5 167V180C315.5 182.209 313.709 184 311.5 184H295.5C293.291 184 291.5 182.209 291.5 180V167Z"
+                    />
+                    <path
+                      id="stroke114_12_24647"
+                      d="M319.5 167C319.5 163.134 322.634 160 326.5 160H336.5C340.366 160 343.5 163.134 343.5 167V180C343.5 182.209 341.709 184 339.5 184H323.5C321.291 184 319.5 182.209 319.5 180V167Z"
+                    />
+                    <path
+                      id="stroke116_12_24647"
+                      d="M347.5 167C347.5 163.134 350.634 160 354.5 160H364.5C368.366 160 371.5 163.134 371.5 167V180C371.5 182.209 369.709 184 367.5 184H351.5C349.291 184 347.5 182.209 347.5 180V167Z"
+                    />
+                    <path
+                      id="stroke118_12_24647"
+                      d="M375.5 167C375.5 163.134 378.634 160 382.5 160H392.5C396.366 160 399.5 163.134 399.5 167V180C399.5 182.209 397.709 184 395.5 184H379.5C377.291 184 375.5 182.209 375.5 180V167Z"
+                    />
+                    <path
+                      id="stroke120_12_24647"
+                      d="M123.5 196C123.5 192.134 126.634 189 130.5 189H140.5C144.366 189 147.5 192.134 147.5 196V209C147.5 211.209 145.709 213 143.5 213H127.5C125.291 213 123.5 211.209 123.5 209V196Z"
+                    />
+                    <path
+                      id="stroke122_12_24647"
+                      d="M151.5 196C151.5 192.134 154.634 189 158.5 189H168.5C172.366 189 175.5 192.134 175.5 196V209C175.5 211.209 173.709 213 171.5 213H155.5C153.291 213 151.5 211.209 151.5 209V196Z"
+                    />
+                    <path
+                      id="stroke124_12_24647"
+                      d="M179.5 196C179.5 192.134 182.634 189 186.5 189H196.5C200.366 189 203.5 192.134 203.5 196V209C203.5 211.209 201.709 213 199.5 213H183.5C181.291 213 179.5 211.209 179.5 209V196Z"
+                    />
+                    <path
+                      id="stroke126_12_24647"
+                      d="M207.5 196C207.5 192.134 210.634 189 214.5 189H224.5C228.366 189 231.5 192.134 231.5 196V209C231.5 211.209 229.709 213 227.5 213H211.5C209.291 213 207.5 211.209 207.5 209V196Z"
+                    />
+                    <path
+                      id="stroke128_12_24647"
+                      d="M235.5 196C235.5 192.134 238.634 189 242.5 189H252.5C256.366 189 259.5 192.134 259.5 196V209C259.5 211.209 257.709 213 255.5 213H239.5C237.291 213 235.5 211.209 235.5 209V196Z"
+                    />
+                    <path
+                      id="stroke130_12_24647"
+                      d="M263.5 196C263.5 192.134 266.634 189 270.5 189H280.5C284.366 189 287.5 192.134 287.5 196V209C287.5 211.209 285.709 213 283.5 213H267.5C265.291 213 263.5 211.209 263.5 209V196Z"
+                    />
+                    <path
+                      id="stroke132_12_24647"
+                      d="M291.5 196C291.5 192.134 294.634 189 298.5 189H308.5C312.366 189 315.5 192.134 315.5 196V209C315.5 211.209 313.709 213 311.5 213H295.5C293.291 213 291.5 211.209 291.5 209V196Z"
+                    />
+                    <path
+                      id="stroke134_12_24647"
+                      d="M319.5 196C319.5 192.134 322.634 189 326.5 189H336.5C340.366 189 343.5 192.134 343.5 196V209C343.5 211.209 341.709 213 339.5 213H323.5C321.291 213 319.5 211.209 319.5 209V196Z"
+                    />
+                    <path
+                      id="stroke136_12_24647"
+                      d="M347.5 196C347.5 192.134 350.634 189 354.5 189H364.5C368.366 189 371.5 192.134 371.5 196V209C371.5 211.209 369.709 213 367.5 213H351.5C349.291 213 347.5 211.209 347.5 209V196Z"
+                    />
+                    <path
+                      id="stroke138_12_24647"
+                      d="M375.5 196C375.5 192.134 378.634 189 382.5 189H392.5C396.366 189 399.5 192.134 399.5 196V209C399.5 211.209 397.709 213 395.5 213H379.5C377.291 213 375.5 211.209 375.5 209V196Z"
+                    />
+                    <path
+                      id="stroke140_12_24647"
+                      d="M123.5 225C123.5 221.134 126.634 218 130.5 218H140.5C144.366 218 147.5 221.134 147.5 225V238C147.5 240.209 145.709 242 143.5 242H127.5C125.291 242 123.5 240.209 123.5 238V225Z"
+                    />
+                    <path
+                      id="stroke142_12_24647"
+                      d="M151.5 225C151.5 221.134 154.634 218 158.5 218H168.5C172.366 218 175.5 221.134 175.5 225V238C175.5 240.209 173.709 242 171.5 242H155.5C153.291 242 151.5 240.209 151.5 238V225Z"
+                    />
+                    <path
+                      id="stroke144_12_24647"
+                      d="M179.5 225C179.5 221.134 182.634 218 186.5 218H196.5C200.366 218 203.5 221.134 203.5 225V238C203.5 240.209 201.709 242 199.5 242H183.5C181.291 242 179.5 240.209 179.5 238V225Z"
+                    />
+                    <path
+                      id="stroke146_12_24647"
+                      d="M207.5 225C207.5 221.134 210.634 218 214.5 218H224.5C228.366 218 231.5 221.134 231.5 225V238C231.5 240.209 229.709 242 227.5 242H211.5C209.291 242 207.5 240.209 207.5 238V225Z"
+                    />
+                    <path
+                      id="stroke148_12_24647"
+                      d="M235.5 225C235.5 221.134 238.634 218 242.5 218H252.5C256.366 218 259.5 221.134 259.5 225V238C259.5 240.209 257.709 242 255.5 242H239.5C237.291 242 235.5 240.209 235.5 238V225Z"
+                    />
+                    <path
+                      id="stroke150_12_24647"
+                      d="M263.5 225C263.5 221.134 266.634 218 270.5 218H280.5C284.366 218 287.5 221.134 287.5 225V238C287.5 240.209 285.709 242 283.5 242H267.5C265.291 242 263.5 240.209 263.5 238V225Z"
+                    />
+                    <path
+                      id="stroke152_12_24647"
+                      d="M291.5 225C291.5 221.134 294.634 218 298.5 218H308.5C312.366 218 315.5 221.134 315.5 225V238C315.5 240.209 313.709 242 311.5 242H295.5C293.291 242 291.5 240.209 291.5 238V225Z"
+                    />
+                    <path
+                      id="stroke154_12_24647"
+                      d="M319.5 225C319.5 221.134 322.634 218 326.5 218H336.5C340.366 218 343.5 221.134 343.5 225V238C343.5 240.209 341.709 242 339.5 242H323.5C321.291 242 319.5 240.209 319.5 238V225Z"
+                    />
+                    <path
+                      id="stroke156_12_24647"
+                      d="M347.5 225C347.5 221.134 350.634 218 354.5 218H364.5C368.366 218 371.5 221.134 371.5 225V238C371.5 240.209 369.709 242 367.5 242H351.5C349.291 242 347.5 240.209 347.5 238V225Z"
+                    />
+                    <path
+                      id="stroke158_12_24647"
+                      d="M375.5 225C375.5 221.134 378.634 218 382.5 218H392.5C396.366 218 399.5 221.134 399.5 225V238C399.5 240.209 397.709 242 395.5 242H379.5C377.291 242 375.5 240.209 375.5 238V225Z"
+                    />
+                  </defs>
+                </svg>
+              </div>
+              <span>8 rows × 10 seats = 80 seats total · no aisle</span>
+            </div>
+
+            <div class="modal-footer">
+              <div>
+                <button class="cancel" type="reset">Cancel</button>
+                <button class="create-promo" type="submit">
+                  <img src="../../assets/save.svg" alt="save" />
+                  Add studio
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-section">
+          <div class="footer-text">
+            <div class="navbar-logo">
+              <img src="../../assets/logo-header.svg" alt="" />
+              <h1>CinePop</h1>
+            </div>
+            <p>
+              Pick tonight's movie, choose your seat, and walk in <br />with a
+              ticket already in your pocket.
+            </p>
+          </div>
+          <div>
+            <ul class="explore">
+              <li><a href="">EXPLORE</a></li>
+              <li>
+                <a href="../detail-with-showtime/detail-with-showtime.html"
+                  >Now Showing</a
+                >
+              </li>
+              <li>
+                <a href="../all-movie/all-movie.html">Browse all movies</a>
+              </li>
+              <li>
+                <a href="../admin-dashboard/admin-dashboard.html"
+                  >Admin dashboard</a
+                >
+              </li>
+              <li><a href="">Bookings</a></li>
+              <li><a href="../user-profile/user-profile.html">Profile</a></li>
+            </ul>
+          </div>
+          <div>
+            <ul class="box-office">
+              <li><a href="">BOX OFFICE</a></li>
+              <li>
+                <a href="">Admin panel</a>
+              </li>
+              <li><a href="">Schedules</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <div class="copyright">&copy;2026 CinePop.</div>
+      </footer>
+    </div>
+  </body>
+</html>

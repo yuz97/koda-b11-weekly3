@@ -116,7 +116,8 @@
   margin-bottom: 6px;
 }
 
-.modal-body .name {
+.modal-body .name,
+.modal-body .studio-name {
   display: flex;
   align-items: start;
   gap: 8px;
@@ -129,22 +130,25 @@
   align-items: start;
 }
 
-.modal-body .name > label {
+.modal-body .name > label,
+.modal-body .studio-name > label {
   text-align: left;
   font: 600 14px/21px "space";
   color: #2c3639;
 }
 
-.modal-body .name > input {
+.modal-body .name > input,
+.modal-body .studio-name > input {
   width: 480px;
   border: 1px solid #6b533c;
   transition-duration: 0.2s;
   transition-timing-function: ease;
+  transition-property: outline-color;
 }
 
-.modal-body .name input:focus {
-  outline: 2px solid #c6b9a6;
-  border: unset;
+.modal-body .name input:focus,
+.modal-body .studio-name > input:focus {
+  outline-color: #c6b9a6;
 }
 
 .modal-body .preview div {
@@ -226,6 +230,27 @@
 }
 .modal-body p {
   font: 400 16px/25px "space";
+}
+
+.modal-body .rows,
+.modal-body .seat-row,
+.modal-body .aisle {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  color: #353731;
+}
+
+.modal-body .rows input,
+.modal-body .seat-row input,
+.modal-body .aisle input {
+  width: 135px;
+}
+
+.modal-body .no-aisle {
+  margin-top: 5px;
+  transform: translateX(68%);
+  display: block;
 }
 
 .modal-footer {
