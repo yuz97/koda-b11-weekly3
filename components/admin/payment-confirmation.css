@@ -4,7 +4,7 @@ section.confirmation {
   background-color: #d9d3c5;
   position: absolute;
   top: 130px;
-  left: 550px;
+  left: 630px;
   border-radius: 20px;
 }
 
@@ -43,6 +43,7 @@ section.confirmation > div > div > div.tag-card > div:nth-child(2) > button {
   border: unset;
   background-color: #c9c1b0;
   color: #2c3639;
+  cursor: pointer;
 }
 
 section.confirmation .ticket-card {
@@ -358,4 +359,96 @@ section.confirmation > div > div > div.card-button > div > button:last-child {
   color: #4e5b5b;
   text-align: left;
   margin: -23px 0 14px;
+}
+
+/* ===== Modal konfirmasi ===== */
+@media (max-width: 1240px) {
+  section.confirmation,
+  section.confirmation * {
+    box-sizing: border-box;
+  }
+  section.confirmation {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    transform: none;
+    width: auto;
+    max-width: 660px;
+    margin: 0 auto;
+    padding-top: 20px;
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+  }
+  section.confirmation > div > div {
+    width: 100%;
+    min-width: 0;
+    padding: 0 16px;
+  }
+  section.confirmation .barcode svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  section.confirmation > div > div {
+    padding: 0 10px;
+  }
+  section.confirmation .ticket-card {
+    padding: 4px 12px;
+  }
+  section.confirmation .ticket-card > div {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 8px;
+  }
+  section.confirmation .ticket-card > div > div:first-child {
+    text-align: left;
+  }
+  section.confirmation .ticket-card > div > div:first-child > h1 {
+    font-size: 18px;
+    margin: 8px 0 0;
+  }
+  section.confirmation .ticket-card > div > div:first-child > p {
+    margin: 0;
+  }
+  section.confirmation .ticket-card-detail {
+    padding: 12px;
+  }
+  section.confirmation .ticket-card-detail > div > div:nth-child(2) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 10px;
+    margin-top: 0;
+    overflow-wrap: anywhere;
+  }
+  section.confirmation
+    .ticket-card-detail
+    > div
+    > div:nth-child(2)
+    > div:nth-child(2) {
+    margin-top: 0;
+    transform: none;
+  }
+  section.confirmation .ticket-card-detail > div > div.ticket-card-order {
+    flex-wrap: wrap;
+    gap: 6px;
+    text-align: left;
+  }
+  section.confirmation > div > div > div.card-button > div {
+    width: 100%;
+    padding: 14px 0;
+  }
+  section.confirmation > div > div > div.card-button > div > button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+  }
 }

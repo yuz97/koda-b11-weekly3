@@ -1,0 +1,304 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Burger disembunyikan di desktop */
+.nav-toggle {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.burger {
+  display: none;
+}
+
+@media (min-width: 992px) {
+  .nav-toggle {
+    display: none;
+  }
+}
+
+/* Laptop  */
+@media (max-width: 1024px) {
+  main.dashboard {
+    padding: 24px 24px 40px;
+    gap: 18px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .columns > * {
+    min-width: 0;
+  }
+
+  .footer-section {
+    transform: none;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  div > ul.box-office {
+    transform: none;
+  }
+
+  footer {
+    height: auto;
+    padding-bottom: 20px;
+  }
+
+  footer hr {
+    width: auto;
+    margin: 8px 24px;
+    transform: none;
+  }
+
+  footer .copyright {
+    margin: 0;
+    padding: 10px 24px 0;
+    transform: none;
+  }
+}
+
+/* Tablet  */
+@media (max-width: 850px) {
+  nav {
+    height: auto;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    margin-left: 0;
+    padding: 8px 16px;
+  }
+
+  .navbar .navbar-logo {
+    margin: 0;
+  }
+
+  .burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    cursor: pointer;
+  }
+
+  .burger span {
+    height: 2px;
+    border-radius: 2px;
+    background: #d7c7b7;
+    transition:
+      transform 0.2s,
+      opacity 0.2s;
+  }
+
+  .navbar .back-home {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 0;
+    border-top: 1px solid rgba(215, 199, 183, 0.25);
+  }
+
+  .nav-toggle:checked ~ .back-home {
+    display: flex;
+  }
+
+  .navbar div.back-home > a {
+    margin: 3px 0;
+    padding: 10px 14px;
+  }
+
+  /* Ikon burger berubah jadi X */
+  .nav-toggle:checked + .burger span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .nav-toggle:checked + .burger span:nth-child(2) {
+    opacity: 0;
+  }
+  .nav-toggle:checked + .burger span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .nav-toggle:focus-visible + .burger {
+    outline: 2px solid #d7c7b7;
+    border-radius: 8px;
+  }
+
+  main.dashboard {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 16px;
+  }
+
+  main.dashboard > aside {
+    width: 100%;
+  }
+
+  /* Menu sidebar turun ke baris berikutnya, tanpa scroll */
+  main.dashboard > aside > div.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  main.dashboard > aside > div.menu a {
+    white-space: nowrap;
+  }
+
+  main.dashboard > aside p {
+    display: none;
+  }
+
+  main.dashboard > div.content {
+    flex: none;
+    width: 100%;
+  }
+
+  main.dashboard > div.content > header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  main.dashboard > div.content > header > div.actions {
+    transform: none;
+    flex-wrap: wrap;
+  }
+
+  /* Tabel di luar dashboard tetap bisa digeser */
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  th,
+  td {
+    white-space: nowrap;
+  }
+
+  /* Tabel dashboard tanpa scroll */
+  main.dashboard .panel table {
+    display: table;
+    overflow: hidden;
+  }
+
+  main.dashboard .panel th,
+  main.dashboard .panel td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding: 8px 6px;
+  }
+
+  main.dashboard .top li > div {
+    min-width: 0;
+  }
+}
+
+/* Layar kecil: tiap baris tabel dashboard jadi card */
+@media (max-width: 768px) {
+  main.dashboard .panel table,
+  main.dashboard .panel tbody {
+    display: block;
+    width: 100%;
+    background: transparent;
+  }
+
+  main.dashboard .panel tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #e9e5dc;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 6px;
+  }
+
+  main.dashboard .panel tr:first-child {
+    display: none;
+  }
+
+  main.dashboard .panel td {
+    display: block;
+    min-width: 0;
+    border: none;
+  }
+
+  main.dashboard .panel td:first-child:has(.movie) {
+    grid-column: 1 / -1;
+  }
+}
+
+/*  Hp  */
+@media (max-width: 640px) {
+  main.dashboard > div.content > header > div.actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+  }
+
+  main.dashboard > div.content > header > div.actions a {
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px;
+    font-size: 13px;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  footer .footer-section {
+    padding: 36px 24px 24px;
+    gap: 28px;
+  }
+
+  footer div.footer-text div.navbar-logo {
+    margin: 0 0 16px;
+    align-items: center;
+    gap: 10px;
+  }
+
+  footer div.footer-text div.navbar-logo h1 {
+    margin: 0;
+  }
+
+  footer .footer-section > div:not(.footer-text) {
+    align-self: flex-start;
+    text-align: left;
+  }
+
+  footer ul.explore,
+  footer ul.box-office {
+    margin-left: -50px;
+    padding: 0;
+  }
+
+  footer div.footer-text p {
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  footer div.footer-text p br {
+    display: none;
+  }
+}
