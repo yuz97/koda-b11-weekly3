@@ -24,7 +24,7 @@
 
 .all-movies select,
 .all-movies input {
-  width: 300px;
+  width: 250px;
   background-color: #e9e5dc;
   padding: 9px 13px;
   border-radius: 10px;
@@ -54,4 +54,5 @@
 .all-movies p {
   font: 500 14px/21px "space-bold";
   color: #4e5b5b;
+  margin: 16px 0 12px;
 }

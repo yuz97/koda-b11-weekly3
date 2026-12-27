@@ -47,7 +47,7 @@ main.dashboard > div.content > header > div {
 }
 
 main.dashboard > div.content > header > div.actions {
-  transform: translateY(50%);
+  transform: translateY(80%);
 }
 
 main.dashboard > aside > div.brand small {
@@ -137,6 +137,13 @@ header p {
   background: #a27b5c;
   border-color: #a27b5c;
   color: #20282a;
+  font: 600 14.7px/16.19px "space-bold";
+}
+
+.actions a.secondary {
+  background: #3a4446;
+  border-color: #676b6a;
+  color: #ddd7c9;
   font: 600 14.7px/16.19px "space-bold";
 }
 

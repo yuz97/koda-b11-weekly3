@@ -40,6 +40,10 @@
   padding: 10px;
 }
 
+.table > tbody > tr > td > b > small {
+  display: inline-block;
+}
+
 .table > tbody > tr > td > div > h6 {
   font: 600 14px/22px "space-bold";
   margin-top: 0px;
@@ -252,7 +256,9 @@ tbody > tr > td .actions button.view {
 }
 
 tbody > tr > td .actions button.hide,
-tbody > tr > td .actions button.edit {
+tbody > tr > td .actions button.edit,
+tbody > tr > td .actions button.activate,
+tbody > tr > td .actions button.pause {
   width: 73px;
   background-color: #c9c2b2;
   border: 1px solid #b9b8b3;
@@ -273,6 +279,23 @@ tbody > tr > td .actions button.delete {
   display: block;
   margin: 2px;
   cursor: pointer;
+}
+
+tbody > tr > td > b span.active,
+tbody > tr > td > b span.paused {
+  width: 56px;
+  color: #3d5646;
+  font: 700 12px/14px "space-bold";
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+tbody > tr > td > b span.paused {
+  background-color: #d6d3cc;
+}
+
+tbody > tr > td > b span.active {
+  background-color: #d2dbd2;
 }
 
 .table > tbody > tr > td:nth-child(1) {
