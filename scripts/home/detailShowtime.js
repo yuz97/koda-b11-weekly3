@@ -45,8 +45,6 @@ const detailMovie = async () => {
   });
 
   //duration
-  //  "runtime": 195,
-
   const duration = clone.querySelector(".rating span.duration");
 
   const hours = Math.floor(data.runtime / 60); //1 jam 60 menit
@@ -68,9 +66,13 @@ const detailMovie = async () => {
     14: "cloud", // Fantasy,
   };
 
-  //genre
+  //category
   const categoryGenre = clone.querySelector(".card-body .category");
   const genreTemplate = categoryGenre.querySelector("div");
+  // genreTemplate.style.padding = "5px";
+  // genreTemplate.style.backgroundColor = "red";
+  // genreTemplate.style.display = "flex";
+  genreTemplate.classList.add("category");
 
   genreTemplate.remove();
 

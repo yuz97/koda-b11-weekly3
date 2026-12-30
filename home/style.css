@@ -1,0 +1,585 @@
+/* =========================================
+   GLOBAL / DESKTOP BASE STYLES
+   ========================================= */
+.container {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.nav-toggle,
+.burger {
+  display: none;
+}
+
+/* Sejajarkan bagian atas kolom footer */
+.footer-section {
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+div > ul.explore,
+div > ul.box-office {
+  margin: 0;
+  padding: 0;
+}
+
+div > ul.box-office {
+  transform: none;
+}
+
+/* =========================================
+   TABLET BESAR / LARGE (max-width: 1024px)
+   ========================================= */
+@media (max-width: 1024px) {
+  /* --- Homepage: Header --- */
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 24px 64px;
+    gap: 48px;
+  }
+
+  .button-movies {
+    transform: none;
+    margin-left: 0;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  div.movies-counter {
+    transform: none;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .big-card {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    padding-top: 20px;
+  }
+
+  div.big-card > div.card {
+    position: static;
+    transform: none;
+    margin-right: 0;
+    width: 210px;
+    height: auto;
+  }
+
+  div.big-card > div.card:nth-child(2) {
+    transform: rotate(-4deg);
+  }
+
+  div.big-card > div.card:nth-child(3) {
+    transform: translateY(-10px);
+    z-index: 2;
+  }
+
+  div.big-card > div.card:nth-child(4) {
+    transform: rotate(4deg);
+  }
+
+  div.big-card > div.card > img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+  }
+
+  div.big-card > .big-star {
+    top: 0;
+    right: auto;
+    left: 10%;
+  }
+
+  div.big-card .little-star {
+    bottom: -15px;
+    right: 10%;
+  }
+
+  /* --- Homepage: Now Showing --- */
+  .list-card-now-showing .card-body {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .list-card-now-showing {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding-bottom: 48px !important;
+  }
+
+  .list-card-now-showing > div.card {
+    padding-bottom: 0 !important;
+  }
+
+  .list-card-now-showing .card .card-time {
+    bottom: auto;
+    top: 16px;
+    left: 16px;
+  }
+
+  /* --- All Movies Page --- */
+  section.card-movies {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 26px 24px 50px;
+  }
+
+  section.card-movies > div.card:first-child {
+    height: auto;
+  }
+
+  /* --- Movie Detail Page --- */
+  section.movie {
+    height: auto;
+    padding: 30px 24px;
+  }
+
+  section.movie div.card {
+    padding: 24px;
+    gap: 24px;
+  }
+
+  section.movie > div.card > div.card-body h1 {
+    font-size: 44px;
+    line-height: 48px;
+  }
+
+  section.movie > div.card > div.card-body > p.description {
+    width: 100%;
+  }
+
+  section.movie > div.card > div.card-body > div.rating {
+    flex-wrap: wrap;
+    margin-top: -10px;
+  }
+
+  section.showtime {
+    padding: 36px 24px;
+  }
+
+  section.marquee {
+    padding: 0 24px 80px;
+  }
+
+  section.marquee > div.card-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  section.marquee > div.card-section > div.card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* =========================================
+   TABLET / MEDIUM (max-width: 900px)
+   ========================================= */
+@media (max-width: 900px) {
+  /* --- Homepage: Header --- */
+  .big-screen {
+    font-size: 56px;
+    line-height: 60px;
+  }
+
+  div.big-card > div.card {
+    width: 185px;
+  }
+
+  div.big-card > div.card > img {
+    height: 255px;
+  }
+
+  /* --- Homepage: Three Taps to Showtime --- */
+  section > div.taps-showtime {
+    height: auto;
+    margin-top: 0;
+    padding-top: 32px;
+  }
+
+  div.taps-showtime h1,
+  div.taps-showtime p {
+    margin-left: 24px;
+    margin-right: 24px;
+  }
+
+  div.taps-showtime p {
+    margin-top: 8px;
+  }
+
+  div.card-taps-showtime {
+    transform: none;
+    padding: 24px;
+    gap: 16px;
+  }
+
+  div.card-taps-showtime > div {
+    height: auto;
+    box-sizing: border-box;
+  }
+
+  /* --- Homepage: Now Showing --- */
+  div.now-showing {
+    margin-top: 0;
+    padding: 24px;
+  }
+
+  div.now-showing > div {
+    margin: 0;
+  }
+
+  div.now-showing > div > h1 {
+    height: auto;
+    margin-bottom: 8px;
+  }
+
+  div.now-showing > div > p {
+    transform: none;
+    margin: 0;
+  }
+
+  div.now-showing > a.show-all-movie {
+    transform: none;
+  }
+
+  section > div.list-card-now-showing {
+    padding: 0 24px 48px !important;
+  }
+
+  /* --- All Movies Page --- */
+  section.browse-all-movies {
+    padding: 28px 24px 0;
+  }
+
+  section.browse-all-movies > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  section.browse-all-movies > div > div > p {
+    width: 100%;
+    margin-top: -10px;
+  }
+
+  section.browse-all-movies > div > div.clear-filter {
+    margin-top: 0;
+  }
+
+  section.card-movies {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  section.card-movies > div.card:first-child {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    height: auto;
+  }
+
+  /* --- Movie Detail Page --- */
+  section.movie div.card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  section.movie div.card > div.card-header img {
+    width: 240px;
+    height: auto;
+  }
+
+  section.movie > div.card > div.card-body > div.category,
+  section.movie > div.card > div.card-body > div.rating,
+  section.movie > div.card > div.card-body > div.pick-movie {
+    justify-content: center;
+  }
+
+  section.showtime > div.card-pickdate {
+    height: auto;
+    padding-bottom: 16px;
+  }
+
+  section.showtime hr {
+    width: calc(100% - 44px);
+  }
+
+  /* --- Footer --- */
+  footer {
+    height: auto;
+    padding-bottom: 24px;
+  }
+
+  .footer-section {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    transform: none;
+    gap: 24px;
+  }
+
+  div > ul.box-office {
+    transform: none;
+  }
+
+  footer hr {
+    margin: 16px auto;
+    transform: none;
+  }
+
+  footer .copyright {
+    margin-left: 25px;
+    transform: none;
+  }
+}
+
+/* =========================================
+   MOBILE / SMALL (max-width: 768px)
+   ========================================= */
+@media (max-width: 768px) {
+  /* --- Navbar & Burger Menu --- */
+  nav {
+    position: relative;
+    height: auto;
+    min-height: 72px;
+  }
+
+  .navbar {
+    margin-left: 0;
+    padding: 0 20px;
+    flex-wrap: wrap;
+  }
+
+  .navbar .navbar-logo {
+    margin: 0;
+  }
+
+  .burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 26px;
+    height: 18px;
+    cursor: pointer;
+  }
+
+  .burger span {
+    display: block;
+    height: 2.5px;
+    width: 100%;
+    background-color: #d7c7b7;
+    border-radius: 2px;
+  }
+
+  .back-home {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 0 20px;
+    border-top: 1px solid rgba(215, 199, 183, 0.2);
+  }
+
+  .nav-toggle:checked ~ .back-home {
+    display: flex;
+  }
+
+  div.back-home > a {
+    margin: 0;
+  }
+
+  /* --- Homepage: Header & Sections --- */
+  header {
+    padding-bottom: 40px;
+  }
+
+  .big-screen {
+    font-size: 44px;
+    line-height: 48px;
+  }
+
+  .big-screen-text {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .big-screen-text br {
+    display: none;
+  }
+
+  .big-card {
+    display: none;
+  }
+
+  div.taps-showtime h1,
+  div.now-showing > div > h1 {
+    font-size: 32px;
+    line-height: 38px;
+  }
+
+  div.card-taps-showtime {
+    flex-direction: column;
+  }
+
+  div.card-taps-showtime > div {
+    width: 100%;
+  }
+
+  div.now-showing {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  section > div.list-card-now-showing {
+    grid-template-columns: 1fr;
+  }
+
+  /* --- All Movies Page --- */
+  .movie-finder {
+    display: inline !important;
+    padding: 10px !important;
+  }
+
+  .clear-filter {
+    margin: 10px 0 !important;
+  }
+
+  section.browse-all-movies {
+    padding: 24px 16px 0;
+  }
+
+  section.browse-all-movies > div > div > h1 {
+    font-size: 32px;
+    line-height: 38px;
+  }
+
+  section.browse-all-movies > div > div > p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  section.card-movies {
+    grid-template-columns: 1fr;
+    padding: 20px 16px 40px;
+  }
+
+  section.card-movies > div.card:first-child {
+    padding: 16px;
+  }
+
+  section.card-movies > div.card > form > div > fieldset > div.genres {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .btn-pagination {
+    flex-wrap: wrap;
+    padding: 0 16px;
+  }
+
+  /* --- Movie Detail Page --- */
+  section.movie {
+    padding: 24px 16px;
+  }
+
+  section.movie div.card {
+    padding: 20px 16px;
+  }
+
+  section.movie > div.card > div.card-body h1 {
+    font-size: 34px;
+    line-height: 38px;
+  }
+
+  section.movie > div.card > div.card-body > div.category {
+    flex-wrap: wrap;
+  }
+
+  section.movie > div.card > div.card-body > div.pick-movie {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  section.movie > div.card > div.card-body > div.pick-movie > a:nth-child(1),
+  section.movie > div.card > div.card-body > div.pick-movie > a:nth-child(2) {
+    width: 100%;
+  }
+
+  section.showtime {
+    padding: 24px 16px;
+  }
+
+  section.showtime > div.pickdate {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  section.showtime > div.pickdate > div > h1 {
+    font-size: 30px;
+    margin-top: 0;
+  }
+
+  section.showtime > div.pickdate > div > div.pick {
+    margin-top: -10px;
+  }
+
+  section.showtime > div.pickdate > div:nth-child(2) {
+    transform: none;
+  }
+
+  section.showtime > div.card-pickdate > a.hours {
+    width: calc(100% - 44px);
+    box-sizing: border-box;
+  }
+
+  section.showtime p {
+    padding-right: 22px;
+  }
+
+  section.marquee {
+    padding: 0 16px 64px;
+  }
+
+  section.marquee h1 {
+    font-size: 30px;
+  }
+
+  section.marquee > div.card-section {
+    grid-template-columns: 1fr;
+  }
+
+  /* --- Footer --- */
+  .footer-section {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px 48px;
+    padding: 24px 16px;
+  }
+
+  .footer-section > .footer-text {
+    flex-basis: 100%;
+  }
+
+  div > ul.explore,
+  div > ul.box-office {
+    padding-left: 0;
+    margin: 0;
+  }
+
+  footer .copyright {
+    margin-left: 16px;
+  }
+}
