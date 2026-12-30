@@ -1,10 +1,13 @@
 import { options } from "../../utils/config.js";
+import { dateFormat } from "../../utils/date.js";
 import { fetchAllMovies, fetchMovieByID } from "../../utils/fetchMovie.js";
 
 // search params by ID
 const id = new URLSearchParams(window.location.search).get("id");
 
-const detailWithoutShowtime = async () => {
+//get Detail Movie By ID
+const detailMovie = async () => {
+  //section movie
   const data = await fetchMovieByID("https://api.themoviedb.org/3/movie", id);
 
   const container = document.querySelector("section.movie");
@@ -68,10 +71,27 @@ const detailWithoutShowtime = async () => {
   });
 
   container.appendChild(clone);
+
+  //section showtime
+  const showtime = document.querySelector(".card-pickdate .date");
+
+  //hari
+  const date = showtime.querySelector("div");
+  date.textContent = dateFormat(data.release_date, {
+    weekday: "long",
+  });
+  //hari,tgl dan bulan
+  const time = showtime.querySelector("span");
+  time.textContent = dateFormat(data.release_date, {
+    weekday: "short",
+    day: "numeric",
+    month: "short",
+  });
 };
 
-await detailWithoutShowtime();
+await detailMovie();
 
+//get ALl Movie Marquee
 async function getMarquee() {
   const data = await fetchAllMovies(
     "https://api.themoviedb.org/3/movie/now_playing",
