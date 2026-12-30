@@ -102,6 +102,7 @@ section.card-movies > div.card > form > div > fieldset {
 
   div > ul.box-office {
     transform: none;
+    margin-top: 120px !;
   }
 }
 

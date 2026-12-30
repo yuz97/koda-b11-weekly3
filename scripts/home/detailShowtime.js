@@ -29,6 +29,30 @@ const detailMovie = async () => {
   img.setAttribute("src", "https://tmdb.org/t/p/w500" + data.poster_path);
   img.setAttribute("alt", data.title);
 
+  //rating
+  const rate = clone.querySelector(".rating span.rate");
+  const releaseDate = data.release_dates.results;
+
+  releaseDate.forEach((item) => {
+    if (item.iso_3166_1 === "US") {
+      // console.log(item.release_dates[0].certification);
+      rate.textContent = "Rated " + item.release_dates[0].certification;
+    } else if (item.iso_3166_1 === "ID") {
+      rate.textContent = "Rated " + item.release_dates[0].certification;
+    } else {
+      rate.textContent = "No Rated Yet ";
+    }
+  });
+
+  //duration
+  //  "runtime": 195,
+
+  const duration = clone.querySelector(".rating span.duration");
+
+  const hours = Math.floor(data.runtime / 60); //1 jam 60 menit
+  const minutes = data.runtime % 60; //cek jika habis dibagi 60 berarti 1 menit
+  duration.textContent = `${hours}h ${minutes}m`;
+
   //genre icon
   const genreIcons = {
     28: "zap", // Action
