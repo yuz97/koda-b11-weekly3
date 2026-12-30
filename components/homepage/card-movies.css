@@ -221,7 +221,7 @@ section.card-movies > div.card > div.card-header img {
 section.card-movies .card .card-time {
   position: absolute;
   left: 12px;
-  bottom: 240px;
+  bottom: 260px;
   color: #ddd7c9;
   background-color: #1f2427;
   border-radius: 20px;
