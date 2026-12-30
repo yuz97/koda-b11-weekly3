@@ -1,0 +1,103 @@
+import { options } from "../../utils/config.js";
+import { fetchAllMovies, fetchMovieByID } from "../../utils/fetchMovie.js";
+
+// search params by ID
+const id = new URLSearchParams(window.location.search).get("id");
+
+const detailWithoutShowtime = async () => {
+  const data = await fetchMovieByID("https://api.themoviedb.org/3/movie", id);
+
+  const container = document.querySelector("section.movie");
+  const cardTemplate = document.querySelector("section.movie > .card");
+  cardTemplate.remove();
+
+  const clone = cardTemplate.cloneNode(true);
+
+  //title
+  const title = clone.querySelector(".card-body h1");
+  title.textContent = data.title;
+
+  //description
+  const description = clone.querySelector("p.description");
+  description.textContent = data.overview;
+
+  //image
+  const img = clone.querySelector(".card-header img");
+  img.setAttribute("src", "https://tmdb.org/t/p/w500" + data.poster_path);
+  img.setAttribute("alt", data.title);
+
+  //genre icon
+  const genreIcons = {
+    28: "zap", // Action
+    12: "compass", // Adventure
+    16: "star", // Animation
+    35: "smile", // Comedy
+    80: "shield", // Crime
+    18: "feather", // Drama
+    27: "moon", // Horror
+    10749: "heart", // Romance
+    878: "cpu", // Science Fiction
+    53: "activity", // Thriller
+    14: "cloud", // Fantasy,
+  };
+
+  //genre
+  const categoryGenre = clone.querySelector(".card-body .category");
+  const genreTemplate = categoryGenre.querySelector("div");
+
+  genreTemplate.remove();
+
+  data.genres.forEach((item) => {
+    //cek ada icon genre atau tidak jika tidak ada tdk usah ditampilkan
+    const iconName = genreIcons[item.id];
+    if (!iconName) {
+      return;
+    }
+
+    // clone
+    const genreClone = genreTemplate.cloneNode(true);
+
+    const span = genreClone.querySelector("span");
+    span.textContent = item.name;
+
+    const icon = genreClone.querySelector("img");
+
+    icon.setAttribute("src", `../../assets/genre/${iconName}.svg`);
+    icon.setAttribute("alt", item.name);
+    categoryGenre.appendChild(genreClone);
+  });
+
+  container.appendChild(clone);
+};
+
+await detailWithoutShowtime();
+
+async function getMarquee() {
+  const data = await fetchAllMovies(
+    "https://api.themoviedb.org/3/movie/now_playing",
+  );
+  const container = document.querySelector(".card-section");
+  const cardTemplate = document.querySelector(".card-section .card");
+  cardTemplate.remove();
+
+  // tampilkan data hanya 4 dengan slice
+  data.results.slice(0, 4).forEach((item) => {
+    const clone = cardTemplate.cloneNode(true);
+    //load gambar
+    const img = clone.querySelector(".card-image >img");
+    img.setAttribute("src", "https://tmdb.org/t/p/w500" + item.poster_path);
+    img.setAttribute("alt", item.title);
+    //load title
+    const title = clone.querySelector(".card-description h1");
+    title.textContent = item.title;
+    const viewFilm = clone.querySelector("a.view-film");
+    viewFilm.setAttribute(
+      "href",
+      `/home/detail-with-showtime.html?id=${item.id}`,
+    );
+    //bungkus clone kedalam container
+    container.appendChild(clone);
+  });
+}
+
+await getMarquee();

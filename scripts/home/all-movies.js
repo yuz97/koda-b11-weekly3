@@ -1,4 +1,4 @@
-import { options } from "../utils/config.js";
+import { options } from "../../utils/config.js";
 
 const url = new URL(window.location.href);
 const page = Number(url.searchParams.get("page")) || 1;
@@ -60,7 +60,7 @@ const getMovies = fetch(
       const detailMovie = clone.querySelector(".card-footer a");
       let res = detailMovie.setAttribute(
         "href",
-        `detail-with-showtime.html?id=${item.id}`,
+        `/home/detail-with-showtime.html?id=${item.id}`,
       );
 
       //bungkus card(clone) kedalam container
