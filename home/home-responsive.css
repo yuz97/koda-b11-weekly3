@@ -1,0 +1,346 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* card movies */
+section.card-movies {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+}
+
+section.card-movies > div.card {
+  min-width: 0;
+}
+
+section.card-movies > div.card:first-child {
+  height: auto;
+}
+
+section.card-movies > div.card > div.card-header img {
+  display: block;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+/* badge jadwal menempel di bawah poster, berapa pun tinggi teksnya */
+section.card-movies .card .card-time {
+  position: relative;
+  left: 0;
+  bottom: auto;
+  display: flex;
+  width: fit-content;
+  height: auto;
+  min-height: 24px;
+  margin: -36px 0 12px 12px;
+}
+
+section.card-movies .card-body .category {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+section.card-movies > div.card > form > div > fieldset {
+  min-width: 0;
+  margin-inline: 0;
+}
+
+.btn-pagination {
+  flex-wrap: wrap;
+  padding: 0 16px;
+}
+
+.nav-toggle,
+.burger {
+  display: none;
+}
+
+.back-home > a:nth-child(4) {
+  width: 95px !important;
+}
+
+/* Large */
+@media (max-width: 1280px) {
+  section.card-movies {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Large */
+@media (max-width: 1024px) {
+  section.card-movies {
+    padding: 24px 24px 56px;
+  }
+
+  /* filter pindah ke atas, selebar halaman */
+  section.card-movies > div.card:first-child {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  section.card-movies > div.card > form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+
+  /* pencarian dan genre memakai satu baris penuh */
+  section.card-movies > div.card > form > div:first-child,
+  section.card-movies > div.card > form > div:last-child {
+    grid-column: 1 / -1;
+  }
+
+  footer {
+    height: auto;
+  }
+
+  .footer-section {
+    transform: none;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  div > ul.box-office {
+    transform: none;
+  }
+}
+
+/* Medium */
+@media (max-width: 768px) {
+  nav {
+    height: auto;
+  }
+
+  /* logo di kiri, burger di kanan */
+  nav .navbar {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0 24px;
+  }
+
+  nav .navbar .navbar-logo {
+    height: 80px;
+    margin: 0;
+    align-items: center;
+  }
+
+  .navbar-logo h1 {
+    margin: 0 0 0 10px;
+    font-size: 24px;
+  }
+
+  /* checkbox tak terlihat, tapi tetap bisa difokus dengan keyboard */
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  .burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    position: absolute;
+    top: 18px;
+    right: 14px;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+
+  .nav-toggle:focus-visible + .burger {
+    outline: 2px solid #a2795b;
+  }
+
+  .burger span {
+    width: 20px;
+    height: 2px;
+    background-color: #d7c7b7;
+    transition:
+      transform 0.2s,
+      opacity 0.2s;
+  }
+
+  /* burger berubah jadi X saat menu terbuka */
+  .nav-toggle:checked + .burger span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav-toggle:checked + .burger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle:checked + .burger span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .back-home {
+    display: none;
+    width: 100%;
+  }
+
+  .nav-toggle:checked ~ .back-home {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 4px 0 16px;
+  }
+
+  div.back-home > a,
+  div.back-home > a:nth-child(1),
+  div.back-home > a:nth-child(4) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 100%;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 16px;
+    border-radius: 12px;
+  }
+
+  section.browse-all-movies {
+    padding: 24px 16px 0;
+  }
+
+  section.browse-all-movies > div:not(.movie-finder) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  section.browse-all-movies > div > div > h1 {
+    font-size: clamp(30px, 8vw, 43px);
+    line-height: 1.15;
+    margin-bottom: 8px;
+  }
+
+  section.browse-all-movies > div > div > p {
+    width: 100%;
+    max-width: 552px;
+    margin-top: 0;
+  }
+
+  section.browse-all-movies > div > div.clear-filter {
+    margin-top: 0;
+    height: 36px;
+  }
+
+  section.card-movies {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 20px 16px 48px;
+    gap: 16px;
+  }
+
+  footer .footer-section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px 16px;
+  }
+
+  footer .footer-section > .footer-text {
+    grid-column: 1 / -1;
+  }
+
+  footer ul.explore,
+  footer ul.box-office {
+    transform: none;
+    line-height: 2;
+  }
+
+  footer hr {
+    width: 90%;
+    margin-inline: auto;
+    transform: none;
+  }
+
+  footer .copyright {
+    margin: 0;
+    padding: 10px 16px 20px;
+    text-align: center;
+    transform: none;
+  }
+}
+
+/*  Hp /Small  */
+@media (max-width: 640px) {
+  div.back-home > a:nth-child(4) {
+    width: 100% !important;
+    display: flex !important;
+  }
+
+  section.card-movies,
+  section.card-movies > div.card > form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  section.card-movies > div.card:not(:first-child) {
+    width: 100%;
+    max-width: 400px;
+    justify-self: center;
+  }
+
+  section.card-movies > div.card > form > div > input,
+  section.card-movies > div.card > form > div > select {
+    font-size: 16px;
+  }
+}
+
+.clear-filter {
+  margin: 10px 0 !important;
+}
+
+.btn-pagination {
+  padding-top: 10px;
+}
+
+footer .footer-section {
+  padding: 36px 24px 24px;
+  gap: 28px;
+}
+
+footer div.footer-text div.navbar-logo {
+  margin: 0 0 16px;
+  align-items: center;
+  gap: 10px;
+}
+
+footer div.footer-text div.navbar-logo h1 {
+  margin: 0;
+}
+
+footer .footer-section > div:not(.footer-text) {
+  align-self: flex-start;
+  text-align: left;
+}
+
+footer ul.explore,
+footer ul.box-office {
+  margin: 0;
+  padding: 0;
+}
+
+footer div.footer-text p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+footer div.footer-text p br {
+  display: none;
+}

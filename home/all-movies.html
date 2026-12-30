@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="../components/homepage/card-movies.css" />
     <link rel="stylesheet" href="../components/homepage/pagination.css" />
     <link rel="stylesheet" href="../components/footer.css" />
+    <link rel="stylesheet" href="../home/home-responsive.css" />
   </head>
   <body>
     <div class="container">
@@ -22,6 +23,15 @@
             <img src="../../assets/logo-header.svg" alt="header" />
             <h1>CinePop</h1>
           </div>
+          <input
+            type="checkbox"
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-label="Buka menu"
+          />
+          <label for="nav-toggle" class="burger">
+            <span></span><span></span><span></span>
+          </label>
           <div class="back-home">
             <a href="detail-with-showtime.html">
               <img src="../../assets/icon-now-showing.svg" alt="arrow-left" />
@@ -41,6 +51,7 @@
           </div>
         </div>
       </nav>
+
       <section class="browse-all-movies">
         <div class="movie-finder">
           <img src="../assets/icon-show-all.svg" alt="setting" />
