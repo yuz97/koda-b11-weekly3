@@ -6,18 +6,20 @@
     <title>detail - with showtime</title>
     <link rel="stylesheet" href="../components/font.css" />
     <link rel="stylesheet" href="../components/homepage/navbar.css" />
+    <link rel="stylesheet" href="../components/user/popup-profile.css" />
     <link rel="stylesheet" href="../components/homepage/showtime.css" />
     <link rel="stylesheet" href="../components/footer.css" />
     <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   </head>
   <body>
     <div class="container">
       <nav>
         <div class="navbar">
-          <div class="navbar-logo">
+          <a href="homepage.html" class="navbar-logo">
             <img src="../../assets/logo-header.svg" alt="header" />
             <h1>CinePop</h1>
-          </div>
+          </a>
           <input
             type="checkbox"
             id="nav-toggle"
@@ -36,13 +38,35 @@
               <img src="../../assets/search.svg" alt="arrow-left" /> Search
               Movies
             </a>
-            <a href="../auth/login.html">
+            <!-- belum login  -->
+            <a href="../auth/login.html" class="login">
               <img src="../../assets/log-in.svg" alt="arrow-left" /> Log in
             </a>
-            <a href="../auth/register.html">
+            <a href="../auth/register.html" class="register">
               <img src="../../assets/user-plus-black.svg" alt="arrow-left" />
               Sign up
             </a>
+
+            <!-- sudah login -->
+            <a href="../ticket/own-ticket-1.html" class="ticket-owner">
+              <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
+            </a>
+
+            <a href="javascript:void(0)" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info">
+                <strong class="name">Administrator</strong>
+                <small>ADMIN</small>
+              </span>
+            </a>
+            <div class="floating-card">
+              <a href="../user-profile/user-profile-1.html"
+                ><img src="../assets/user.svg" alt="profile" /> Profile</a
+              >
+              <a href="javascript:void(0)" class="logout"
+                ><img src="../assets/log-out.svg" alt="logout" /> Logout</a
+              >
+            </div>
           </div>
         </div>
       </nav>
@@ -119,7 +143,7 @@
             <div></div>
             <span></span>
           </div>
-          <a href="../../seat-selection/seat-selection-1.html" class="hours">
+          <a href="../../se" class="hours">
             <div>
               <h1>12:30</h1>
               <span>Studio 2 - Velvet Room</span>
@@ -141,85 +165,24 @@
         <p>Other films playing at the palace.</p>
 
         <div class="card-section">
-          <div class="card">
-            <div class="card-image">
-              <img
-                src="../../images/d69e6a1cb02ccc714ca8761cdfbad51967b1d503.jpg"
-                alt="avenger"
-              />
-            </div>
-            <div class="card-description">
-              <h1>Avengers: Infinity War</h1>
-              <div>2h 29m · PG-13· From Rp 55.000</div>
-              <a href="" class="view-film">
-                View film
-                <img
-                  src="../../assets/light-arrow-right.svg"
-                  alt="arrow-right"
-                />
-              </a>
-            </div>
-          </div>
-
-          <!-- <div class="card">
-            <div class="card-image">
-              <img
-                src="../../images/f39c6928ef94f8aa178c34cf2a50794938f581d1.jpg"
-                alt="avenger"
-              />
-            </div>
-            <div class="card-description">
-              <h1>The Avengers</h1>
-              <div>2h 23m · PG-13 · From Rp 50.000</div>
-              <a href="detail-with-showtime.html" class="view-film">
-                View film
-                <img
-                  src="../../assets/light-arrow-right.svg"
-                  alt="arrow-right"
-                />
-              </a>
+          <div class="marquee-track">
+            <div class="card">
+              <div class="card-image">
+                <img src="" alt="" />
+              </div>
+              <div class="card-description">
+                <h1></h1>
+                <div></div>
+                <a href="" class="view-film">
+                  View film
+                  <img
+                    src="../../assets/light-arrow-right.svg"
+                    alt="arrow-right"
+                  />
+                </a>
+              </div>
             </div>
           </div>
-
-          <div class="card">
-            <div class="card-image">
-              <img
-                src="../../images/aa21444316be9c20027a0e104ee0cd4813d50ab1.jpg"
-                alt="avenger"
-              />
-            </div>
-            <div class="card-description">
-              <h1>The Fantastic 4: First Steps</h1>
-              <div>1h 55m · PG-13 · From Rp 50.000</div>
-              <a href="detail-with-showtime.html" class="view-film">
-                View film
-                <img
-                  src="../../assets/light-arrow-right.svg"
-                  alt="arrow-right"
-                />
-              </a>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-image">
-              <img
-                src="../../images/d69e6a1cb02ccc714ca8761cdfbad51967b1d503.jpg"
-                alt="avenger"
-              />
-            </div>
-            <div class="card-description">
-              <h1>Avengers: Endgame</h1>
-              <div>3h 1m · PG-13 · No showtimes</div>
-              <a href="detail-with-showtime.html" class="view-film">
-                View film
-                <img
-                  src="../../assets/light-arrow-right.svg"
-                  alt="arrow-right"
-                />
-              </a>
-            </div>
-          </div> -->
         </div>
       </section>
 
@@ -258,6 +221,8 @@
         </div>
         <hr />
         <div class="copyright">&copy;2026 Cinepop.</div>
+        <script type="module" src="../scripts/auth/credential.js"></script>
+        <script src="../scripts/navbar.js"></script>
         <script type="module" src="../scripts/home/detailShowtime.js"></script>
       </footer>
     </div>

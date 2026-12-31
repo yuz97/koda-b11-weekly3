@@ -131,7 +131,7 @@ async function getMarquee() {
   data.results.slice(0, 4).forEach((item) => {
     const clone = cardTemplate.cloneNode(true);
     //load gambar
-    const img = clone.querySelector(".card-image >img");
+    const img = clone.querySelector(".card-image > img");
     img.setAttribute("src", "https://tmdb.org/t/p/w500" + item.poster_path);
     img.setAttribute("alt", item.title);
     //load title

@@ -4,6 +4,11 @@ nav {
   border-bottom: 1px solid rgba(215, 199, 183, 0.5);
 }
 
+.nav-toggle,
+.burger {
+  display: none;
+}
+
 .navbar {
   display: flex;
   align-items: center;
@@ -17,6 +22,7 @@ nav {
 .navbar .navbar-logo {
   display: flex;
   margin: auto 20px;
+  text-decoration: none;
 }
 
 .navbar-logo h1 {

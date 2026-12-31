@@ -1,0 +1,25 @@
+.marquee-track {
+  display: flex;
+  gap: 20px;
+  padding-right: 20px;
+  width: max-content;
+  animation: marqueeLeft 20s linear infinite;
+}
+
+/* Berhenti bergerak saat kursor diarahkan ke card */
+.card-section:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-track .card {
+  flex-shrink: 0; /* Mencegah kartu menyusut */
+}
+
+@keyframes marqueeLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

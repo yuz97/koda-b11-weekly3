@@ -33,7 +33,7 @@ if (data.length > 0) {
 
     //set role
     const role = $(".user-info small");
-    $(role).text("USER");
+    $(role).text("CUSTOMER");
   });
 } else {
   // munculkan jika kosong

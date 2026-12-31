@@ -66,6 +66,7 @@ section.showtime > div.card-movie > div > div.date-time > div:nth-child(3) {
   justify-content: center;
   gap: 5px;
   width: 55px;
+  padding: 0 8px;
   height: 22px;
   border-radius: 20px;
   background-color: #cac8b9;

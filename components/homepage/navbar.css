@@ -17,6 +17,7 @@ nav {
 .navbar .navbar-logo {
   display: flex;
   margin: auto 20px;
+  text-decoration: none;
 }
 
 .navbar-logo h1 {

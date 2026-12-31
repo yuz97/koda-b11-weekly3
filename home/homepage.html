@@ -16,10 +16,10 @@
     <div class="container">
       <nav>
         <div class="navbar">
-          <div class="navbar-logo">
+          <a href="homepage.html" class="navbar-logo">
             <img src="../../assets/logo-header.svg" alt="header" />
             <h1>CinePop</h1>
-          </div>
+          </a>
           <input
             type="checkbox"
             id="nav-toggle"
@@ -382,23 +382,21 @@
             </div>
 
             <div class="card-time">
-              <img src="../../assets/icon-clock.svg" alt="time" /> Next:Tue,22
-              De
+              <img src="../assets/black-clock.svg" alt="time" />
             </div>
 
             <div class="card-body">
               <div class="category">
                 <div>
-                  <img src="../../assets/cpu.svg" alt="science" /> Sci-Fi
+                  <img src="" alt="" class="img-gendre" />
+                  Sci-Fi
                 </div>
-                <div><img src="../../assets/zap.svg" alt="action" />Action</div>
-                <div><img src="../../assets/plus.svg" alt="plus" />1</div>
               </div>
               <h2>Avengers: Doomsday</h2>
               <div class="hours">
                 <img src="../../assets/black-clock.svg" alt="hours" /> 2h 32m
               </div>
-              <p>
+              <p class="description">
                 Beloved heroes from three distinct universes are set on a deadly
                 collision course and face an existential threa
               </p>
@@ -408,134 +406,7 @@
               <hr />
               <div>
                 <p><span>FROM</span> Rp 40.000</p>
-                <a href="detail-with-showtime.html">
-                  Get tickets
-                  <img src="../../assets/arrow-right.svg" alt="arrow-right" />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-header">
-              <img
-                src="../../images/f425e409eb8a451559ec7f4d62410fc0c20fc934.jpg"
-                alt="avenger"
-              />
-            </div>
-            <div class="card-time">
-              <img src="../../assets/icon-clock.svg" alt="time" /> Next:Tue,22
-              De
-            </div>
-            <div class="card-body">
-              <div class="category">
-                <div>
-                  <img src="../../assets/cpu.svg" alt="science" /> Sci-Fi
-                </div>
-                <span></span>
-                <span></span>
-                <div>
-                  <img src="../../assets/compass.svg" alt="compass" />Adventure
-                </div>
-              </div>
-              <h2>Dune: Part Three</h2>
-              <div class="hours">
-                <img src="../../assets/black-clock.svg" alt="hours" /> 2h 31m
-              </div>
-              <p>
-                Nearly two decades after he seized control of the Imperium, Paul
-                Atreides is now a ruthless Emperor, and must…
-              </p>
-            </div>
-            <div class="card-footer">
-              <hr />
-              <div>
-                <p><span>FROM</span> Rp 40.000</p>
-                <a href="detail-with-showtime.html">
-                  Get tickets
-                  <img src="../../assets/arrow-right.svg" alt="arrow-right" />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-header">
-              <img
-                src="../../images/spider-man-brand-new-day.jpg"
-                alt="avenger"
-              />
-            </div>
-            <div class="card-time">
-              <img src="../../assets/icon-clock.svg" alt="time" /> No showtimes
-              ye
-            </div>
-            <div class="card-body">
-              <div class="category">
-                <div>
-                  <img src="../../assets/cpu.svg" alt="science" /> Sci-Fi
-                </div>
-                <div><img src="../../assets/zap.svg" alt="action" />Action</div>
-                <div><img src="../../assets/plus.svg" alt="plus" />1</div>
-              </div>
-              <h2>Spider-Man: Brand New Day</h2>
-              <div class="hours">
-                <img src="../../assets/black-clock.svg" alt="hours" /> 2h 25m
-              </div>
-              <p>
-                Beloved heroes from three distinct universes are set on a deadly
-                collision course and face an existential threa
-              </p>
-            </div>
-            <div class="card-footer">
-              <hr />
-              <div>
-                <p><span>FROM</span>-</p>
-                <a href="detail-without-showtime.html">
-                  Get tickets
-                  <img src="../../assets/arrow-right.svg" alt="arrow-right" />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-header">
-              <img
-                src="../../images/f05177bd2215e6b96a2047672778d3daa7883968.jpg"
-                alt="avenger"
-              />
-            </div>
-            <div class="card-time">
-              <img src="../../assets/icon-clock.svg" alt="time" /> Next:Tue,22
-              De
-            </div>
-            <div class="card-body">
-              <div class="category">
-                <div>
-                  <img src="../../assets/cpu.svg" alt="science" /> Sci-Fi
-                </div>
-                <span></span>
-                <span></span>
-                <div>
-                  <img src="../../assets/compass.svg" alt="compass" />Adventure
-                </div>
-                <div><img src="../../assets/plus.svg" alt="plus" />1</div>
-              </div>
-              <h2>Project Hail Mary</h2>
-              <div class="hours">
-                <img src="../../assets/black-clock.svg" alt="hours" /> 2h 37m
-              </div>
-              <p>
-                Science teacher Ryland Grace wakes up on a spaceship light years
-                from home with no recollection of who he
-              </p>
-            </div>
-            <div class="card-footer">
-              <hr />
-              <div>
-                <p><span>FROM</span> Rp 50.000</p>
-                <a href="detail-with-showtime.html">
+                <a href="detail-with-showtime.html" class="get-ticket">
                   Get tickets
                   <img src="../../assets/arrow-right.svg" alt="arrow-right" />
                 </a>
@@ -583,8 +454,7 @@
       </footer>
     </div>
     <script type="module" src="../scripts/auth/credential.js"></script>
-    <script type="module" src="../scripts/home/homepage.js"></script>
     <script src="../scripts/navbar.js"></script>
-    <script></script>
+    <script type="module" src="../scripts/home/homepage.js"></script>
   </body>
 </html>

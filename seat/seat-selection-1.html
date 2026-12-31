@@ -7,37 +7,68 @@
     <link rel="stylesheet" href="../components/font.css" />
     <link rel="stylesheet" href="../components/user/container.css" />
     <link rel="stylesheet" href="../components/user/navbar.css" />
+    <link rel="stylesheet" href="../components/user/popup-profile.css" />
     <link rel="stylesheet" href="../components/user/showtime.css" />
     <link rel="stylesheet" href="../components/user/card-movie.css" />
     <link rel="stylesheet" href="../components/user/order.css" />
     <link rel="stylesheet" href="../components/footer.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   </head>
   <body>
     <div class="container">
       <nav>
         <div class="navbar">
-          <div class="navbar-logo">
-            <img src="../assets/logo-header.svg" alt="header" />
+          <a href="../home/homepage.html" class="navbar-logo">
+            <img src="../../assets/logo-header.svg" alt="header" />
             <h1>CinePop</h1>
-          </div>
+          </a>
+          <input
+            type="checkbox"
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-label="Buka menu"
+          />
+          <label for="nav-toggle" class="burger">
+            <span></span><span></span><span></span>
+          </label>
           <div class="back-home">
-            <a href="../home/detail-with-showtime.html">
-              <img src="../assets/icon-now-showing.svg" alt="arrow-left" /> Now
-              Showing
+            <a href="detail-with-showtime.html">
+              <img src="../../assets/icon-now-showing.svg" alt="arrow-left" />
+              Now Showing
             </a>
-            <a href="../home/all-movies.html">
-              <img src="../assets/search.svg" alt="arrow-left" /> Search Movies
+            <a href="all-movies.html">
+              <img src="../../assets/search.svg" alt="arrow-left" /> Search
+              Movies
             </a>
-            <a href="../ticket/own-ticket-1.html">
+            <!-- belum login  -->
+            <a href="../auth/login.html" class="login">
+              <img src="../../assets/log-in.svg" alt="arrow-left" /> Log in
+            </a>
+            <a href="../auth/register.html" class="register">
+              <img src="../../assets/user-plus-black.svg" alt="arrow-left" />
+              Sign up
+            </a>
+
+            <!-- sudah login -->
+            <a href="../ticket/own-ticket-1.html" class="ticket-owner">
               <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
             </a>
-            <a href="../user-profile/user-profile-1.html" class="user-chip">
-              <span class="avatar">B</span>
+
+            <a href="javascript:void(0)" class="user-chip">
+              <span class="avatar">A</span>
               <span class="user-info">
-                <strong>Bruce</strong>
-                <small>CUSTOMER</small>
+                <strong class="name">Administrator</strong>
+                <small>ADMIN</small>
               </span>
             </a>
+            <div class="floating-card">
+              <a href="../user-profile/user-profile-1.html"
+                ><img src="../assets/user.svg" alt="profile" /> Profile</a
+              >
+              <a href="javascript:void(0)" class="logout"
+                ><img src="../assets/log-out.svg" alt="logout" /> Logout</a
+              >
+            </div>
           </div>
         </div>
       </nav>
@@ -287,8 +318,9 @@
             <h3>Your order</h3>
           </div>
           <div>No seats picked yet</div>
+          <div class="seat-numb"></div>
           <div>
-            <div>Seats (0 x Rp 40.000)</div>
+            <div class="seats-order">Seats (0 x Rp 40.000)</div>
             <div>Rp 0</div>
           </div>
           <div>
@@ -374,5 +406,8 @@
         <div class="copyright">&copy;2026 Cinepop.</div>
       </footer>
     </div>
+    <script type="module" src="../scripts/auth/credential.js"></script>
+    <script src="../scripts/navbar.js"></script>
+    <script type="module" src="../scripts/seat/seat.js"></script>
   </body>
 </html>
