@@ -31,6 +31,7 @@ const detailMovie = async () => {
 
   //rating
   const rate = clone.querySelector(".rating span.rate");
+
   const releaseDate = data.release_dates.results;
 
   releaseDate.forEach((item) => {

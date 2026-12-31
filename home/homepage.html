@@ -6,6 +6,7 @@
     <title>Homepage</title>
     <link rel="stylesheet" href="../components/font.css" />
     <link rel="stylesheet" href="../components/homepage/navbar.css" />
+    <link rel="stylesheet" href="../components/user/popup-profile.css" />
     <link rel="stylesheet" href="../components/homepage/homepage.css" />
     <link rel="stylesheet" href="../components/footer.css" />
     <link rel="stylesheet" href="style.css" />
@@ -51,13 +52,21 @@
               <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
             </a>
 
-            <a href="../user-profile/user-profile-1.html" class="user-chip">
+            <a href="javascript:void(0)" class="user-chip">
               <span class="avatar">A</span>
               <span class="user-info">
                 <strong class="name">Administrator</strong>
                 <small>ADMIN</small>
               </span>
             </a>
+            <div class="floating-card">
+              <a href="../user-profile/user-profile-1.html"
+                ><img src="../assets/user.svg" alt="profile" /> Profile</a
+              >
+              <a href="javascript:void(0)" class="logout"
+                ><img src="../assets/log-out.svg" alt="logout" /> Logout</a
+              >
+            </div>
           </div>
         </div>
       </nav>
@@ -80,12 +89,12 @@
           </p>
 
           <div class="button-movies">
-            <button class="btn-browse">
+            <a href="all-movies.html" class="btn-browse">
               <img src="../../assets/play-circle.svg" alt="play" />Browse movies
-            </button>
-            <button class="btn-works">
+            </a>
+            <a href="" class="btn-works">
               <img src="../../assets/tag.svg" alt="tag" />How it works
-            </button>
+            </a>
           </div>
 
           <div class="movies-counter">
@@ -574,5 +583,8 @@
       </footer>
     </div>
     <script type="module" src="../scripts/auth/credential.js"></script>
+    <script type="module" src="../scripts/home/homepage.js"></script>
+    <script src="../scripts/navbar.js"></script>
+    <script></script>
   </body>
 </html>
