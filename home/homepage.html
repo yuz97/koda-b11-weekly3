@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="../components/homepage/homepage.css" />
     <link rel="stylesheet" href="../components/footer.css" />
     <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   </head>
   <body>
     <div class="container">
@@ -36,12 +37,26 @@
               <img src="../../assets/search.svg" alt="arrow-left" /> Search
               Movies
             </a>
-            <a href="../auth/login.html">
+            <!-- belum login  -->
+            <a href="../auth/login.html" class="login">
               <img src="../../assets/log-in.svg" alt="arrow-left" /> Log in
             </a>
-            <a href="../auth/register.html">
+            <a href="../auth/register.html" class="register">
               <img src="../../assets/user-plus-black.svg" alt="arrow-left" />
               Sign up
+            </a>
+
+            <!-- sudah login -->
+            <a href="../ticket/own-ticket-1.html" class="ticket-owner">
+              <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
+            </a>
+
+            <a href="../user-profile/user-profile-1.html" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info">
+                <strong class="name">Administrator</strong>
+                <small>ADMIN</small>
+              </span>
             </a>
           </div>
         </div>
@@ -558,5 +573,6 @@
         <div class="copyright">&copy;2026 Cinepop.</div>
       </footer>
     </div>
+    <script type="module" src="../scripts/auth/credential.js"></script>
   </body>
 </html>

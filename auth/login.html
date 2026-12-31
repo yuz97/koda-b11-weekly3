@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../components/auth/navbar.css" />
     <link rel="stylesheet" href="../components/auth/login.css" />
     <link rel="stylesheet" href="../components/footer.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   </head>
   <body>
     <div class="container">
@@ -120,7 +121,8 @@
                   <input
                     id="email"
                     class="input-email"
-                    type="text"
+                    name="email"
+                    type="email"
                     placeholder="you@example.com"
                     required
                   />
@@ -132,11 +134,21 @@
                     <input
                       id="password"
                       class="input-password"
+                      name="password"
                       type="password"
                       placeholder="Your password"
                       required
                     />
-                    <img src="../../assets/icon-eye.svg" alt="eye" />
+                    <img
+                      class="eye"
+                      src="../../assets/icon-eye.svg"
+                      alt="eye"
+                    />
+                    <img
+                      class="eye-off"
+                      src="../../assets/eye-off.svg"
+                      alt="eye-off"
+                    />
                   </div>
                 </div>
 
@@ -189,5 +201,6 @@
         <div class="copyright">&copy;2026 Cinepop.</div>
       </footer>
     </div>
+    <script type="module" src="../scripts/auth/auth.js"></script>
   </body>
 </html>
