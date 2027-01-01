@@ -54,14 +54,18 @@ section.my-tickets > div:nth-child(2) > div:nth-child(2) {
   display: flex;
 }
 
-section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) {
+section.my-tickets > div:nth-child(2) > div:nth-child(2) > div.active {
   background-color: #a27b5c;
-  color: #20282a;
+  color: #2b3430;
+}
+
+section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) {
   border: 1px solid #5a6264;
   padding: 8px 15px;
   width: 45.66px;
   border-top-left-radius: 20px;
   border-bottom-left-radius: 20px;
+  cursor: pointer;
 }
 
 section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(2),
@@ -69,12 +73,14 @@ section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) {
   border: 1px solid #5a6264;
   padding: 8px 15px;
   width: 94px;
+  cursor: pointer;
 }
 
 section.my-tickets > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) {
   border-top-right-radius: 20px;
   border-bottom-right-radius: 20px;
   width: 88px;
+  cursor: pointer;
 }
 
 section.my-tickets > p {

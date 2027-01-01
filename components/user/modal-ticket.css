@@ -43,6 +43,7 @@ section.confirmation > div > div > div.tag-card > div:nth-child(2) > button {
   border: unset;
   background-color: #c9c1b0;
   color: #2c3639;
+  cursor: pointer;
 }
 
 section.confirmation .ticket-card {
@@ -344,6 +345,7 @@ section.confirmation > div > div > div.card-button > div > button:first-child {
   border: unset;
   border: 1px solid #ada99d;
   border-radius: 20px;
+  cursor: pointer;
 }
 
 section.confirmation > div > div > div.card-button > div > button:last-child {
@@ -352,4 +354,5 @@ section.confirmation > div > div > div.card-button > div > button:last-child {
   border: unset;
   border: 1px solid #ada99d;
   border-radius: 20px;
+  cursor: pointer;
 }

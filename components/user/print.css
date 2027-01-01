@@ -1,0 +1,34 @@
+@media print {
+  /* sembunyikan navbar, daftar tiket, footer */
+  body.modal-open .container > *:not(section.confirmation) {
+    display: none !important;
+  }
+
+  /* sembunyikan tombol X, Close, dan Print */
+  body.modal-open .tag-card button,
+  body.modal-open .card-button,
+  body.modal-open .cut-card {
+    display: none !important;
+  }
+
+  /* modal jadi elemen biasa, tidak setinggi layar */
+  body.modal-open,
+  body.modal-open .container,
+  body.modal-open section.confirmation {
+    position: static !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: none !important;
+  }
+
+  * {
+    /* chrome */
+    -webkit-print-color-adjust: exact;
+    /* mozilla  */
+    -moz-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

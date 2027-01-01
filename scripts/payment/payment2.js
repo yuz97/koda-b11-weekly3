@@ -20,7 +20,7 @@ const methods = {
   "e-wallet": "E-wallet",
 };
 
-// kode booking, tetap sama walau halaman di-refresh
+// buat random kode booking
 const key = "booking" + window.location.search;
 let code = localStorage.getItem(key);
 if (!code) {
@@ -74,3 +74,27 @@ const ticketMovie = async () => {
 
 renderTicket();
 await ticketMovie();
+
+// simpan  booking ticket
+const bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+
+if (!bookings.some((b) => b.code === code)) {
+  const subtotal = seats.length * price;
+  const discount = promos[promo]?.(subtotal) ?? 0;
+
+  bookings.push({
+    code,
+    movie: $(".ticket-card h1").text().trim(),
+    date: valueOf("Date").text().trim(),
+    time: valueOf("Showtime").text().trim(),
+    studio: valueOf("Studio").text().trim(),
+    seats,
+    promo,
+    discount,
+    total: subtotal - discount,
+    url: window.location.pathname + window.location.search,
+    status: "confirmed",
+  });
+
+  localStorage.setItem("bookings", JSON.stringify(bookings));
+}
