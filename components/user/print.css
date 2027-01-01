@@ -1,33 +1,48 @@
+@page {
+  size: auto;
+  margin: 12mm;
+}
+
 @media print {
   /* sembunyikan navbar, daftar tiket, footer */
-  body.modal-open .container > *:not(section.confirmation) {
+  .container > *:not(section.confirmation) {
     display: none !important;
   }
 
   /* sembunyikan tombol X, Close, dan Print */
-  body.modal-open .tag-card button,
-  body.modal-open .card-button,
-  body.modal-open .cut-card {
+  body.modal-open section.confirmation .tag-card button,
+  body.modal-open section.confirmation .card-button,
+  body.modal-open section.confirmation .cut-card {
     display: none !important;
   }
 
-  /* modal jadi elemen biasa, tidak setinggi layar */
+  /* modal jadi elemen biasa, tidak setinggi layar, dan posisikan ke tengah */
   body.modal-open,
   body.modal-open .container,
   body.modal-open section.confirmation {
     position: static !important;
+    display: flex !important;
+    justify-content: center !important;
+    width: 100% !important;
     height: auto !important;
     min-height: 0 !important;
-    margin: 0 !important;
+    margin: 0 auto !important;
     padding: 0 !important;
     overflow: visible !important;
     background: none !important;
   }
 
+  /* buat semua section.confirmation full  */
+  body.modal-open section.confirmation > * {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
   * {
     /* chrome */
+    /* kasih warna */
     -webkit-print-color-adjust: exact;
-    /* mozilla  */
+    /* mozilla */
     -moz-print-color-adjust: exact;
     print-color-adjust: exact;
   }
