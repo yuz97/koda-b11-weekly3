@@ -7,38 +7,69 @@
     <link rel="stylesheet" href="../components/font.css" />
     <link rel="stylesheet" href="../components/user/container.css" />
     <link rel="stylesheet" href="../components/user/navbar.css" />
+    <link rel="stylesheet" href="../components/user/popup-profile.css" />
     <link rel="stylesheet" href="../components/user/showtime.css" />
     <link rel="stylesheet" href="../components/user/order.css" />
     <link rel="stylesheet" href="../components/user/payment.css" />
     <link rel="stylesheet" href="../components/footer.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   </head>
   <body>
     <div class="container">
       <!-- Navbar -->
       <nav>
         <div class="navbar">
-          <div class="navbar-logo">
-            <img src="../assets/logo-header.svg" alt="header" />
+          <a href="../home/homepage.html" class="navbar-logo">
+            <img src="../../assets/logo-header.svg" alt="header" />
             <h1>CinePop</h1>
-          </div>
+          </a>
+          <input
+            type="checkbox"
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-label="Buka menu"
+          />
+          <label for="nav-toggle" class="burger">
+            <span></span><span></span><span></span>
+          </label>
           <div class="back-home">
-            <a href="../home/detail-with-showtime.html">
-              <img src="../assets/icon-now-showing.svg" alt="arrow-left" /> Now
-              Showing
+            <a href="detail-with-showtime.html">
+              <img src="../../assets/icon-now-showing.svg" alt="arrow-left" />
+              Now Showing
             </a>
-            <a href="../home/all-movie.html">
-              <img src="../assets/search.svg" alt="arrow-left" /> Search Movies
+            <a href="all-movies.html">
+              <img src="../../assets/search.svg" alt="arrow-left" /> Search
+              Movies
             </a>
-            <a href="../ticket/own-ticket-1.html">
+            <!-- belum login  -->
+            <a href="../auth/login.html" class="login">
+              <img src="../../assets/log-in.svg" alt="arrow-left" /> Log in
+            </a>
+            <a href="../auth/register.html" class="register">
+              <img src="../../assets/user-plus-black.svg" alt="arrow-left" />
+              Sign up
+            </a>
+
+            <!-- sudah login -->
+            <a href="../ticket/own-ticket-1.html" class="ticket-owner">
               <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
             </a>
-            <a href="../user-profile/user-profile.html" class="user-chip">
-              <span class="avatar">B</span>
+
+            <a href="javascript:void(0)" class="user-chip">
+              <span class="avatar">A</span>
               <span class="user-info">
-                <strong>Bruce</strong>
-                <small>CUSTOMER</small>
+                <strong class="name">Administrator</strong>
+                <small>ADMIN</small>
               </span>
             </a>
+            <div class="floating-card">
+              <a href="../user-profile/user-profile-1.html"
+                ><img src="../assets/user.svg" alt="profile" /> Profile</a
+              >
+              <a href="javascript:void(0)" class="logout"
+                ><img src="../assets/log-out.svg" alt="logout" /> Logout</a
+              >
+            </div>
           </div>
         </div>
       </nav>
@@ -159,39 +190,45 @@
             <img src="../assets/black-tag.svg" alt="price" />
             <h3>Your order</h3>
           </div>
-          <div class="seats">
-            <div class="seat-numb">D4</div>
-            <div class="seat-numb">D5</div>
-          </div>
+          <div class="seats" id="seat-list"></div>
           <div>
-            <div>Seats (2 x Rp 40.000)</div>
-            <div>Rp 80.000</div>
+            <div id="seat-label"></div>
+            <div id="subtotal"></div>
           </div>
           <div>
             <div>Promo discount</div>
-            <div>- Rp 8.000</div>
+            <div id="discount-value"></div>
           </div>
           <hr />
           <div>
             <div class="total">Total</div>
-            <div class="angka">Rp 72.000</div>
+            <div class="angka" id="total"></div>
           </div>
           <hr />
-
+          <!-- move id -->
+          <input type="hidden" name="id" id="movie-id" />
+          <!-- nomor kursi  -->
+          <input type="hidden" name="seats" id="seats-input" />
+          <!-- kode promo  -->
+          <input type="hidden" name="promo" id="promo-code" />
           <div class="discount">
             <div>
               <img src="../assets/black-check-circle.svg" alt="checklist" />
-              <b>POPCORN10</b> applied, saving Rp 8.000
+              <span id="discount-text"></span>
             </div>
-            <button>&times;</button>
+            <button type="button" id="remove-promo">&times;</button>
           </div>
 
           <button type="submit" class="btn-continue">
             <img src="../assets/black-card.svg" alt="card" /> Confirm payment
           </button>
 
-          <a href="../seat/seat-selection-1.html" class="btn-back">
-            <img src="../assets/black-arrow-left.svg" alt="card" /> Back to
+          <a
+            href="../seat/seat-selection-1.html"
+            class="btn-back"
+            id="btn-back"
+          >
+            <img src="../assets/black-arrow-left.svg" alt="back" /> Back to
             seats
           </a>
         </section>
@@ -235,5 +272,8 @@
         <div class="copyright">&copy;2026 Cinepop.</div>
       </footer>
     </div>
+    <script type="module" src="../scripts/auth/credential.js"></script>
+    <script src="../scripts/navbar.js"></script>
+    <script type="module" src="../scripts/payment/payment.js"></script>
   </body>
 </html>

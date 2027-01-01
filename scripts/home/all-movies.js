@@ -51,7 +51,7 @@ movie.forEach((item) => {
   const detailMovie = clone.querySelector(".card-footer a");
   let res = detailMovie.setAttribute(
     "href",
-    `/home/detail-with-showtime.html?id=${item.id}`,
+    `/seat/seat-selection-1.html?id=${item.id}`,
   );
 
   //bungkus card(clone) kedalam container

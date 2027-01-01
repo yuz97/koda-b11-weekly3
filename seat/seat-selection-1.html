@@ -312,7 +312,7 @@
       </section>
 
       <section class="order">
-        <form action="">
+        <form action="../../payment/payment-1.html" method="get">
           <div>
             <img src="../assets/black-tag.svg" alt="price" />
             <h3>Your order</h3>
@@ -333,6 +333,10 @@
             <div class="angka">Rp 0</div>
           </div>
           <hr />
+          <!-- ambil movie ID lewat input name  -->
+          <input type="hidden" name="id" id="movie-id" />
+          <input type="hidden" name="seats" />
+          <input type="hidden" name="promo" />
 
           <div class="promo-input">
             <input type="text" placeholder="Promo code" />
@@ -345,6 +349,22 @@
             <span class="promo-badge"
               ><img src="../assets/black-tag.svg" alt="price" /> HEMAT15</span
             >
+          </div>
+
+          <div class="discount hemat">
+            <div>
+              <img src="../assets/black-check-circle.svg" alt="checklist" />
+              <b>HEMAT15</b> applied, saving Rp 15.000
+            </div>
+            <button type="button">&times;</button>
+          </div>
+
+          <div class="discount popcorn">
+            <div>
+              <img src="../assets/black-check-circle.svg" alt="checklist" />
+              <b>POPCORN10</b> applied, saving Rp 8.000
+            </div>
+            <button type="button">&times;</button>
           </div>
 
           <button type="submit" class="btn-continue" disabled>

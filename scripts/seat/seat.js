@@ -103,6 +103,7 @@ seats.on("click", function () {
 });
 
 let activePromo = null;
+let activeCode = "";
 
 const promos = {
   POPCORN10: { type: "percent", value: 0.1 }, // Diskon 10%
@@ -170,14 +171,25 @@ function updateOrderan() {
     discountPrice.text("Rp 0");
   }
   totalPrice.text(rupiah(grandTotal)); //total akhir setelah diskon
+
+  $("#movie-id").val(id); //ambil input movie id
+  //kirim no.kursi dan kode promo
+  $('input[name="seats"]').val(listSeat.join(","));
+  $('input[name="promo"]').val(activeCode);
 }
 
 function addPromoCode() {
   const input = $(".promo-input input[type='text']");
   const promoCode = $(".promo-try span.promo-badge");
   const applyBtn = $(".promo-input button");
+  const diskHemat = $(".discount.hemat");
+  const diskPopcorn = $(".discount.popcorn");
+
+  diskHemat.hide();
+  diskPopcorn.hide();
 
   promoCode.css("cursor", "pointer");
+
   promoCode.on("click", function () {
     const code = $(this).text().replace("%", "").trim();
     input.val(code);
@@ -185,16 +197,35 @@ function addPromoCode() {
 
   applyBtn.on("click", function () {
     const code = input.val().trim().toUpperCase();
+    diskHemat.hide();
+    diskPopcorn.hide();
 
     if (promos[code]) {
       activePromo = promos[code];
+      activeCode = code;
       updateOrderan();
-      alert("Kode promo berhasil digunakan");
+
+      if (code === "HEMAT15") {
+        diskHemat.show();
+      } else if (code === "POPCORN10") {
+        diskPopcorn.show();
+      }
     } else {
       activePromo = null;
       updateOrderan();
+      activeCode = "";
+
       alert("Kode promo tidak valid!");
     }
+  });
+
+  //jika tombol x  di klik pada button diskon tutup
+  $(".discount button").on("click", function () {
+    diskHemat.hide();
+    diskPopcorn.hide();
+    activeCode = "";
+    activePromo = null;
+    updateOrderan();
   });
 }
 
