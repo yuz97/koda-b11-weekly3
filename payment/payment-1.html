@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="../components/user/payment.css" />
     <link rel="stylesheet" href="../components/footer.css" />
     <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.8/require.min.js"></script>
   </head>
   <body>
     <div class="container">
@@ -275,5 +276,13 @@
     <script type="module" src="../scripts/auth/credential.js"></script>
     <script src="../scripts/navbar.js"></script>
     <script type="module" src="../scripts/payment/payment.js"></script>
+    <script>
+      //initalisasi /define
+      require.config({
+        paths: {
+          moment: "https://cdn.jsdelivr.net/npm/moment@2.31.0/moment.min",
+        },
+      });
+    </script>
   </body>
 </html>

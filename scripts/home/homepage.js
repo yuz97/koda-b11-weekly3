@@ -1,5 +1,11 @@
-import { moment } from "../../utils/date.js";
 import { fetchAllMovies, fetchMovieByID } from "../../utils/fetchMovie.js";
+
+// load moment
+const { moment } = await new Promise((resolve, reject) => {
+  require(["../../utils/date.js"], function ({ moment }) {
+    return resolve({ moment });
+  }, reject);
+});
 
 //get all movie
 const movies = await fetchAllMovies(

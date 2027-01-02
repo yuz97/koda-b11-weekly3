@@ -1,6 +1,14 @@
-import { moment } from "../../utils/date.js";
 import { fetchMovieByID } from "../../utils/fetchMovie.js";
-import { rupiah } from "../../utils/rupiahFormat.js";
+
+//load moment dan rupiah
+const { moment, rupiah } = await new Promise((resolve, reject) => {
+  require(["../../utils/date.js", "../../utils/rupiahFormat.js"], (
+    { moment },
+    { rupiah },
+  ) => {
+    resolve({ moment, rupiah });
+  }, reject);
+});
 
 // ambil data dari URL
 const params = new URLSearchParams(window.location.search);
