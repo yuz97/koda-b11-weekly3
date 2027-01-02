@@ -63,6 +63,17 @@ moviesWithDetail.forEach((item) => {
 
   //get ticket by movie id
   const getTicket = clone.find("a.get-ticket");
+
+  //jika belum login lempar ke halaman login
+  getTicket.on("click", function (e) {
+    e.preventDefault();
+    const currentUser = localStorage.getItem("users");
+    if (!currentUser) {
+      window.location.href = "../../auth/login.html";
+      return;
+    }
+  });
+
   getTicket.attr("href", `../../seat/seat-selection-1.html?id=${item.id}`);
 
   const genreIcons = {

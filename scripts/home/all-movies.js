@@ -49,10 +49,17 @@ movie.forEach((item) => {
 
   //detail Movie
   const detailMovie = clone.querySelector(".card-footer a");
-  let res = detailMovie.setAttribute(
-    "href",
-    `/seat/seat-selection-1.html?id=${item.id}`,
-  );
+
+  //jika belum login lempar ke halaman login
+  const currentUser = localStorage.getItem("users");
+  if (!currentUser) {
+    detailMovie.setAttribute("href", `../../auth/login.html`);
+  } else {
+    detailMovie.setAttribute(
+      "href",
+      `/seat/seat-selection-1.html?id=${item.id}`,
+    );
+  }
 
   //bungkus card(clone) kedalam container
   container.appendChild(clone);
