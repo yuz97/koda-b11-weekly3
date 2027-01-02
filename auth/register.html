@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="../components/auth/navbar.css" />
     <link rel="stylesheet" href="../components/auth/register.css" />
     <link rel="stylesheet" href="../components/footer.css" />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
   </head>
   <body>
     <div class="container">
@@ -101,12 +102,13 @@
                 <p>It takes less than a minute.No credit card needed.</p>
               </div>
 
-              <form>
+              <form id="form">
                 <div class="input-register">
                   <label for="name" class="email">Full name</label>
                   <input
                     id="name"
                     class="input-email"
+                    name="name"
                     type="text"
                     placeholder="e.g. Maya Putri"
                     required
@@ -118,6 +120,7 @@
                   <input
                     id="email"
                     class="input-email"
+                    name="email"
                     type="text"
                     placeholder="you@example.com"
                     required
@@ -130,11 +133,21 @@
                     <input
                       id="password"
                       class="input-password"
+                      name="password"
                       type="password"
                       placeholder="At least 6 characters"
                       required
                     />
-                    <img src="../../assets/icon-eye.svg" alt="eye" />
+                    <img
+                      class="eye"
+                      src="../../assets/icon-eye.svg"
+                      alt="eye"
+                    />
+                    <img
+                      class="eye-off"
+                      src="../../assets/eye-off.svg"
+                      alt="eye-off"
+                    />
                   </div>
                 </div>
 
@@ -145,12 +158,22 @@
                   <div class="password-eye">
                     <input
                       id="password-confirmation"
-                      class="input-password"
+                      class="input-password-confirmation"
+                      name="password_confirmation"
                       type="password"
                       placeholder="Repeat your password"
                       required
                     />
-                    <img src="../../assets/icon-eye.svg" alt="eye" />
+                    <img
+                      class="eye-confirmation"
+                      src="../../assets/icon-eye.svg"
+                      alt="eye"
+                    />
+                    <img
+                      class="eye-off-confirmation"
+                      src="../../assets/eye-off.svg"
+                      alt="eye-off"
+                    />
                   </div>
                 </div>
 
@@ -181,23 +204,22 @@
           </div>
           <div>
             <ul class="explore">
-              <li><a href="">EXPLORE</a></li>
+              <li>EXPLORE</li>
               <li>
-                <a href="../home/detail-with-showtime.html">Now Showing</a>
+                <a href="homepage.html">Now Showing</a>
               </li>
               <li>
-                <a href="../home/all-movies.html">Browse all movies</a>
+                <a href="all-movies.html">Browse all movies</a>
               </li>
-              <li><a href="login.html">Log in</a></li>
-              <li><a href="register.html">Signup</a></li>
-              <li></li>
+              <li><a href="../auth/login.html">Log in</a></li>
+              <li><a href="../auth/register.html">Signup</a></li>
             </ul>
           </div>
           <div>
             <ul class="box-office">
-              <li><a href="">BOX OFFICE</a></li>
-              <li><a href="">Admin panel</a></li>
-              <li><a href="">Schedules</a></li>
+              <li>BOX OFFICE</li>
+              <li>Admin panel</li>
+              <li>Schedules</li>
             </ul>
           </div>
         </div>
@@ -205,5 +227,6 @@
         <div class="copyright">&copy;2026 Cinepop.</div>
       </footer>
     </div>
+    <script type="module" src="../scripts/auth/auth.js"></script>
   </body>
 </html>

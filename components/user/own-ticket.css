@@ -120,6 +120,10 @@ section.ticket-card > div > div.card-header > h1 {
   letter-spacing: 1.08px;
   color: #dcd7c9;
 }
+section.ticket-card > p {
+  color: #d0cbbd;
+  min-height: 250px;
+}
 
 section.ticket-card > div > div.card-header > div.confirmed {
   font-family: "space";

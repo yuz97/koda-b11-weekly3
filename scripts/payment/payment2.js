@@ -58,7 +58,7 @@ const renderTicket = () => {
     );
   $(".ticket-card-detail h1").text(code.toLowerCase());
 
-  valueOf("Paymen").text(method);
+  valueOf("Payment").text(method);
   valueOf("Total Paid").text(total);
 
   $(".ticket-card-detail .seats > div:last-child")
@@ -88,6 +88,7 @@ const bookings = JSON.parse(localStorage.getItem("bookings")) || [];
 if (!bookings.some((b) => b.code === code)) {
   const subtotal = seats.length * price;
   const discount = promos[promo]?.(subtotal) ?? 0;
+  const method = methods[payment] ?? "-"; //metode bayar
 
   bookings.push({
     code,
@@ -97,6 +98,7 @@ if (!bookings.some((b) => b.code === code)) {
     studio: valueOf("Studio").text().trim(),
     seats,
     promo,
+    payment: method,
     discount,
     total: subtotal - discount,
     url: window.location.pathname + window.location.search,

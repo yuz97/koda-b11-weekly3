@@ -295,7 +295,8 @@ span.seat-number {
 }
 
 .input-register .input-email,
-.input-register .input-password {
+.input-register .input-password,
+.input-register .input-password-confirmation {
   width: 87%;
   padding: 15px;
   border: 1px solid #d0ccc1;
@@ -311,6 +312,7 @@ span.seat-number {
   position: absolute;
   right: 65px;
   top: 15px;
+  cursor: pointer;
 }
 
 .button-register {

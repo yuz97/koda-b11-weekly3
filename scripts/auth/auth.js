@@ -1,33 +1,8 @@
 const form = $("form");
 const getUser = JSON.parse(window.localStorage.getItem("users")) || [];
 
-form.on("submit", function (e) {
-  e.preventDefault();
-
-  const formData = new FormData(e.target);
-  const data = Object.fromEntries(formData.entries());
-
-  //cek email dan password
-  const regEx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  const email = data.email.trim();
-  const isEmail = regEx.test(email);
-
-  const checkPassword = checkPwd(data.password);
-  // jika bukan email
-  if (!isEmail || !checkPassword) {
-    // window.location.href = "../auth/login.html"; //lempar ke halaman login
-    alert("please enter valid email and password!");
-  } else {
-    getUser.push(data);
-    window.localStorage.setItem("users", JSON.stringify(getUser));
-    // form data kosongkan kembali
-    e.target.reset();
-    window.location.href = "../home/homepage.html";
-  }
-});
-
 //  check password
-function checkPwd(str) {
+const checkPwd = (str) => {
   if (str.length < 6) {
     alert("too short,min 6 characters");
     return false;
@@ -42,9 +17,9 @@ function checkPwd(str) {
     return false;
   }
   return true;
-}
+};
 
-// show hide password
+// show hide password login
 const eye = $(".eye");
 const eyeOff = $(".eye-off").hide();
 const password = $(".input-password");
@@ -58,3 +33,104 @@ $(eyeOff).on("click", function () {
   $(eyeOff).hide();
   $(eye).show();
 });
+
+// show hide konfirmasi password
+const eyeConfirm = $(".eye-confirmation");
+const eyeOffConfirm = $(".eye-off-confirmation").hide();
+const passwordConfirm = $(".input-password-confirmation");
+$(eyeConfirm).on("click", function () {
+  $(passwordConfirm).attr("type", "text");
+  $(eyeOffConfirm).show();
+});
+
+$(eyeOffConfirm).on("click", function () {
+  $(passwordConfirm).attr("type", "password");
+  $(eyeOffConfirm).hide();
+  $(eyeConfirm).show();
+});
+
+//auth register
+const register = () => {
+  form.on("submit", function (e) {
+    e.preventDefault();
+
+    const formData = new FormData(e.target);
+    const data = Object.fromEntries(formData.entries());
+    // console.log(data);
+
+    //name
+    const name = data.name.trim();
+
+    //validasi email
+    const regEx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const email = data.email.trim();
+    const isEmail = regEx.test(email);
+
+    const isEmailExist = getUser.some((user) => user.email === email);
+    if (isEmailExist) {
+      alert("Email already registered!");
+      return;
+    }
+
+    //password
+    const password = checkPwd(data.password);
+    if (!password) return;
+
+    //matched password dan password_confirmation
+    if (data.password !== data.password_confirmation) {
+      alert("password doesn't matched");
+      return;
+    }
+
+    // Simpan ke array & localStorage jika semua validasi lolos
+    getUser.push(data);
+    localStorage.setItem("users", JSON.stringify(getUser));
+    e.target.reset();
+    window.location.href = "../auth/login.html";
+  });
+};
+
+// auth login
+const login = () => {
+  form.on("submit", function (e) {
+    e.preventDefault();
+
+    const formData = new FormData(e.target);
+    const data = Object.fromEntries(formData.entries());
+
+    //cek email dan password
+    const regEx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const email = data.email.trim();
+    const isEmail = regEx.test(email);
+
+    const checkPassword = checkPwd(data.password);
+    // jika bukan email
+    if (!isEmail || !checkPassword) {
+      alert("please enter valid email and password!");
+      return;
+    }
+
+    const matchedUser = getUser.find(
+      (user) => user.email === email && user.password === data.password,
+    );
+
+    if (!matchedUser) {
+      alert("account is not registered!");
+      return;
+    }
+    // getUser.push(data);
+    window.localStorage.setItem("users", JSON.stringify(getUser));
+    // form data kosongkan kembali
+    e.target.reset();
+    window.location.href = "../home/homepage.html";
+  });
+};
+
+//cek posisi registrasi atau login jika ada password-confirmation arahkan ke register
+
+const registerPage = $("input[name='password_confirmation']").length > 0;
+if (registerPage) {
+  register(); //arahkan  ke register
+} else {
+  login(); //arahkan ke login
+}

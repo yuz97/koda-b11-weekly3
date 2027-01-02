@@ -1,4 +1,8 @@
-import { rupiah } from "../../utils/rupiahFormat.js";
+const { rupiah } = await new Promise((resolve, reject) => {
+  require(["../../utils/rupiahFormat.js"], function ({ rupiah }) {
+    return resolve({ rupiah });
+  }, reject);
+});
 
 const $list = $("section.ticket-card");
 const $summary = $(".my-tickets > p");
@@ -91,7 +95,15 @@ const render = () => {
   const shown = all.filter((b) => filter === "all" || b.status === filter);
   $list.empty().append(shown.map(createCard));
 
-  if (!shown.length) $list.append($("<p>").text("Belum ada tiket."));
+  //jika belum ada tiket munculkan keterangan ini
+  if (!shown.length) {
+    const pesan = {
+      all: "Belum ada tiket.",
+      confirmed: "Belum ada tiket confirmed.",
+      cancelled: "Belum ada tiket cancel.",
+    };
+    $list.append($("<p>").text(pesan[filter]));
+  }
 };
 
 const cancelBooking = (code) => {
@@ -115,17 +127,18 @@ $filters.first().addClass("active");
 render();
 
 //panggil modal konfirmasi tiket saat klik btn view
-
 const $modal = $("section.confirmation").hide();
 
 // cari isi berdasarkan labelnya
 const field = (label) =>
   $modal
-    .find(".ticket-card-detail div")
+    .find(".ticket-card-detail  div:has(> img)")
     .filter((_, el) => $(el).text().trim() === label)
     .next();
 
 const openTicket = (b) => {
+  // console.log(b.payment);
+
   const status = b.status === "confirmed" ? "Confirmed" : "Cancelled";
   const subtotal = b.total + b.discount;
 
@@ -140,7 +153,7 @@ const openTicket = (b) => {
   $modal.find(".ticket-card-detail h1").text(b.code);
   field("Date").text(b.date);
   field("Studio").text(b.studio);
-  field("Paymen method").text(b.method || "-");
+  field("Payment method").text(b.payment);
   field("Showtime").text(b.time);
   field("Total Paid").text(rupiah(b.total));
 

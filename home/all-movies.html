@@ -6,6 +6,7 @@
     <title>all-movies</title>
     <link rel="stylesheet" href="../components/font.css" />
     <link rel="stylesheet" href="../components/homepage/navbar.css" />
+    <link rel="stylesheet" href="../components/user/popup-profile.css" />
     <link
       rel="stylesheet"
       href="../components/homepage/browse-all-movies.css"
@@ -13,7 +14,8 @@
     <link rel="stylesheet" href="../components/homepage/card-movies.css" />
     <link rel="stylesheet" href="../components/homepage/pagination.css" />
     <link rel="stylesheet" href="../components/footer.css" />
-    <!-- <link rel="stylesheet" href="../home/home-responsive.css" /> -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.8/require.min.js"></script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -34,7 +36,7 @@
             <span></span><span></span><span></span>
           </label>
           <div class="back-home">
-            <a href="detail-with-showtime.html">
+            <a href="homepage.html">
               <img src="../../assets/icon-now-showing.svg" alt="arrow-left" />
               Now Showing
             </a>
@@ -42,19 +44,35 @@
               <img src="../../assets/search.svg" alt="arrow-left" /> Search
               Movies
             </a>
-            <a href="../auth/login.html">
+            <!-- belum login  -->
+            <a href="../auth/login.html" class="login">
               <img src="../../assets/log-in.svg" alt="arrow-left" /> Log in
             </a>
-            <a href="../auth/register.html">
+            <a href="../auth/register.html" class="register">
               <img src="../../assets/user-plus-black.svg" alt="arrow-left" />
               Sign up
             </a>
-            <a href="" class="user-chip">
-              <span class="avatar">A</span>
-              <span class="user-info"
-                ><strong>Administrator</strong><small>ADMIN</small></span
-              >
+
+            <!-- sudah login -->
+            <a href="../ticket/own-ticket-1.html" class="ticket-owner">
+              <img src="../assets/light-tag.svg" alt="arrow-left" /> My Tickets
             </a>
+
+            <a href="javascript:void(0)" class="user-chip">
+              <span class="avatar">A</span>
+              <span class="user-info">
+                <strong class="name">Administrator</strong>
+                <small>ADMIN</small>
+              </span>
+            </a>
+            <div class="floating-card">
+              <a href="../user-profile/user-profile-1.html"
+                ><img src="../assets/user.svg" alt="profile" /> Profile</a
+              >
+              <a href="javascript:void(0)" class="logout"
+                ><img src="../assets/log-out.svg" alt="logout" /> Logout</a
+              >
+            </div>
           </div>
         </div>
       </nav>
@@ -572,6 +590,8 @@
         <div class="copyright">&copy;2026 Cinepop.</div>
       </footer>
     </div>
+    <script type="module" src="../scripts/auth/credential.js"></script>
+    <script src="../scripts/navbar.js"></script>
     <script type="module" src="../scripts/home/all-movies.js"></script>
   </body>
 </html>

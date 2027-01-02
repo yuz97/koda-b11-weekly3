@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="../components/footer.css" />
     <link rel="stylesheet" href="../components/user/print.css" />
     <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.8/require.min.js"></script>
   </head>
   <body>
     <div class="container">
@@ -31,11 +32,11 @@
             <span></span><span></span><span></span>
           </label>
           <div class="back-home">
-            <a href="detail-with-showtime.html">
+            <a href="../home/all-movies.html">
               <img src="../../assets/icon-now-showing.svg" alt="arrow-left" />
               Now Showing
             </a>
-            <a href="../home/all-movies.html">
+            <a href="../home/homepage.html">
               <img src="../../assets/search.svg" alt="arrow-left" /> Search
               Movies
             </a>
@@ -91,7 +92,7 @@
       </section>
 
       <section class="ticket-card">
-        <div>
+        <!-- <div>
           <div class="card-header">
             <h1>CP-DNKMN9</h1>
             <div class="confirmed">
@@ -132,7 +133,7 @@
               </button>
             </div>
           </div>
-        </div>
+        </div> -->
 
         <!-- <div>
           <div class="card-header">
@@ -258,7 +259,7 @@
         </div> -->
       </section>
 
-      <section class="confirmation">
+      <section class="confirmation" hidden>
         <div>
           <div>
             <div class="tag-card">
@@ -309,9 +310,9 @@
                     <div>
                       <div>
                         <img src="../../assets/black-card.svg" alt="payment" />
-                        Paymen method
+                        Payment method
                       </div>
-                      <div>Card</div>
+                      <div></div>
                     </div>
 
                     <div class="seats">
@@ -319,10 +320,7 @@
                         <img src="../../assets/black-grid.svg" alt="seats" />
                         Seats
                       </div>
-                      <div>
-                        <div>D4</div>
-                        <div>D5</div>
-                      </div>
+                      <div></div>
                     </div>
                   </div>
                   <div>
@@ -1358,6 +1356,7 @@
 
         <div class="cut-card"></div>
       </section>
+
       <footer>
         <div class="footer-section">
           <div class="footer-text">
